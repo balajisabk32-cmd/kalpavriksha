@@ -4,6 +4,7 @@ import { getDb } from "@/server/db";
 import { subjectLanguage } from "@/lib/subject-language";
 import { explanationFor } from "@/server/explanations";
 import { watchedFor } from "@/server/learning";
+import { listPopQuestionsForVideos } from "@/server/pop-quiz";
 
 /**
  * Videos and textbook pages for one chapter, for the signed-in user.
@@ -24,7 +25,19 @@ export async function GET(request: Request, ctx: RouteContext<"/api/lesson/[chap
   const media = await chapterMedia(db, chapterId, medium);
   const book = media.textbook ? await getTextbook(db, media.textbook.id) : null;
   const explanation = await explanationFor(db, chapterId, medium);
-  const watched = await watchedFor(db, user.id, [...media.videos, ...media.subjectVideos].map((v) => v.id));
+  const allVideoIds = [...media.videos, ...media.subjectVideos].map((v) => v.id);
+  const [watched, rawPopQuestions] = await Promise.all([
+    watchedFor(db, user.id, allVideoIds),
+    listPopQuestionsForVideos(db, allVideoIds),
+  ]);
+  const popQuestions = rawPopQuestions.map(({ id, videoId, chapterId: chId, atSeconds, question, options }) => ({
+    id,
+    videoId,
+    chapterId: chId,
+    atSeconds,
+    question,
+    options,
+  }));
 
   return Response.json(
     {
@@ -38,6 +51,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/lesson/[chap
           ? { ...media.textbook, pages: book.pages, url: `/api/textbooks/${book.id}` }
           : null,
       watched,
+      popQuestions,
       explanation,
     },
     { headers: { "Cache-Control": "private, no-store" } },

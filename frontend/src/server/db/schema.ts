@@ -361,3 +361,104 @@ export const quizAttempts = pgTable(
   },
   (t) => [index("quiz_attempts_user_chapter").on(t.userId, t.chapterId)],
 );
+
+// ---------------------------------------------------------------------------
+// Pop quizzes during videos (Phase 4)
+// ---------------------------------------------------------------------------
+
+/** An MCQ attached to a video at a specific playback timestamp (in seconds). */
+export const videoPopQuestions = pgTable(
+  "video_pop_questions",
+  {
+    id: serial("id").primaryKey(),
+    videoId: integer("video_id")
+      .notNull()
+      .references(() => videos.id, { onDelete: "cascade" }),
+    chapterId: text("chapter_id").notNull(),
+    atSeconds: integer("at_seconds").notNull(),
+    question: text("question").notNull(),
+    options: jsonb("options").notNull(),
+    answer: text("answer").notNull(),
+    explanation: text("explanation").notNull().default(""),
+    sourceSetId: integer("source_set_id").references(() => practiceSets.id, { onDelete: "set null" }),
+    sourceItem: smallint("source_item"),
+    createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    check("video_pop_questions_at_seconds", sql`${t.atSeconds} >= 0`),
+    index("video_pop_questions_video_idx").on(t.videoId, t.atSeconds),
+    index("video_pop_questions_chapter_idx").on(t.chapterId),
+  ],
+);
+
+/** One student's answer to a video pop-quiz question. */
+export const videoPopAnswers = pgTable(
+  "video_pop_answers",
+  {
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    questionId: integer("question_id")
+      .notNull()
+      .references(() => videoPopQuestions.id, { onDelete: "cascade" }),
+    selectedKey: text("selected_key").notNull(),
+    right: boolean("right").notNull(),
+    answeredAt: timestamp("answered_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.questionId] }),
+    index("video_pop_answers_question_idx").on(t.questionId),
+  ],
+);
+
+// ---------------------------------------------------------------------------
+// Assignments and marks (Phase 5)
+// ---------------------------------------------------------------------------
+
+/** One question as the student sees it; MCQs are copied in when the assignment is made, so later content edits don't change it. */
+export type AssignmentQuestion =
+  | { readonly kind: "mcq"; readonly q: string; readonly options: readonly { key: string; text: string }[]; readonly answer: string }
+  | { readonly kind: "short"; readonly q: string; readonly marks: number };
+
+/** Work a teacher sets for one class (and medium) on one chapter. */
+export const assignments = pgTable(
+  "assignments",
+  {
+    id: serial("id").primaryKey(),
+    standard: smallint("standard").notNull(),
+    /** Null: every student of the class (language subjects are the same in both mediums). */
+    medium: text("medium", { enum: MEDIUMS }),
+    chapterId: text("chapter_id").notNull(),
+    title: text("title").notNull(),
+    dueAt: timestamp("due_at", { withTimezone: true }).notNull(),
+    questions: jsonb("questions").$type<AssignmentQuestion[]>().notNull(),
+    createdBy: uuid("created_by").references(() => users.id, { onDelete: "set null" }),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("assignments_standard_idx").on(t.standard, t.dueAt)],
+);
+
+/** A student's one submission. MCQs are marked on submit; short answers wait for the teacher (`shortMarks` null). */
+export const assignmentSubmissions = pgTable(
+  "assignment_submissions",
+  {
+    id: serial("id").primaryKey(),
+    assignmentId: integer("assignment_id")
+      .notNull()
+      .references(() => assignments.id, { onDelete: "cascade" }),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    /** One entry per question: the option key or the written answer. */
+    answers: jsonb("answers").$type<string[]>().notNull(),
+    mcqCorrect: smallint("mcq_correct").notNull(),
+    /** Marks per question (null for MCQs), set when the teacher marks it. */
+    shortMarks: jsonb("short_marks").$type<(number | null)[]>(),
+    comment: text("comment"),
+    submittedAt: timestamp("submitted_at", { withTimezone: true }).notNull().defaultNow(),
+    markedAt: timestamp("marked_at", { withTimezone: true }),
+  },
+  (t) => [unique("assignment_submissions_once").on(t.assignmentId, t.userId), index("assignment_submissions_user_idx").on(t.userId)],
+);

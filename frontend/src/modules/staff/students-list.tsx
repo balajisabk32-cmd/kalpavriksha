@@ -19,6 +19,8 @@ export type StudentListItem = {
   locked: boolean;
   /** Chapter-quiz results; only on the teacher's class list (undefined elsewhere, null = none taken). */
   quiz?: { quizzes: number; chapters: number; average: number; lastAt: string } | null;
+  /** Video pop-quiz scores per chapter; only on the teacher's class list. */
+  popQuiz?: { chapterId: string; title: { en: string; ta: string }; correct: number; total: number }[];
 };
 
 export function useGroupName() {
@@ -32,6 +34,7 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
   const { locale } = useLocale();
   const groupName = useGroupName();
   const showQuiz = students.some((s) => s.quiz !== undefined);
+  const showPopQuiz = students.some((s) => s.popQuiz !== undefined);
   if (students.length === 0) return <p className="rounded-2xl border border-line bg-surface/60 p-6 text-center text-sm text-muted">{c.noResults}</p>;
 
   return (
@@ -45,6 +48,7 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
             <th scope="col" className="px-4 py-3 font-medium">{c.students.class}</th>
             <th scope="col" className="px-4 py-3 font-medium">{c.form.medium}</th>
             {showQuiz && <th scope="col" className="px-4 py-3 font-medium">{c.teacher.quizzes}</th>}
+            {showPopQuiz && <th scope="col" className="px-4 py-3 font-medium">{c.teacher.popQuizzes}</th>}
             <th scope="col" className="px-4 py-3 font-medium">{c.students.lastSignIn}</th>
           </tr>
         </thead>
@@ -84,6 +88,25 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
                         {c.teacher.quizCount(s.quiz.quizzes, s.quiz.chapters)} · {formatWhen(s.quiz.lastAt, locale, c.never)}
                       </span>
                     </>
+                  ) : (
+                    <span className="text-muted">{c.teacher.noQuizzes}</span>
+                  )}
+                </td>
+              )}
+              {showPopQuiz && (
+                <td className="px-4 py-2.5">
+                  {s.popQuiz && s.popQuiz.length > 0 ? (
+                    <ul className="flex flex-col gap-0.5 text-xs">
+                      {s.popQuiz.map((pq) => (
+                        <li key={pq.chapterId} className="flex items-baseline gap-1.5">
+                          <span className="font-medium tabular-nums">
+                            {pq.correct}/{pq.total}
+                          </span>
+                          <span className="text-muted">({Math.round((100 * pq.correct) / pq.total)}%)</span>
+                          <span className="truncate text-muted">· {pq.title[locale]}</span>
+                        </li>
+                      ))}
+                    </ul>
                   ) : (
                     <span className="text-muted">{c.teacher.noQuizzes}</span>
                   )}

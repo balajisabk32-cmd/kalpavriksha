@@ -13,8 +13,11 @@ import {
 } from "@phosphor-icons/react/ssr";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { useLocale } from "@/components/locale-provider";
+import { useIsStaff } from "@/components/session-user";
 import type { Explanation } from "@/lib/explanation";
+import { PracticeMarkdown } from "@/modules/practice/practice-markdown";
 import { ExplanationView } from "./explanation-view";
+import { PopQuizEditor } from "./pop-quiz-editor";
 
 /**
  * "Watch & read": the chapter's YouTube explanations beside its textbook pages.
@@ -32,6 +35,15 @@ type LessonVideo = {
   medium: Medium;
   unitTitle?: string;
 };
+type PopOption = { key: string; text: string };
+type StudentPopQuestion = {
+  id: number;
+  videoId: number;
+  chapterId: string;
+  atSeconds: number;
+  question: string;
+  options: PopOption[];
+};
 type LessonData = {
   medium: Medium;
   otherMedium: Medium | null;
@@ -39,6 +51,7 @@ type LessonData = {
   subjectVideos: LessonVideo[];
   textbook: { id: number; title: string; startPage: number; endPage: number; pages: number | null; url: string } | null;
   watched: Record<number, { seconds: number; completed: boolean }>;
+  popQuestions?: StudentPopQuestion[];
   explanation: { medium: Medium; status: "draft" | "published"; data: Explanation } | null;
 };
 
@@ -68,6 +81,13 @@ const COPY = {
     openBook: "Open the full book",
     bookFailed: "The textbook couldn't be shown here.",
     readingPages: "Loading pages…",
+    popTitle: "Quick check",
+    popCorrect: "Correct!",
+    popWrong: (k: string) => `Not quite — the answer is (${k}).`,
+    popWhy: "Why",
+    popContinue: "Continue video",
+    popSaving: "Checking…",
+    popError: "Couldn't check your answer. Try again or continue.",
   },
   ta: {
     title: "பார்த்துப் படி",
@@ -94,6 +114,13 @@ const COPY = {
     openBook: "முழு நூலைத் திற",
     bookFailed: "பாடநூலை இங்கே காட்ட முடியவில்லை.",
     readingPages: "பக்கங்கள் ஏற்றப்படுகின்றன…",
+    popTitle: "விரைவு வினா",
+    popCorrect: "சரி!",
+    popWrong: (k: string) => `இல்லை — சரியான விடை (${k}).`,
+    popWhy: "ஏன்",
+    popContinue: "காணொளியைத் தொடர்",
+    popSaving: "சரிபார்க்கிறது…",
+    popError: "விடையைச் சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும் அல்லது தொடரவும்.",
   },
 } as const;
 
@@ -102,6 +129,7 @@ const FOCUS =
 
 export function LessonMedia({ chapterId }: { chapterId: string }) {
   const { locale } = useLocale();
+  const isStaff = useIsStaff();
   const c = COPY[locale];
   const [medium, setMedium] = useState<Medium | null>(null);
   const [state, setState] = useState<
@@ -204,7 +232,12 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
   const videoPane = (
     <div className="flex min-w-0 flex-col gap-3">
       {current ? (
-        <VideoPlayer key={current.id} video={current} onProgress={markWatched} />
+        <VideoPlayer
+          key={current.id}
+          video={current}
+          popQuestions={(data.popQuestions ?? []).filter((q) => q.videoId === current.id)}
+          onProgress={markWatched}
+        />
       ) : (
         <Empty icon="video" text={c.noVideo} />
       )}
@@ -297,6 +330,14 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
           </div>
         </div>
       </section>
+      {isStaff && (
+        <PopQuizEditor
+          chapterId={chapterId}
+          medium={data.medium}
+          videos={[...data.videos, ...data.subjectVideos]}
+          onChanged={() => setAttempt((n) => n + 1)}
+        />
+      )}
     </>
   );
 }
@@ -385,6 +426,8 @@ function VideoList({
 type YTPlayer = {
   getCurrentTime(): number;
   getDuration(): number;
+  pauseVideo(): void;
+  playVideo(): void;
   destroy(): void;
 };
 type YTNamespace = {
@@ -443,16 +486,40 @@ function report(videoId: number, seconds: number, duration: number) {
  */
 function VideoPlayer({
   video,
+  popQuestions,
   onProgress,
 }: {
   video: LessonVideo;
+  popQuestions: StudentPopQuestion[];
   onProgress: (id: number, seconds: number, completed: boolean) => void;
 }) {
   const { locale } = useLocale();
   const c = COPY[locale];
   const [started, setStarted] = useState(false);
   const [failed, setFailed] = useState(false);
+  const [activePop, setActivePop] = useState<StudentPopQuestion | null>(null);
+  const [popPick, setPopPick] = useState<string | null>(null);
+  const [popChecking, setPopChecking] = useState(false);
+  const [popResult, setPopResult] = useState<{ right: boolean; answer: string; explanation: string } | null>(null);
+  const [popError, setPopError] = useState(false);
+
   const host = useRef<HTMLDivElement>(null);
+  const playerRef = useRef<YTPlayer | null>(null);
+  const popQuestionsRef = useRef(popQuestions);
+  popQuestionsRef.current = popQuestions;
+  const activePopRef = useRef<StudentPopQuestion | null>(null);
+  activePopRef.current = activePop;
+  const answeredIdsRef = useRef<Set<number>>(new Set());
+  const lastTimeRef = useRef<number>(0);
+
+  useEffect(() => {
+    answeredIdsRef.current = new Set();
+    lastTimeRef.current = 0;
+    setActivePop(null);
+    setPopPick(null);
+    setPopResult(null);
+    setPopError(false);
+  }, [video.id]);
 
   useEffect(() => {
     if (!started || !host.current) return;
@@ -460,6 +527,7 @@ function VideoPlayer({
     // The player's methods only exist once YouTube says it is ready.
     let ready = false;
     let timer: ReturnType<typeof setInterval> | null = null;
+    let popTimer: ReturnType<typeof setInterval> | null = null;
     let cancelled = false;
     const send = () => {
       if (!player || !ready) return;
@@ -468,6 +536,25 @@ function VideoPlayer({
       if (d > 0) {
         report(video.id, t, d);
         onProgress(video.id, t, t >= d * 0.9);
+      }
+    };
+    const checkPop = () => {
+      if (!player || !ready || activePopRef.current) return;
+      const now = player.getCurrentTime();
+      const prev = lastTimeRef.current;
+      lastTimeRef.current = now;
+      if (now < prev) return; // sought backwards
+      for (const q of popQuestionsRef.current) {
+        if (answeredIdsRef.current.has(q.id)) continue;
+        const crossed = (prev < q.atSeconds && now >= q.atSeconds && now - prev <= 2.5) || (q.atSeconds === 0 && prev === 0 && now >= 0.2);
+        if (crossed) {
+          player.pauseVideo();
+          setPopPick(null);
+          setPopResult(null);
+          setPopError(false);
+          setActivePop(q);
+          break;
+        }
       }
     };
     const mount = document.createElement("div");
@@ -489,13 +576,18 @@ function VideoPlayer({
           events: {
             onReady: () => {
               ready = true;
+              playerRef.current = player;
             },
             onStateChange: (e) => {
               if (e.data === YT.PlayerState.PLAYING) {
+                lastTimeRef.current = player?.getCurrentTime() ?? 0;
                 timer ??= setInterval(send, 15_000);
+                popTimer ??= setInterval(checkPop, 400);
               } else {
                 if (timer) clearInterval(timer);
                 timer = null;
+                if (popTimer) clearInterval(popTimer);
+                popTimer = null;
                 if (e.data === YT.PlayerState.PAUSED || e.data === YT.PlayerState.ENDED) send();
               }
             },
@@ -506,11 +598,44 @@ function VideoPlayer({
     return () => {
       cancelled = true;
       if (timer) clearInterval(timer);
+      if (popTimer) clearInterval(popTimer);
       send();
+      playerRef.current = null;
       if (typeof player?.destroy === "function") player.destroy();
       mount.remove();
     };
   }, [started, video, locale, onProgress]);
+
+  const answerPop = async (key: string) => {
+    if (!activePop || popChecking || popResult) return;
+    setPopPick(key);
+    setPopChecking(true);
+    setPopError(false);
+    try {
+      const r = await fetch("/api/pop-quiz/answer", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ questionId: activePop.id, selectedKey: key }),
+      });
+      if (!r.ok) throw new Error(String(r.status));
+      const d = (await r.json()) as { right: boolean; answer: string; explanation: string };
+      answeredIdsRef.current.add(activePop.id);
+      setPopResult(d);
+    } catch {
+      setPopError(true);
+    } finally {
+      setPopChecking(false);
+    }
+  };
+
+  const resumeVideo = () => {
+    if (activePop) answeredIdsRef.current.add(activePop.id);
+    setActivePop(null);
+    setPopPick(null);
+    setPopResult(null);
+    setPopError(false);
+    playerRef.current?.playVideo();
+  };
 
   const watchUrl = video.youtubeId
     ? `https://www.youtube.com/watch?v=${video.youtubeId}`
@@ -545,6 +670,76 @@ function VideoPlayer({
               <Play size={28} weight="fill" aria-hidden />
             </span>
           </button>
+        )}
+        {activePop && (
+          <div
+            role="dialog"
+            aria-label={c.popTitle}
+            className="absolute inset-0 z-20 flex flex-col justify-center overflow-y-auto bg-surface/95 p-4 backdrop-blur-sm sm:p-6"
+          >
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-violet">{c.popTitle}</p>
+            <div className="mt-2 text-sm font-medium sm:text-base">
+              <PracticeMarkdown text={activePop.question} />
+            </div>
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
+              {activePop.options.map((opt) => {
+                const picked = popPick === opt.key;
+                const isAnswer = popResult?.answer === opt.key;
+                const cls = popResult
+                  ? isAnswer
+                    ? "border-success bg-success/15 font-semibold"
+                    : picked
+                      ? "border-danger bg-danger/15"
+                      : "border-line opacity-60"
+                  : picked
+                    ? "border-violet bg-violet/15"
+                    : "border-line hover:bg-violet/[0.08]";
+                return (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    disabled={popChecking || Boolean(popResult)}
+                    onClick={() => void answerPop(opt.key)}
+                    className={`flex min-h-10 items-start gap-2 rounded-xl border px-3 py-2 text-left text-sm transition-colors ${FOCUS} ${cls}`}
+                  >
+                    <span className="font-mono text-xs font-bold uppercase text-muted">({opt.key})</span>
+                    <span className="min-w-0 flex-1">
+                      <PracticeMarkdown text={opt.text} />
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+            {popChecking && <p className="mt-3 text-xs text-muted">{c.popSaving}</p>}
+            {popError && (
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                <p className="text-xs text-danger">{c.popError}</p>
+                <button type="button" onClick={resumeVideo} className={`min-h-9 rounded-lg border border-line px-3 text-xs font-semibold ${FOCUS}`}>
+                  {c.popContinue}
+                </button>
+              </div>
+            )}
+            {popResult && (
+              <div className="mt-3 flex flex-col gap-2 rounded-xl border border-line bg-bg/60 p-3 text-sm">
+                <p className={popResult.right ? "font-semibold text-success" : "font-semibold text-danger"}>
+                  {popResult.right ? c.popCorrect : c.popWrong(popResult.answer)}
+                </p>
+                {popResult.explanation && (
+                  <p className="text-xs text-muted">
+                    <span className="font-semibold text-text">{c.popWhy}: </span>
+                    {popResult.explanation}
+                  </p>
+                )}
+                <button
+                  type="button"
+                  onClick={resumeVideo}
+                  className={`mt-1 w-fit rounded-xl bg-purple-600 px-4 py-2 text-xs font-semibold text-white hover:bg-purple-700 ${FOCUS}`}
+                >
+                  {c.popContinue}
+                </button>
+              </div>
+            )}
+          </div>
         )}
       </div>
       <div className="flex flex-wrap items-start justify-between gap-2">

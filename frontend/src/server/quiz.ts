@@ -73,6 +73,19 @@ export async function quizSize(db: Database, o: PoolOpts): Promise<number> {
   return (await mcqSets(db, o)).reduce((n, s) => n + s.mcqCount, 0);
 }
 
+/** All unique MCQs in the chapter's question bank (for teachers building pop quizzes or assignments). */
+export async function chapterQuestionBank(db: Database, o: PoolOpts): Promise<QuizQuestion[]> {
+  const sets = await mcqSets(db, o);
+  const all = (await Promise.all(sets.map((s) => setQuestions(db, s.id)))).flat();
+  const seen = new Set<string>();
+  return all.filter((q) => {
+    const k = q.q.replace(/\s+/g, " ").trim().toLowerCase();
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
 /** A fresh quiz: up to QUIZ_SIZE questions, spread over the chapter's sets. */
 export async function buildQuiz(db: Database, o: PoolOpts): Promise<QuizQuestion[]> {
   const sets = await mcqSets(db, o);
