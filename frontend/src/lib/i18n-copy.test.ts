@@ -2,6 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 import { NOT_FOUND_COPY } from "@/app/not-found";
+import { PRIVACY_COPY } from "@/app/privacy/privacy-view";
 import { COPY as SIGN_IN_COPY } from "@/app/sign-in/sign-in-form";
 import { HOME_COPY } from "@/components/landing/home-copy";
 import { COPY as LEARNER_CARD_COPY } from "@/components/learner-card";
@@ -105,6 +106,7 @@ const SUITES: [string, { en: unknown; ta: unknown }][] = [
   ["APP_COPY", APP_COPY],
   ["HOME_COPY", HOME_COPY],
   ["NOT_FOUND_COPY", NOT_FOUND_COPY],
+  ["PRIVACY_COPY", PRIVACY_COPY],
   ["SETUP_COPY", SETUP_COPY],
   ["SWITCHER_COPY", SWITCHER_COPY],
   ["SIGN_IN_COPY", SIGN_IN_COPY],

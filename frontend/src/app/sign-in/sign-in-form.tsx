@@ -20,6 +20,7 @@ export const COPY = {
     submit: "Sign in",
     working: "Signing in…",
     forgot: "Forgot your password? Ask your teacher or the Kalpavriksha office to reset it.",
+    privacy: "Privacy notice for parents",
     home: "Kalpavriksha home",
     errors: {
       missing: "Enter your username and password.",
@@ -39,6 +40,7 @@ export const COPY = {
     submit: "உள்நுழை",
     working: "உள்நுழைகிறது…",
     forgot: "கடவுச்சொல் மறந்துவிட்டதா? உங்கள் ஆசிரியரிடமோ கல்பவிருட்சம் அலுவலகத்திலோ புதிதாக அமைக்கக் கேளுங்கள்.",
+    privacy: "பெற்றோருக்கான தனியுரிமை அறிவிப்பு",
     home: "கல்பவிருட்சம் முகப்பு",
     errors: {
       missing: "பயனர் பெயரையும் கடவுச்சொல்லையும் உள்ளிடுங்கள்.",
@@ -149,6 +151,11 @@ export function SignInForm({ next }: { next: string }) {
           </form>
 
           <p className="mt-5 text-xs leading-relaxed text-muted">{c.forgot}</p>
+          <p className="mt-3 text-xs">
+            <Link href="/privacy" className="text-muted underline underline-offset-4 hover:text-text">
+              {c.privacy}
+            </Link>
+          </p>
         </div>
       </main>
     </div>

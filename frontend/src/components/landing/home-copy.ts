@@ -41,6 +41,7 @@ export const HOME_COPY = {
     trustTitle: "Run by Kalpavriksha Seva Trust",
     trustBody: "A free learning service for students in Tamil Nadu. There are no fees for any student.",
     open: "Open",
+    privacy: "Privacy notice",
     rights: "Kalpavriksha Seva Trust",
   },
   ta: {
@@ -82,6 +83,7 @@ export const HOME_COPY = {
     trustTitle: "கல்பவிருக்ஷா சேவா அறக்கட்டளை நடத்துகிறது",
     trustBody: "தமிழ்நாட்டு மாணவர்களுக்கான இலவசக் கற்றல் சேவை. எந்த மாணவருக்கும் கட்டணம் இல்லை.",
     open: "திற",
+    privacy: "தனியுரிமை அறிவிப்பு",
     rights: "கல்பவிருக்ஷா சேவா அறக்கட்டளை",
   },
 } as const satisfies Record<Locale, unknown>;

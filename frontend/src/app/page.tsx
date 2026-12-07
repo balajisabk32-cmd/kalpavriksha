@@ -197,9 +197,14 @@ export default function Home() {
           <p>
             © {new Date().getFullYear()} {c.rights}
           </p>
-          <Link href="/sign-in" className={`rounded font-medium text-text underline-offset-4 hover:underline ${FOCUS}`}>
-            {signInShort}
-          </Link>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/privacy" className={`rounded underline-offset-4 hover:text-text hover:underline ${FOCUS}`}>
+              {c.privacy}
+            </Link>
+            <Link href="/sign-in" className={`rounded font-medium text-text underline-offset-4 hover:underline ${FOCUS}`}>
+              {signInShort}
+            </Link>
+          </div>
         </div>
       </footer>
 
