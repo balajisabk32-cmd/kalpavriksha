@@ -8,7 +8,7 @@ import { useReadAloud } from "@/components/read-aloud";
 import { voteAnalogy } from "@/lib/progress";
 import { THEME_EMOJI, THEME_LABEL, type LifeLinkConcept } from "./life-link";
 
-const COPY = {
+export const COPY = {
   en: {
     label: "Life Link",
     sub: "this idea in real life",

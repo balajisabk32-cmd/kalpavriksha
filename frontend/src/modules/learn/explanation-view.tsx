@@ -4,7 +4,7 @@ import { BookBookmark, CaretDown, Lightbulb, ListChecks, Question, Sparkle } fro
 import { useLocale } from "@/components/locale-provider";
 import type { Explanation } from "@/lib/explanation";
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Understand the chapter",
     lead: "Simple explanations with examples from everyday life.",

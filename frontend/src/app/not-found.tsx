@@ -1,80 +1,94 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowLeft, BookOpenText, House } from "@phosphor-icons/react/ssr";
 import { BrandMark } from "@/components/brand-mark";
 import { ChromeWaves } from "@/components/landing/chrome-waves";
+import { useLocale } from "@/components/locale-provider";
+
+export const NOT_FOUND_COPY = {
+  en: {
+    brand: "Kalpavriksha",
+    home: "Home",
+    title: "Page Not Found",
+    body: "The requested page or learning resource doesn't exist or has moved to another branch.",
+    learn: "Digital Learning",
+    backHome: "Back to Home",
+    footer: "Kalpavriksha Learning Platform",
+  },
+  ta: {
+    brand: "கல்பவிருக்ஷா",
+    home: "முகப்பு",
+    title: "பக்கம் கிடைக்கவில்லை",
+    body: "நீங்கள் தேடிய பக்கம் அல்லது பாடப் பகுதி இல்லை, அல்லது வேறொரு இடத்திற்கு மாற்றப்பட்டுள்ளது.",
+    learn: "டிஜிட்டல் கற்றல்",
+    backHome: "முகப்புக்குத் திரும்பு",
+    footer: "கல்பவிருக்ஷா கற்றல் தளம்",
+  },
+} as const;
 
 export default function NotFound() {
+  const { locale } = useLocale();
+  const c = NOT_FOUND_COPY[locale];
+
   return (
-    <div className="relative min-h-screen bg-[#070312] text-white flex flex-col justify-between overflow-hidden">
+    <div className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#070312] text-white">
       <ChromeWaves />
 
       {/* Header */}
-      <header className="relative z-10 mx-auto w-full max-w-[1200px] px-6 py-6 flex items-center justify-between">
-        <Link
-          href="/"
-          className="group flex items-center gap-3 transition-opacity hover:opacity-90"
-        >
-          <div className="relative size-10 shrink-0 overflow-hidden rounded-xl bg-purple-950/60 p-1.5 border border-purple-500/30 shadow-[0_0_12px_rgba(168,85,247,0.3)]">
+      <header className="relative z-10 mx-auto flex w-full max-w-[1200px] items-center justify-between px-6 py-6">
+        <Link href="/" className="group flex items-center gap-3 transition-opacity hover:opacity-90">
+          <div className="relative size-10 shrink-0 overflow-hidden rounded-xl border border-purple-500/30 bg-purple-950/60 p-1.5 shadow-[0_0_12px_rgba(168,85,247,0.3)]">
             <BrandMark className="size-full text-purple-400" />
           </div>
           <div>
-            <span className="font-display text-base font-bold tracking-tight text-white block">
-              Kalpavriksha
-            </span>
-            <span className="font-mono text-[10px] text-purple-300/60 block">
-              கல்விருக்ஷா
-            </span>
+            <span className="block font-display text-base font-bold tracking-tight text-white">{c.brand}</span>
+            <span className="block font-mono text-[10px] text-purple-300/60">கல்பவிருக்ஷா</span>
           </div>
         </Link>
 
         <Link
           href="/"
-          className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 font-mono text-xs text-purple-200 hover:bg-white/[0.08] transition-colors"
+          className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 font-mono text-xs text-purple-200 transition-colors hover:bg-white/[0.08]"
         >
           <House size={14} />
-          <span>Home</span>
+          <span>{c.home}</span>
         </Link>
       </header>
 
       {/* Main 404 Hero */}
-      <main className="relative z-10 mx-auto w-full max-w-md px-6 py-12 flex flex-col items-center text-center">
+      <main className="relative z-10 mx-auto flex w-full max-w-md flex-col items-center px-6 py-12 text-center">
         <div className="relative mb-6">
           <div className="pointer-events-none absolute -inset-6 rounded-full bg-purple-600/20 blur-2xl" />
-          <span className="relative font-display text-[96px] sm:text-[120px] font-black leading-none tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-purple-200 to-purple-500/50 select-none">
+          <span className="relative select-none bg-gradient-to-b from-white via-purple-200 to-purple-500/50 bg-clip-text font-display text-[96px] font-black leading-none tracking-tight text-transparent sm:text-[120px]">
             404
           </span>
         </div>
 
-        <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-white mb-2">
-          Page Not Found
-        </h1>
-        <p className="font-mono text-xs sm:text-sm text-purple-300/70 max-w-sm mb-8 leading-relaxed">
-          The requested page or learning resource doesn&apos;t exist or has moved to another branch.
-        </p>
+        <h1 className="mb-2 font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">{c.title}</h1>
+        <p className="mb-8 max-w-sm font-mono text-xs leading-relaxed text-purple-300/70 sm:text-sm">{c.body}</p>
 
         {/* Quick Action Navigation */}
-        <div className="flex flex-col sm:flex-row items-center gap-3 w-full">
+        <div className="flex w-full flex-col items-center gap-3 sm:flex-row">
           <Link
             href="/m/learn"
-            className="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-purple-600 hover:bg-purple-500 px-5 py-3 font-display text-xs font-bold text-white shadow-[0_0_20px_rgba(168,85,247,0.4)] transition-all hover:scale-[1.02] active:scale-[0.98]"
+            className="inline-flex w-full flex-1 items-center justify-center gap-2 rounded-xl bg-purple-600 px-5 py-3 font-display text-xs font-bold text-white shadow-[0_0_20px_rgba(168,85,247,0.4)] transition-all hover:scale-[1.02] hover:bg-purple-500 active:scale-[0.98] sm:w-auto"
           >
             <BookOpenText size={16} weight="bold" />
-            <span>Digital Learning</span>
+            <span>{c.learn}</span>
           </Link>
           <Link
             href="/"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] px-5 py-3 font-display text-xs font-bold text-purple-200 transition-colors"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-5 py-3 font-display text-xs font-bold text-purple-200 transition-colors hover:bg-white/[0.08] sm:w-auto"
           >
             <ArrowLeft size={16} />
-            <span>Back to Home</span>
+            <span>{c.backHome}</span>
           </Link>
         </div>
       </main>
 
       {/* Footer */}
-      <footer className="relative z-10 py-6 text-center font-mono text-[11px] text-purple-300/40">
-        Kalpavriksha Learning Platform
-      </footer>
+      <footer className="relative z-10 py-6 text-center font-mono text-[11px] text-purple-300/40">{c.footer}</footer>
     </div>
   );
 }

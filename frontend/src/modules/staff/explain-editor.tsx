@@ -20,7 +20,7 @@ type Side = {
   saved: { status: "draft" | "published"; json: string; updatedAt: string } | null;
 };
 
-const COPY = {
+export const COPY = {
   en: {
     back: "Videos & textbooks",
     title: (_n: number, t: string) => `Explanation · ${t}`,

@@ -11,7 +11,7 @@ import { getModule } from "@/modules/registry";
 
 type Chapter = { subject: LocalizedText; title: LocalizedText; n: number } | null;
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Assignments and marks",
     lead: "Work your teacher set for your class, and your marks.",

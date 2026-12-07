@@ -16,7 +16,7 @@ const ICON_BTN = `grid size-11 place-items-center rounded-xl text-muted transiti
 /** Reading size steps (CSS zoom on the content, so every part grows together). */
 const SIZES = [1, 1.12, 1.25] as const;
 
-const COPY = {
+export const COPY = {
   en: {
     back: "Back to subjects",
     klass: (n: number) => `Class ${n}`,

@@ -59,7 +59,7 @@ const SUBJECT_ICON: Record<SubjectOutline["icon"], Icon> = {
   commerce: ChartLineUp,
 };
 
-const COPY = {
+export const COPY = {
   en: {
     hello: (n: string) => `Vanakkam, ${n}`,
     klass: (n: number) => `Class ${n}`,

@@ -9,7 +9,7 @@ import { localDay, recordAnswer } from "@/lib/progress";
 import type { LifeLinkConcept } from "./life-link";
 import { LifeLinkCard } from "./life-link-card";
 
-const COPY = {
+export const COPY = {
   en: {
     tryAgain: "Not quite. That option is crossed out — read the question again and try once more.",
     thinkReal: "Still not it. Think about it this way, then try again:",

@@ -32,7 +32,7 @@ type BankQuestion = {
 const FOCUS =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet focus-visible:ring-offset-2 focus-visible:ring-offset-bg";
 
-const COPY = {
+export const COPY = {
   en: {
     heading: "Pop quizzes in videos",
     lead: "Pause a video at a timestamp and ask a quick question. Teachers and admins can add, edit, or remove questions here.",

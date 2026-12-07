@@ -9,7 +9,7 @@ import { prefetchChapter, useChapterDetail } from "@/lib/curriculum-client";
 import { HintedQuestion } from "./hinted-question";
 import { lifeLinksFor } from "./life-link";
 
-const COPY = {
+export const COPY = {
   en: {
     panelTitle: "Remember what you learned",
     panelSub: "A few minutes a day stops you forgetting.",

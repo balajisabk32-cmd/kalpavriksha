@@ -55,7 +55,7 @@ type LessonData = {
   explanation: { medium: Medium; status: "draft" | "published"; data: Explanation } | null;
 };
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Watch & read",
     lead: "Watch the explanation, then read the same pages in your textbook.",

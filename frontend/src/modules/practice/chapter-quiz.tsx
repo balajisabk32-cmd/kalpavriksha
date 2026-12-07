@@ -10,7 +10,7 @@ type Stats = { attempts: number; best: number | null; last: { correct: number; t
 
 const FOCUS = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet focus-visible:ring-offset-2 focus-visible:ring-offset-bg";
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Chapter quiz",
     lead: (n: number) => `${Math.min(n, 10)} quick questions from this chapter's exercises. A new mix every time.`,

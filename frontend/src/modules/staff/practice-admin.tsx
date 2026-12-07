@@ -11,7 +11,7 @@ import { BTN_PRIMARY, BTN_SECONDARY, Card, FOCUS, INPUT, PageHeader } from "./ui
 type Medium = "en" | "ta";
 type Localized = { en: string; ta: string };
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Exercises & solutions",
     lead: "Book-back questions and exercises imported from the content folder. Publish a subject when it has been checked; link textbook chapters to lessons so they show inside the lesson.",

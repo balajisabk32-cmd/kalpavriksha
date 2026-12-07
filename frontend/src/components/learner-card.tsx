@@ -18,7 +18,7 @@ import { BADGE_INFO } from "@/modules/grow/content";
 const FOCUS = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet focus-visible:ring-offset-2 focus-visible:ring-offset-bg";
 const CARD = "rounded-2xl border border-line bg-surface p-5 sm:p-6";
 
-const COPY = {
+export const COPY = {
   en: {
     title: "My profile",
     home: "Home",

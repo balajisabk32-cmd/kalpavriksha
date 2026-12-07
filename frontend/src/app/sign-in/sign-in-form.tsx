@@ -9,7 +9,7 @@ import { useLocale } from "@/components/locale-provider";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { signInAction, type SignInState } from "./actions";
 
-const COPY = {
+export const COPY = {
   en: {
     title: "Sign in",
     lead: "Use the username and password your teacher gave you.",
