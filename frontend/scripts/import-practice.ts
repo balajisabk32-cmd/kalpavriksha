@@ -112,7 +112,7 @@ async function main() {
 
   // Pass 2: save.
   await pool(recs, 6, async ({ it, file, md, page, placed, appChapterId }, i) => {
-    if (!appChapterId) unmatched.set(placed.key, `${placed.subjectId} ${placed.medium ?? ""} ${placed.term ? `T${placed.term} ` : ""}${placed.book ? `${placed.book} ` : ""}Ch ${placed.number}: ${placed.title}`);
+    if (!appChapterId && !placed.paper) unmatched.set(placed.key, `${placed.subjectId} ${placed.medium ?? ""} ${placed.term ? `T${placed.term} ` : ""}${placed.book ? `${placed.book} ` : ""}Ch ${placed.number}: ${placed.title}`);
     const stat = perSubject.get(`${placed.subjectId} ${placed.medium ?? "—"}`) ?? { sets: 0, items: 0 };
     stat.sets++;
     stat.items += page.itemCount;

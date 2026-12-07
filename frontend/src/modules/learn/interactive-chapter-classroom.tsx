@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocale } from "@/components/locale-provider";
 import { updateProgress, useProgress } from "@/components/progress-store";
 import type { ChapterRef, CurriculumChapter, SubjectMeta } from "@/lib/curriculum";
-import { completeLesson, localDay, setLastAccessed } from "@/lib/progress";
+import { completeLesson, isBookmarked, localDay, setBookmark, setLastAccessed } from "@/lib/progress";
 import { LessonMedia } from "@/modules/learn/lesson-media";
 import { LessonExercises } from "@/modules/practice/lesson-exercises";
 import { lifeLinksFor } from "./life-link";
@@ -55,16 +55,21 @@ const COPY = {
   },
 } as const;
 
-const BOOKMARKS = "kalpa_bookmarks";
+/** Bookmarks used to be kept only on this device; they now live in the synced progress. */
+const OLD_BOOKMARKS = "kalpa_bookmarks";
 const SIZE_KEY = "kalpa_reading_size";
 
-function readBookmarks(): string[] {
+/** Moves bookmarks saved by the old version into progress, once per device. */
+function moveOldBookmarks() {
   try {
-    const list = JSON.parse(localStorage.getItem(BOOKMARKS) || "[]");
-    return Array.isArray(list) ? list.filter((x): x is string => typeof x === "string") : [];
-  } catch {
-    return [];
-  }
+    const raw = localStorage.getItem(OLD_BOOKMARKS);
+    if (raw === null) return;
+    const list: unknown = JSON.parse(raw);
+    if (Array.isArray(list)) {
+      updateProgress((p) => list.filter((x): x is string => typeof x === "string").reduce((acc, id) => (id in acc.bookmarks ? acc : setBookmark(acc, id, true)), p));
+    }
+    localStorage.removeItem(OLD_BOOKMARKS);
+  } catch {}
 }
 
 /**
@@ -97,9 +102,8 @@ export function InteractiveChapterClassroom({
       return 0;
     }
   });
-  // Bookmarks live on this device; `savedTick` re-reads them after a change.
-  const [savedTick, setSavedTick] = useState(0);
-  const saved = useMemo(() => (chapter ? readBookmarks().includes(chapter.id) : false), [chapter, savedTick]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(moveOldBookmarks, []);
+  const saved = chapter ? isBookmarked(progress, chapter.id) : false;
   const scroller = useRef<HTMLDivElement>(null);
   const isDone = chapter ? progress.lessonsDone.includes(chapter.id) : false;
   const lifeLinks = useMemo(() => (chapter ? lifeLinksFor(chapter.id) : []), [chapter]);
@@ -140,12 +144,7 @@ export function InteractiveChapterClassroom({
     } catch {}
   };
   const toggleSaved = () => {
-    const list = readBookmarks().filter((id) => id !== chapter.id);
-    const nowSaved = !saved;
-    try {
-      localStorage.setItem(BOOKMARKS, JSON.stringify(nowSaved ? [...list, chapter.id] : list));
-    } catch {}
-    setSavedTick((t) => t + 1);
+    if (chapter) updateProgress((p) => setBookmark(p, chapter.id, !saved));
   };
   const markDone = () =>
     updateProgress((p) => setLastAccessed(completeLesson(p, chapter.id, localDay()), { standard, subjectId: subject.id, chapterId: chapter.id }));

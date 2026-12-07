@@ -272,7 +272,7 @@ export const chapterExplanations = pgTable(
 // Exercises & solutions (book-back, exercises 1.1, 1.2 …) — imported content
 // ---------------------------------------------------------------------------
 
-export const PRACTICE_KINDS = ["exercise", "unit", "intext", "bookback", "additional", "misc"] as const;
+export const PRACTICE_KINDS = ["exercise", "unit", "intext", "bookback", "additional", "misc", "paper"] as const;
 export const PRACTICE_STATES = ["done", "help", "right", "wrong"] as const;
 export type PracticeState = (typeof PRACTICE_STATES)[number];
 

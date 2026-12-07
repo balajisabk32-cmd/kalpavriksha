@@ -62,3 +62,50 @@ describe("solutions pages", () => {
     ]);
   });
 });
+
+describe("previous-year exam papers", () => {
+  const md = `---
+title: Physics — March 2024 Public Examination
+exam: March 2024 Public Examination
+---
+
+## Physics — March 2024
+
+### Part I. Answer all (15 × 1 = 15)
+
+Question 1. [ch: 9] [marks: 1]
+The principle of a solar cell is
+(a) Photovoltaic action
+(b) Diffusion
+(c) Carrier flow
+(d) Recombination
+Answer:
+(a) Photovoltaic action
+
+### Part IV. Answer all (5 × 5 = 25)
+
+Question 38 (a). [ch: ?] [marks: 5]
+Explain a nuclear reactor.
+Answer:
+It controls fission.
+
+Question 38 (b). [ch: 8] [marks: 5]
+Explain moderators.
+Answer:
+They slow neutrons.
+`;
+  it("reads the exam, strips the tags into fields and keeps OR choices apart", () => {
+    const p = parsePracticePage(md, "2024-march.md");
+    expect(p).toMatchObject({ kind: "paper", number: "2024.1", title: "March 2024 Public Examination", itemCount: 3, mcqCount: 1 });
+    const [q1] = p.sections[0]!.items;
+    expect(q1).toMatchObject({ label: "1", q: "The principle of a solar cell is", ch: 9, marks: 1, mcq: { answer: "a" } });
+    expect(p.sections[1]!.items.map((i) => [i.label, i.ch, i.q])).toEqual([
+      ["38 (a)", null, "Explain a nuclear reactor."],
+      ["38 (b)", 8, "Explain moderators."],
+    ]);
+  });
+  it("orders papers newest first, model before March before June", () => {
+    const order = ["2023.2", "2024.1", "2024.0", "2024.2"].sort((a, b) => practiceOrder("paper", a) - practiceOrder("paper", b));
+    expect(order).toEqual(["2024.0", "2024.1", "2024.2", "2023.2"]);
+  });
+});

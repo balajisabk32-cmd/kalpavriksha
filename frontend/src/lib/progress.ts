@@ -78,6 +78,8 @@ export type Progress = {
   readonly review: Readonly<Record<string, ReviewItem>>;
   /** "Did this help?" votes on Life Link analogy cards: 1 = helped, -1 = didn't. */
   readonly analogyVotes: Readonly<Record<string, 1 | -1>>;
+  /** Saved chapters: true = saved, false = un-saved (kept so the removal wins when devices merge). */
+  readonly bookmarks: Readonly<Record<string, boolean>>;
 };
 
 /**
@@ -106,6 +108,7 @@ export const EMPTY_PROGRESS: Progress = {
   activeDays: [],
   review: {},
   analogyVotes: {},
+  bookmarks: {},
 };
 
 export const XP = { lesson: 20, song: 10, quizCorrect: 10, activity: 15, reviewCorrect: 5 } as const;
@@ -315,6 +318,13 @@ export function voteAnalogy(p: Progress, analogyId: string, vote: 1 | -1 | null)
   return { ...p, analogyVotes };
 }
 
+export function setBookmark(p: Progress, chapterId: string, saved: boolean): Progress {
+  if ((p.bookmarks[chapterId] ?? false) === saved) return p;
+  return { ...p, bookmarks: { ...p.bookmarks, [chapterId]: saved } };
+}
+
+export const isBookmarked = (p: Progress, chapterId: string) => p.bookmarks[chapterId] === true;
+
 // ---------- Defensive parsing of stored data ----------
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null;
@@ -380,6 +390,13 @@ function parseReview(v: unknown): Record<string, ReviewItem> {
   return out;
 }
 
+function parseBookmarks(v: unknown): Record<string, boolean> {
+  if (!isObj(v)) return {};
+  const out: Record<string, boolean> = {};
+  for (const [id, saved] of Object.entries(v)) if (typeof saved === "boolean" && id.length <= 80) out[id] = saved;
+  return out;
+}
+
 function parseVotes(v: unknown): Record<string, 1 | -1> {
   if (!isObj(v)) return {};
   const out: Record<string, 1 | -1> = {};
@@ -402,6 +419,7 @@ export function parseProgress(raw: unknown): Progress {
     activeDays: strings(raw.activeDays),
     review: parseReview(raw.review),
     analogyVotes: parseVotes(raw.analogyVotes),
+    bookmarks: parseBookmarks(raw.bookmarks),
   };
 }
 
@@ -428,5 +446,6 @@ export function mergeProgress(local: Progress, remote: Progress): Progress {
     activeDays: union(remote.activeDays, local.activeDays).sort(),
     review: { ...remote.review, ...local.review },
     analogyVotes: { ...remote.analogyVotes, ...local.analogyVotes },
+    bookmarks: { ...remote.bookmarks, ...local.bookmarks },
   };
 }

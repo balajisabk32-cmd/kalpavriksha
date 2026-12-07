@@ -1256,3 +1256,241 @@ html {
     display: none !important;
   }
 }
+
+/* ========================================================================= */
+/* Landing motion: CSS-only 3D and scroll effects (no WebGL).                 */
+/* Only transform and opacity animate. Reduced motion and calm keep it still. */
+/* ========================================================================= */
+
+/* Scroll reveal. Only `scroll-motion.ts` sets the hidden state, and only on */
+/* elements below the fold, so nothing is invisible without JS.              */
+[data-reveal] {
+  transition:
+    opacity 0.7s var(--ease-out),
+    transform 0.7s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+[data-reveal-state="hidden"] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+}
+[data-reveal="scale"][data-reveal-state="hidden"] {
+  transform: scale(0.9) translate3d(0, 10px, 0);
+}
+
+/* Icon tiles flip up out of the page as their item arrives. */
+.kp-flip-host {
+  perspective: 600px;
+}
+.kp-flip {
+  transform-origin: 50% 100%;
+  transition: transform 0.8s var(--ease-bounce);
+  transition-delay: calc(var(--i, 0) * 70ms + 120ms);
+}
+[data-reveal-state="hidden"] .kp-flip {
+  transform: rotateX(-75deg);
+}
+
+/* Hero entrance: a short rise, once, on load. */
+.kp-enter {
+  animation: kp-enter 0.6s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 80ms);
+}
+@keyframes kp-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+}
+
+/* Hero: three chapter screens stacked in depth. */
+.kp-stack {
+  perspective: 1400px;
+  padding-top: 4.5rem;
+  padding-left: 0.75rem;
+  --tilt-x: 5deg;
+  --tilt-y: -6deg;
+}
+@media (min-width: 640px) {
+  .kp-stack {
+    padding-left: 0;
+    --tilt-y: -10deg;
+  }
+}
+@media (min-width: 1024px) {
+  .kp-stack {
+    --tilt-x: 8deg;
+    --tilt-y: -16deg;
+  }
+}
+.kp-stack-inner {
+  transform-style: preserve-3d;
+  transform: rotateX(calc(var(--tilt-x) * (1 - var(--p, 0) * 0.7) - var(--ty, 0) * 10deg))
+    rotateY(calc(var(--tilt-y) * (1 - var(--p, 0) * 0.7) + var(--tx, 0) * 14deg));
+}
+.kp-layer {
+  grid-area: 1 / 1;
+}
+.kp-layer-1 {
+  transform: translateZ(0);
+}
+.kp-layer-2 {
+  align-self: start;
+  transform: translate3d(calc(6% + var(--p, 0) * 6%), calc(-2.6rem - var(--p, 0) * 1.4rem), -60px);
+  opacity: 0.96;
+}
+.kp-layer-3 {
+  align-self: start;
+  transform: translate3d(calc(12% + var(--p, 0) * 10%), calc(-5rem - var(--p, 0) * 2.6rem), -120px);
+  opacity: 0.9;
+}
+.kp-pop {
+  margin: 0 0 -1rem -0.5rem;
+  max-width: 92%;
+  transform: translateZ(calc(60px + var(--p, 0) * 30px));
+}
+
+/* Module rows: the icon tile turns toward the pointer on hover. */
+.kp-row {
+  perspective: 500px;
+}
+.kp-row-icon {
+  transition: transform 0.35s var(--ease-out);
+}
+@media (hover: hover) {
+  .kp-row:hover .kp-row-icon {
+    transform: rotateY(-22deg) rotateX(8deg) translateZ(10px);
+  }
+}
+
+/* How-to-start: the path to the next step draws as it scrolls in. */
+.kp-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 44px;
+  bottom: -1.75rem;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--violet);
+  opacity: 0.35;
+  transform-origin: 50% 0;
+}
+@media (min-width: 640px) {
+  .kp-step:not(:last-child)::after {
+    left: 48px;
+    top: 19px;
+    bottom: auto;
+    width: calc(100% - 56px + 2rem);
+    height: 2px;
+    transform-origin: 0 50%;
+  }
+}
+@supports (animation-timeline: view()) {
+  .kp-step:not(:last-child)::after {
+    animation: kp-draw-y linear both;
+    animation-timeline: view();
+    animation-range: entry 30% cover 50%;
+  }
+  @media (min-width: 640px) {
+    .kp-step:not(:last-child)::after {
+      animation-name: kp-draw-x;
+    }
+  }
+}
+@keyframes kp-draw-y {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes kp-draw-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Reading progress bar under the sticky header (scroll-driven, no JS). */
+.kp-scroll-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  .kp-scroll-progress {
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background: var(--violet);
+    transform-origin: 0 50%;
+    animation: kp-draw-x linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* Current section in the header nav. */
+.kp-nav-dot {
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 16px;
+  height: 2px;
+  margin-left: -8px;
+  border-radius: 2px;
+  background: var(--violet);
+  transform: scaleX(0);
+  transition: transform 0.25s var(--ease-out);
+}
+[aria-current] > .kp-nav-dot {
+  transform: scaleX(1);
+}
+
+/* Phone menu and back-to-top. */
+.kp-menu:not([hidden]) {
+  animation: kp-enter 0.2s var(--ease-out) both;
+}
+.kp-top {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(0, 12px, 0) scale(0.9);
+  transition:
+    opacity 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out),
+    background-color 0.15s;
+}
+.kp-top[data-show="true"] {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  .kp-flip,
+  .kp-top,
+  .kp-nav-dot,
+  .kp-row-icon {
+    transition: none !important;
+  }
+  .kp-enter,
+  .kp-menu:not([hidden]),
+  .kp-step::after {
+    animation: none !important;
+  }
+}
+html[data-calm="true"] .kp-enter,
+html[data-calm="true"] .kp-menu:not([hidden]),
+html[data-calm="true"] .kp-step::after {
+  animation: none !important;
+}
+html[data-calm="true"] .kp-flip,
+html[data-calm="true"] .kp-row-icon {
+  transform: none !important;
+  transition: none !important;
+}
+@media print {
+  [data-reveal-state="hidden"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

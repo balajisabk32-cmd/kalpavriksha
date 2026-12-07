@@ -342,7 +342,7 @@ function SubjectView({ subjectId }: { subjectId: string }) {
                       <li key={ch.id} className={`${CARD} p-4 sm:p-5`}>
                         <div className="flex flex-wrap items-start justify-between gap-2">
                           <h3 className="min-w-0 flex-1 font-semibold">
-                            <span className="mr-2 text-violet tabular-nums">{ch.number}.</span>
+                            {ch.number > 0 && <span className="mr-2 text-violet tabular-nums">{ch.number}.</span>}
                             {ch.title}
                           </h3>
                           {ch.status !== "published" && <span className="rounded-md bg-amber-400/15 px-2 py-0.5 text-[11px] font-medium">{c.draft}</span>}
@@ -438,7 +438,7 @@ function SetView({ setId }: { setId: number }) {
         <div className="flex flex-wrap items-start justify-between gap-2">
           <div className="min-w-0">
             <p className="truncate text-xs text-muted">
-              {[c.classN(chapter.standard), chapter.term ? c.term(chapter.term) : null, chapter.book, `${c.chapter(chapter.number)}: ${chapter.title}`].filter(Boolean).join(" · ")}
+              {[c.classN(chapter.standard), chapter.term ? c.term(chapter.term) : null, chapter.book, chapter.number > 0 ? `${c.chapter(chapter.number)}: ${chapter.title}` : chapter.title].filter(Boolean).join(" · ")}
             </p>
             <h1 className="font-display text-xl font-bold tracking-tight sm:text-2xl">{set.kind === "exercise" ? `${c.kinds.exercise} ${set.number}` : set.kind === "unit" ? `${c.kinds.unit} ${set.number}` : set.kind === "bookback" && set.title !== "Book-back questions" ? set.title : (c.kinds[set.kind] ?? set.title)}</h1>
           </div>

@@ -3,7 +3,7 @@
  * linked to an app chapter. Answers are checked again on the server before the
  * score is saved, and each answer also counts as practice on that question.
  */
-import { and, desc, eq, sql } from "drizzle-orm";
+import { and, desc, eq, inArray, sql } from "drizzle-orm";
 import { subjectLanguage } from "@/lib/subject-language";
 import type { Database } from "./db/connect";
 import { practiceProgress, quizAttempts, type Medium } from "./db/schema";
@@ -122,4 +122,26 @@ export async function quizStats(db: Database, userId: string, chapterId: string)
     .where(where);
   const [last] = await db.select({ correct: quizAttempts.correct, total: quizAttempts.total }).from(quizAttempts).where(where).orderBy(desc(quizAttempts.createdAt), desc(quizAttempts.id)).limit(1);
   return { attempts: agg?.attempts ?? 0, best: agg?.best ?? null, last: last ?? null };
+}
+
+export type QuizSummary = { quizzes: number; chapters: number; average: number; lastAt: string };
+
+/**
+ * For the teacher's class list: per student, quizzes taken, chapters quizzed,
+ * the average score (whole %) over all attempts, and when the last one was.
+ */
+export async function quizSummaries(db: Database, userIds: readonly string[]): Promise<Map<string, QuizSummary>> {
+  if (!userIds.length) return new Map();
+  const rows = await db
+    .select({
+      userId: quizAttempts.userId,
+      quizzes: sql<number>`count(*)::int`,
+      chapters: sql<number>`count(distinct ${quizAttempts.chapterId})::int`,
+      average: sql<number>`round(100.0 * sum(${quizAttempts.correct}) / nullif(sum(${quizAttempts.total}), 0))::int`,
+      lastAt: sql<string>`max(${quizAttempts.createdAt})`,
+    })
+    .from(quizAttempts)
+    .where(inArray(quizAttempts.userId, [...userIds]))
+    .groupBy(quizAttempts.userId);
+  return new Map(rows.map((r) => [r.userId, { quizzes: r.quizzes, chapters: r.chapters, average: r.average ?? 0, lastAt: new Date(r.lastAt).toISOString() }]));
 }

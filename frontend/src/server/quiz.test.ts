@@ -4,7 +4,7 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { createDatabase, type Database } from "./db/connect";
 import { createStudent } from "./people";
 import { placeItem, practiceForSubject, savePracticeSet, setProgress, setSubjectPublished, type StoredSet } from "./practice";
-import { buildQuiz, mcqExplanation, quizSize, quizStats, submitQuiz } from "./quiz";
+import { buildQuiz, mcqExplanation, quizSize, quizStats, quizSummaries, submitQuiz } from "./quiz";
 import { fileStore } from "./storage";
 
 const placed = placeItem({
@@ -80,5 +80,12 @@ describe("chapter quizzes", () => {
     expect(await setProgress(db, userId, setId)).toEqual({ 1: "right", 2: "wrong" });
     await submitQuiz(db, { ...o, answers: [{ setId, item: 3, key: "b" }] });
     expect(await quizStats(db, userId, "c10-math-ch1")).toEqual({ attempts: 2, best: 100, last: { correct: 1, total: 1 } });
+
+    // The teacher's class list: 2 right out of 3 answered over both quizzes = 67%.
+    const other = (await createStudent(db, { displayName: "Meena", standard: 10, medium: "en" }, null)).userId;
+    const summary = await quizSummaries(db, [userId, other]);
+    expect(summary.get(userId)).toMatchObject({ quizzes: 2, chapters: 1, average: 67 });
+    expect(summary.has(other)).toBe(false);
+    expect(await quizSummaries(db, [])).toEqual(new Map());
   });
 });

@@ -21,4 +21,10 @@ describe("mergeProgress", () => {
     const remote = base({ xp: 120, lessonsDone: ["x"] });
     expect(mergeProgress(EMPTY_PROGRESS, remote)).toMatchObject({ xp: 120, lessonsDone: ["x"] });
   });
+
+  it("bookmarks: saved on either device, and an un-save on this device wins", () => {
+    const local = base({ bookmarks: { a: false, b: true } });
+    const remote = base({ bookmarks: { a: true, c: true } });
+    expect(mergeProgress(local, remote).bookmarks).toEqual({ a: false, b: true, c: true });
+  });
 });

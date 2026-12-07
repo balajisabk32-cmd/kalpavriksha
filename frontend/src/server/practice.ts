@@ -31,6 +31,12 @@ const SUBJECTS: Record<string, string> = {
   economics: "economics",
   "computer-applications": "comp-app",
   "computer-science": "comp-sci",
+  // Exam papers use the app's own subject ids.
+  math: "math",
+  social: "social",
+  "business-math": "business-math",
+  "comp-app": "comp-app",
+  "comp-sci": "comp-sci",
 };
 const BOOKS: Record<string, string> = { "bio-botany": "Bio-Botany", "bio-zoology": "Bio-Zoology" };
 
@@ -44,6 +50,8 @@ export type ManifestItem = {
   medium: string | null;
   term: string | null;
   status: string;
+  /** "paper" for previous-year exam papers (handoff/papers); absent for exercises. */
+  kind?: string;
 };
 
 export type PlacedItem = {
@@ -57,7 +65,12 @@ export type PlacedItem = {
   title: string;
   /** Tamil / English: the lesson within the unit (its title, and 1.x number when given). */
   lesson?: { title: string; sub: number | null };
+  /** Previous-year exam papers: one group per subject and medium, listed after the chapters. */
+  paper?: true;
 };
+
+/** Where the papers group sits: after every chapter (positions are term × 1000 + chapter). */
+export const PAPERS_POSITION = 99_000;
 
 /** Where a content file belongs, or why it can't be placed. */
 export function placeItem(it: ManifestItem, firstHeading = ""): PlacedItem | { skip: string } {
@@ -69,6 +82,20 @@ export function placeItem(it: ManifestItem, firstHeading = ""): PlacedItem | { s
   const lang = subjectLanguage(subjectId);
   const medium: Medium | null = lang ? null : it.medium === "tamil-medium" ? "ta" : it.medium === "english-medium" ? "en" : null;
   if (!lang && !medium) return { skip: "no medium" };
+  if (it.kind === "paper") {
+    const ta = lang === "ta" || medium === "ta";
+    return {
+      key: [subjectId, medium ?? "-", "papers"].join("|"),
+      standard: it.class_num,
+      subjectId,
+      medium,
+      book: null,
+      term: null,
+      number: 0,
+      title: ta ? "முந்தைய ஆண்டு வினாத்தாள்கள்" : "Previous-year question papers",
+      paper: true,
+    };
+  }
   // Chapter: from the folder ("chapter-01-…") or, for one-file chapters, the file name.
   const chapterSlug = it.chapter_folder ?? it.file_name.replace(/\.md$/i, "");
   const num = Number(/chapter-(\d+)/.exec(chapterSlug)?.[1] ?? /Chapter\s*(\d+)/i.exec(it.chapter ?? "")?.[1] ?? 0);
@@ -123,6 +150,7 @@ const words = (s: string) =>
  * term and chapter number ("Term 2 - Ch 1"). Null when nothing is close enough.
  */
 export function matchAppChapter(p: PlacedItem): string | null {
+  if (p.paper) return null;
   const std = p.standard;
   const subject = subjectsFor(std).find((s) => s.id === p.subjectId);
   if (!subject) return null;
@@ -176,7 +204,7 @@ export async function savePracticeSet(db: Database, s: SetInput) {
       title: p.title,
       appChapterId: s.appChapterId,
       status: s.publish ? "published" : "draft",
-      position: (p.term ?? 0) * 1000 + p.number,
+      position: p.paper ? PAPERS_POSITION : (p.term ?? 0) * 1000 + p.number,
     })
     .onConflictDoUpdate({
       target: practiceChapters.key,

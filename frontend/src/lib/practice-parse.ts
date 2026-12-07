@@ -8,7 +8,7 @@
  * markers ("Answer:", "Solution:", "தீர்வு:", "விடை:"), which every page uses.
  */
 
-export type PracticeKind = "exercise" | "unit" | "intext" | "bookback" | "additional" | "misc";
+export type PracticeKind = "exercise" | "unit" | "intext" | "bookback" | "additional" | "misc" | "paper";
 
 export type PracticeItem = {
   /** As printed: "1", "2(ii)", "(iii)". */
@@ -19,6 +19,9 @@ export type PracticeItem = {
   a: string;
   /** Multiple choice: the options and the correct key, so it can be answered interactively. */
   mcq?: { options: { key: string; text: string }[]; answer: string };
+  /** Exam papers: the textbook unit the question comes from (null when the paper says "?"), and its marks. */
+  ch?: number | null;
+  marks?: number;
 };
 
 export type PracticeSection = { title: string | null; note?: string; items: PracticeItem[] };
@@ -77,6 +80,12 @@ function sectionTitle(raw: string): string {
 
 function kindOf(meta: Record<string, string>, fileName: string): { kind: PracticeKind; number: string; title: string } {
   const base = fileName.replace(/\.md$/i, "");
+  // Previous-year exam papers: 2024-march.md, 2024-june.md, model-2025.md. Number = year.session, for ordering.
+  if (meta.exam) {
+    const year = /(\d{4})/.exec(base)?.[1] ?? "0";
+    const session = /model/i.test(base) ? 0 : /june|july|supp/i.test(base) ? 2 : 1;
+    return { kind: "paper", number: `${year}.${session}`, title: meta.exam };
+  }
   const ex = /^exercise-(\d+(?:\.\d+)*[a-z]?)$/.exec(base);
   if (ex) {
     const n = ex[1]!;
@@ -234,7 +243,17 @@ function tidy(s: string): string {
     .trim();
 }
 
+/** "(b). [ch: 8] [marks: 5]" at the start of an exam question: the OR choice joins the label, the tags become fields. */
+const PAPER_TAGS = /^\s*(?:\(([a-z]|அ|ஆ)\)\.?\s*)?((?:\[(?:ch|marks):\s*[^\]]*\]\s*)+)/i;
+
 function finishItem(label: string, qRaw: string, aRaw: string): PracticeItem {
+  const tags = PAPER_TAGS.exec(qRaw);
+  if (tags) {
+    const ch = /\[ch:\s*(\d+)\s*\]/i.exec(tags[2]!)?.[1];
+    const marks = /\[marks:\s*(\d+)\s*\]/i.exec(tags[2]!)?.[1];
+    const item = finishItem(tags[1] ? `${label} (${tags[1]})` : label, qRaw.slice(tags[0].length), aRaw);
+    return { ...item, ch: ch ? Number(ch) : null, ...(marks ? { marks: Number(marks) } : {}) };
+  }
   const q = tidy(qRaw);
   const a = tidy(aRaw);
   const qLines = q.split("\n");
@@ -258,6 +277,11 @@ function finishItem(label: string, qRaw: string, aRaw: string): PracticeItem {
 
 /** Sort key so 1.2 < 1.10 and unit exercises come after the numbered ones. */
 export function practiceOrder(kind: PracticeKind, number: string): number {
+  // Papers: newest year first; in a year the model paper, then March, then June.
+  if (kind === "paper") {
+    const [year, session] = number.split(".").map(Number);
+    return 6_000_000 + (3000 - (year || 3000)) * 10 + (session || 0);
+  }
   const base = { intext: 0, exercise: 1, unit: 2, misc: 3, bookback: 4, additional: 5 }[kind] * 1_000_000;
   const parts = number.split(".").map(Number);
   return base + (parts[0] || 0) * 1000 + (parts[1] || 0);

@@ -17,6 +17,8 @@ export type StudentListItem = {
   section: string | null;
   lastLoginAt: string | null;
   locked: boolean;
+  /** Chapter-quiz results; only on the teacher's class list (undefined elsewhere, null = none taken). */
+  quiz?: { quizzes: number; chapters: number; average: number; lastAt: string } | null;
 };
 
 export function useGroupName() {
@@ -29,6 +31,7 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
   const c = useStaffCopy();
   const { locale } = useLocale();
   const groupName = useGroupName();
+  const showQuiz = students.some((s) => s.quiz !== undefined);
   if (students.length === 0) return <p className="rounded-2xl border border-line bg-surface/60 p-6 text-center text-sm text-muted">{c.noResults}</p>;
 
   return (
@@ -41,6 +44,7 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
             <th scope="col" className="px-4 py-3 font-medium">{c.students.username}</th>
             <th scope="col" className="px-4 py-3 font-medium">{c.students.class}</th>
             <th scope="col" className="px-4 py-3 font-medium">{c.form.medium}</th>
+            {showQuiz && <th scope="col" className="px-4 py-3 font-medium">{c.teacher.quizzes}</th>}
             <th scope="col" className="px-4 py-3 font-medium">{c.students.lastSignIn}</th>
           </tr>
         </thead>
@@ -71,6 +75,20 @@ export function StudentsTable({ students, admin }: { students: readonly StudentL
                 )}
               </td>
               <td className="px-4 py-2.5">{c.mediumShort[s.medium]}</td>
+              {showQuiz && (
+                <td className="px-4 py-2.5">
+                  {s.quiz ? (
+                    <>
+                      <span className="font-medium tabular-nums">{s.quiz.average}%</span>
+                      <span className="block text-xs text-muted">
+                        {c.teacher.quizCount(s.quiz.quizzes, s.quiz.chapters)} · {formatWhen(s.quiz.lastAt, locale, c.never)}
+                      </span>
+                    </>
+                  ) : (
+                    <span className="text-muted">{c.teacher.noQuizzes}</span>
+                  )}
+                </td>
+              )}
               <td className="px-4 py-2.5 text-muted">{formatWhen(s.lastLoginAt, locale, c.never)}</td>
             </tr>
           ))}

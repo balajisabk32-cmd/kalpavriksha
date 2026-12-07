@@ -30,6 +30,16 @@ describe("placing content", () => {
     expect(placeItem(item({ class_num: 11, subject: "social-science" }))).toEqual({ skip: "no c11-social in the app" });
   });
 
+  it("puts exam papers in one group per subject and medium, after the chapters", () => {
+    const paper = (subject: string, medium: string | null) =>
+      placeItem({ class_num: 12, subject, medium, kind: "paper", file_name: "2024-march.md", relative_path: "x", chapter: null, chapter_folder: null, term: null, status: "done" });
+    expect(paper("physics", "tamil-medium")).toMatchObject({ key: "c12-physics|ta|papers", medium: "ta", number: 0, paper: true, title: "முந்தைய ஆண்டு வினாத்தாள்கள்" });
+    expect(paper("comp-sci", "english-medium")).toMatchObject({ subjectId: "c12-comp-sci", title: "Previous-year question papers" });
+    expect(paper("english", null)).toMatchObject({ key: "c12-english|-|papers", medium: null });
+    const placed = paper("physics", "english-medium");
+    expect("skip" in placed ? placed : matchAppChapter(placed)).toBeNull();
+  });
+
   it("links term-based chapters by term and number", () => {
     const p = placeItem(item({ class_num: 4, term: "term-2", chapter: "Chapter 1: Multiplication", chapter_folder: "chapter-01-multiplication" }));
     expect(matchAppChapter(p as never)).toBe("c4-math-ch3"); // "Term 2 - Ch 1"

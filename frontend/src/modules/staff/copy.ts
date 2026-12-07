@@ -162,10 +162,13 @@ const en = {
 
   teacher: {
     title: "Classes",
-    lead: "Open any class to see its lessons or its students. Marks and assignments arrive in a later update.",
+    lead: "Open any class to see its lessons or its students. Each class list shows students' chapter-quiz scores; assignments arrive in a later update.",
     openLessons: "Open lessons",
     seeStudents: "Students",
     studentsIn: (n: number) => `Students in Class ${n}`,
+    quizzes: "Chapter quizzes",
+    quizCount: (q: number, ch: number) => `${q} ${q === 1 ? "quiz" : "quizzes"}, ${ch} ${ch === 1 ? "chapter" : "chapters"}`,
+    noQuizzes: "None yet",
   },
 
   content: {
@@ -436,10 +439,13 @@ const ta: StaffCopy = {
 
   teacher: {
     title: "வகுப்புகள்",
-    lead: "எந்த வகுப்பையும் திறந்து அதன் பாடங்களையோ மாணவர்களையோ பாருங்கள். மதிப்பெண்களும் ஒப்படைப்புகளும் அடுத்த புதுப்பிப்பில் வரும்.",
+    lead: "எந்த வகுப்பையும் திறந்து அதன் பாடங்களையோ மாணவர்களையோ பாருங்கள். மாணவர் பட்டியலில் பாடத் தேர்வு மதிப்பெண்கள் உள்ளன; ஒப்படைப்புகள் அடுத்த புதுப்பிப்பில் வரும்.",
     openLessons: "பாடங்களைத் திற",
     seeStudents: "மாணவர்கள்",
     studentsIn: (n: number) => `வகுப்பு ${n} மாணவர்கள்`,
+    quizzes: "பாடத் தேர்வுகள்",
+    quizCount: (q: number, ch: number) => `${q} தேர்வுகள், ${ch} பாடங்கள்`,
+    noQuizzes: "இன்னும் இல்லை",
   },
 
   content: {

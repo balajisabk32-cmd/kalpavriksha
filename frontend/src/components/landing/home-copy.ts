@@ -3,7 +3,7 @@ import type { Locale } from "@/lib/i18n";
 /** Landing page words, English and Tamil. Claims here must stay true to the product. */
 export const HOME_COPY = {
   en: {
-    nav: { inside: "Inside a chapter", subjects: "Subjects", start: "How to start" },
+    nav: { inside: "Inside a chapter", subjects: "Subjects", start: "How to start", menu: "Open menu", close: "Close menu", top: "Back to top" },
     title: ["Every chapter, explained.", "In Tamil and English."],
     lead: "Free lessons, videos, step-by-step solutions and quizzes for Tamil Nadu State Board students, Class 4 to 12.",
     signIn: "Sign in to learn",
@@ -44,7 +44,7 @@ export const HOME_COPY = {
     rights: "Kalpavriksha Seva Trust",
   },
   ta: {
-    nav: { inside: "பாடத்தின் உள்ளே", subjects: "பாடங்கள்", start: "தொடங்குவது எப்படி" },
+    nav: { inside: "பாடத்தின் உள்ளே", subjects: "பாடங்கள்", start: "தொடங்குவது எப்படி", menu: "பட்டியலைத் திற", close: "பட்டியலை மூடு", top: "மேலே செல்" },
     title: ["ஒவ்வொரு பாடமும் விளக்கமாக.", "தமிழிலும் ஆங்கிலத்திலும்."],
     lead: "தமிழ்நாடு மாநிலப் பாடத்திட்ட மாணவர்களுக்கு, 4 முதல் 12 ஆம் வகுப்பு வரை — இலவசப் பாடங்கள், காணொளிகள், படிப்படியான தீர்வுகள், வினாடி வினாக்கள்.",
     signIn: "உள்நுழைந்து கற்கத் தொடங்கு",
