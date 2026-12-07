@@ -101,6 +101,8 @@ describe("video pop quizzes", () => {
 
     const a2 = await answerPopQuestion(db, { userId: s10, questionId: r2!.id, selectedKey: "b", studentStandard: 10 });
     expect(a2).toEqual({ right: false, answer: "a", explanation: "Because m." });
+    // Answering again after seeing the answer gives feedback but keeps the first (wrong) answer as the score.
+    expect((await answerPopQuestion(db, { userId: s10, questionId: r2!.id, selectedKey: "a", studentStandard: 10 }))!.right).toBe(true);
 
     const summary = await popQuizSummaries(db, [s10, s9]);
     expect(summary.get(s10)).toHaveLength(1);

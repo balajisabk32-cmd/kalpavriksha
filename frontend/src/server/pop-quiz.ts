@@ -164,10 +164,8 @@ export async function answerPopQuestion(
   await db
     .insert(videoPopAnswers)
     .values({ userId: input.userId, questionId: q.id, selectedKey: input.selectedKey, right, answeredAt: now })
-    .onConflictDoUpdate({
-      target: [videoPopAnswers.userId, videoPopAnswers.questionId],
-      set: { selectedKey: input.selectedKey, right, answeredAt: now },
-    });
+    // The first answer is the score: answering again after seeing the correct one only gets feedback.
+    .onConflictDoNothing({ target: [videoPopAnswers.userId, videoPopAnswers.questionId] });
 
   return { right, answer: q.answer, explanation: q.explanation };
 }
