@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useActionState, useState } from "react";
 import { createStaffAction, resetPasswordAction, runPromotionAction, setArchivedAction, setPromotionDateAction, type FormState } from "@/app/admin/actions";
 import { useLocale } from "@/components/locale-provider";
+import { ClassLinks } from "./assignments";
 import { StudentsTable, type StudentListItem } from "./students-list";
 import { BTN_DANGER, BTN_PRIMARY, BTN_SECONDARY, Card, ErrorNote, Field, FOCUS, formatWhen, INPUT, LoginSlips, PageHeader, SavedNote, useStaffCopy } from "./ui";
 
@@ -238,10 +239,13 @@ export function TeacherClassStudentsPage({ standard, students }: { standard: num
         title={c.teacher.studentsIn(standard)}
         lead={c.count(students.length)}
         actions={
-          <Link href={`/m/learn?class=${standard}`} className={BTN_PRIMARY}>
-            <BookOpen size={18} aria-hidden />
-            {c.teacher.openLessons}
-          </Link>
+          <>
+            <ClassLinks standard={standard} />
+            <Link href={`/m/learn?class=${standard}`} className={BTN_PRIMARY}>
+              <BookOpen size={18} aria-hidden />
+              {c.teacher.openLessons}
+            </Link>
+          </>
         }
       />
       <StudentsTable students={students} admin={false} />

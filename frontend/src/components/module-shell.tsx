@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, Fire, IdentificationCard } from "@phosphor-icons/react/ssr";
+import { ArrowLeft, ClipboardText, Fire, IdentificationCard } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
 import { type ReactNode } from "react";
 import { Avatar } from "@/components/avatar";
@@ -21,6 +21,7 @@ import { accentOf } from "@/modules/accents";
 function ProgressPill() {
   const { t } = useLocale();
   const progress = useProgress();
+  const session = useSessionUser();
   const days = streak(progress.activeDays, localDay());
 
   return (
@@ -34,6 +35,16 @@ function ProgressPill() {
           {days}
           <span className="sr-only">{t.streak}</span>
         </span>
+      )}
+      {session.status === "ready" && session.user.role === "student" && (
+        <Link
+          href="/assignments"
+          aria-label={t.assignments}
+          title={t.assignments}
+          className="grid size-11 place-items-center rounded-xl border border-line bg-surface transition-colors duration-150 hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet"
+        >
+          <ClipboardText size={20} className="text-violet" aria-hidden />
+        </Link>
       )}
       <Link
         href="/me"
@@ -84,7 +95,7 @@ export function ModuleShell({
           <header className="flex flex-wrap items-center justify-between gap-3 border-b border-line pb-3">
             <div className="flex items-center gap-2">
               <Link
-                href="/"
+                href={session.status === "ready" && session.user.role !== "student" ? `/${session.user.role}` : "/m/learn"}
                 className="group flex h-11 items-center gap-2 rounded-xl px-2 text-sm font-semibold transition-colors duration-150 hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet"
               >
                 <ArrowLeft size={16} className="transition-transform duration-200 group-hover:-translate-x-0.5" />

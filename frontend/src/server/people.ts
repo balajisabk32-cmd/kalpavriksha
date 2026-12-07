@@ -32,7 +32,9 @@ export class InputError extends Error {
       | "last_admin"
       | "video_link"
       | "pages"
-      | "file",
+      | "file"
+      | "assignment"
+      | "marks",
     readonly field?: string,
   ) {
     super(code);

@@ -1831,8 +1831,25 @@ function PersonalisedLearnDashboard({
   const [switcherOpen, setSwitcherOpen] = useState(false);
   const [filter, setFilter] = useState<string>("subjects"); // "subjects" | "all" | subject.id
   const searchParams = useSearchParams();
-  // Chapter classroom dialog is strictly closed by default, opening only when a chapter is touched/clicked
-  const [openChapterId, setOpenChapterId] = useState<string | null>(null);
+  // The open chapter lives in `?chapter=`, so the phone's Back button closes it and links can open one.
+  const openChapterId = searchParams?.get("chapter") ?? null;
+  const pushedChapter = useRef(false);
+  const setChapterUrl = (id: string | null, push: boolean) => {
+    const url = new URL(window.location.href);
+    if (id) url.searchParams.set("chapter", id);
+    else url.searchParams.delete("chapter");
+    window.history[push ? "pushState" : "replaceState"](null, "", url);
+  };
+  const openChapter = (id: string) => {
+    setChapterUrl(id, !openChapterId);
+    if (!openChapterId) pushedChapter.current = true;
+  };
+  const closeChapter = () => {
+    if (pushedChapter.current) {
+      pushedChapter.current = false;
+      window.history.back();
+    } else setChapterUrl(null, false);
+  };
 
   // Active Standard (defaults to Class 8 as in Digital Learning template)
   const [overrideStandard, setOverrideStandard] = useState<number | null>(null);
@@ -1955,7 +1972,7 @@ function PersonalisedLearnDashboard({
         allFlatChapters={allFlatChapters}
         filter={filter}
         setFilter={setFilter}
-        onOpenChapter={(chapterId) => setOpenChapterId(chapterId)}
+        onOpenChapter={openChapter}
         onOpenStandardSwitcher={isStaff ? () => setSwitcherOpen(true) : undefined}
         onSelectStandard={handleStandardChange}
         continueRecord={continueRecord}
@@ -1977,8 +1994,8 @@ function PersonalisedLearnDashboard({
         chapterId={openChapterId}
         currentStandard={currentStandard}
         currentChapters={currentChapterRefs}
-        onClose={() => setOpenChapterId(null)}
-        onSelectChapter={(chId) => setOpenChapterId(chId)}
+        onClose={closeChapter}
+        onSelectChapter={openChapter}
       />
     </div>
   );

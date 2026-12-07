@@ -1,7 +1,7 @@
 "use server";
 
 import { cookies } from "next/headers";
-import { redirect } from "next/navigation";
+import { redirect, RedirectType } from "next/navigation";
 import { clearSessionCookie, homeFor, safeNext, setSessionCookie } from "@/server/auth/current-user";
 import { authenticate, createSession, deleteSession, SESSION_COOKIE } from "@/server/auth/session";
 import { getDb } from "@/server/db";
@@ -27,12 +27,13 @@ export async function signInAction(_prev: SignInState, form: FormData): Promise<
     console.error("sign-in failed", err);
     return { error: "server", username };
   }
-  redirect(destination);
+  // replace: Back from the first page must not return to the sign-in form.
+  redirect(destination, RedirectType.replace);
 }
 
 export async function signOutAction() {
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   if (token) await deleteSession(await getDb(), token);
   await clearSessionCookie();
-  redirect("/sign-in");
+  redirect("/sign-in", RedirectType.replace);
 }

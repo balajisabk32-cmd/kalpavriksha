@@ -51,6 +51,7 @@ export type Copy = {
   readonly level: string;
   readonly streak: string;
   readonly myCard: string;
+  readonly assignments: string;
   readonly makeCard: string;
   readonly signOut: string;
   readonly loading: string;
@@ -109,6 +110,7 @@ export const COPY = {
     level: "Level",
     streak: "day streak",
     myCard: "My learner card",
+    assignments: "Assignments and marks",
     makeCard: "Make your card",
     signOut: "Sign out",
     loading: "Loading…",
@@ -162,6 +164,7 @@ export const COPY = {
     level: "நிலை",
     streak: "நாள் தொடர்",
     myCard: "என் மாணவர் அட்டை",
+    assignments: "ஒப்படைப்புகளும் மதிப்பெண்களும்",
     makeCard: "உன் அட்டையை உருவாக்கு",
     signOut: "வெளியேறு",
     loading: "ஏற்றப்படுகிறது…",
