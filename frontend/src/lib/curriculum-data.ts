@@ -14500,7 +14500,7 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
           {
             id: "c9-science-ch22",
             chapterNumber: 22,
-            title: {"en": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்)", "ta": "பாடம் 22: கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்", "hi": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்)"},
+            title: {"en": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) (Extra – not in the current textbook)", "ta": "பாடம் 22: கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள் (கூடுதல் – தற்போதைய பாடநூலில் இல்லை)", "hi": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) (Extra – not in the current textbook)"},
             summary: {"en": "What a computer is, its parts (input, output, CPU, memory), and hardware versus software.", "ta": "கணினி என்றால் என்ன, அதன் பாகங்கள் (உள்ளீடு, வெளியீடு, மையச் செயலகம், நினைவகம்), வன்பொருள் மற்றும் மென்பொருள்.", "hi": "What a computer is, its parts (input, output, CPU, memory), and hardware versus software."},
             lessonLines: [
               "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
