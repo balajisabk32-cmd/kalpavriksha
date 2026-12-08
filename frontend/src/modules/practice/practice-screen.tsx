@@ -301,7 +301,9 @@ function SubjectView({ subjectId }: { subjectId: string }) {
 
   const groups = useMemo(() => {
     const out: { key: string; label: string | null; chapters: ChapterSummary[] }[] = [];
-    for (const ch of data?.chapters ?? []) {
+    const all = data?.chapters ?? [];
+    // Previous-year papers (chapter 0) cover the whole subject: list them after the chapters.
+    for (const ch of [...all.filter((x) => x.number > 0), ...all.filter((x) => x.number === 0)]) {
       const label = [ch.term ? c.term(ch.term) : null, ch.book].filter(Boolean).join(" · ") || null;
       const g = out.find((x) => x.label === label);
       if (g) g.chapters.push(ch);

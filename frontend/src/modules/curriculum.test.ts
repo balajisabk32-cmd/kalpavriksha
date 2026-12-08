@@ -71,7 +71,7 @@ describe("Standard-wise Curriculum Engine (Class 1 to 12)", () => {
     expect(subjects4.find((s) => s.id === "c4-english")?.chapters.length).toBe(6);
     expect(subjects4.find((s) => s.id === "c4-math")?.chapters.length).toBe(6);
     expect(subjects4.find((s) => s.id === "c4-science")?.chapters.length).toBe(6);
-    expect(subjects4.find((s) => s.id === "c4-social")?.chapters.length).toBe(6);
+    expect(subjects4.find((s) => s.id === "c4-social")?.chapters.length).toBe(7);
 
     const subjects5 = getSubjectsForStandard(5);
     const codes5 = subjects5.map((s) => s.code);
@@ -80,7 +80,7 @@ describe("Standard-wise Curriculum Engine (Class 1 to 12)", () => {
     expect(subjects5.find((s) => s.id === "c5-english")?.chapters.length).toBe(6);
     expect(subjects5.find((s) => s.id === "c5-math")?.chapters.length).toBe(6);
     expect(subjects5.find((s) => s.id === "c5-science")?.chapters.length).toBe(6);
-    expect(subjects5.find((s) => s.id === "c5-social")?.chapters.length).toBe(6);
+    expect(subjects5.find((s) => s.id === "c5-social")?.chapters.length).toBe(8);
 
     // Must NOT contain higher secondary streams like Physics or Accountancy
     expect(codes4).not.toContain("PHY-11");
@@ -130,7 +130,7 @@ describe("Standard-wise Curriculum Engine (Class 1 to 12)", () => {
     expect(c7English?.chapters[0]?.title.en).toContain("Eidgah");
 
     const c7Math = subjects.find((s) => s.id === "c7-math");
-    expect(c7Math?.chapters.length).toBe(10);
+    expect(c7Math?.chapters.length).toBe(16);
 
     const c7Science = subjects.find((s) => s.id === "c7-science");
     expect(c7Science?.chapters.length).toBe(10);
@@ -179,7 +179,7 @@ describe("Standard-wise Curriculum Engine (Class 1 to 12)", () => {
     expect(c9Math?.chapters.length).toBe(9);
 
     const c9Science = subjects.find((s) => s.id === "c9-science");
-    expect(c9Science?.chapters.length).toBe(10);
+    expect(c9Science?.chapters.length).toBe(22);
 
     const c9Social = subjects.find((s) => s.id === "c9-social");
     expect(c9Social?.chapters.length).toBe(9);

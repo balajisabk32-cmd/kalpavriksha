@@ -1,5 +1,5 @@
 /**
- * The full Class 1–12 curriculum (696 chapters with lesson text, practice
+ * The full Class 1–12 curriculum (717 chapters with lesson text, practice
  * questions and resources, ~1.5 MB as JSON).
  *
  * SERVER AND TESTS ONLY. Client components get this through the API
@@ -4930,6 +4930,29 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
             ]
           },
           {
+            id: "c4-social-ch7",
+            chapterNumber: 7,
+            title: {"en": "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities)", "ta": "பருவம் 1 - பாடம் 3: நகராட்சி மற்றும் மாநகராட்சி", "hi": "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities)"},
+            summary: {"en": "How towns and cities govern themselves: municipality, corporation, mayor and councillors, and the services they provide.", "ta": "நகராட்சி, மாநகராட்சி, மேயர், மாமன்ற உறுப்பினர்கள் மற்றும் அவை வழங்கும் சேவைகள்.", "hi": "How towns and cities govern themselves: municipality, corporation, mayor and councillors, and the services they provide."},
+            lessonLines: [
+              "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities) — Tamil Nadu State Board Samacheer Kalvi Class 4 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "buildings",
+            resources: [
+              {
+                id: "c4-social-ch7-pdf",
+                title: { en: "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities) Textbook PDF", ta: "பருவம் 1 - பாடம் 3: நகராட்சி மற்றும் மாநகராட்சி பாடநூல் (PDF)", hi: "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
             id: "c4-social-ch3",
             chapterNumber: 3,
             title: {"en":"Term 2 - Ch 1: Philanthropists of Ancient Tamil Nadu (The Seven Great Vallals)","ta":"பருவம் 2 - பாடம் 1: கடையேழு வள்ளல்கள் (பாரி, பேகன், காரி)","hi":"Term 2 - Ch 1: Seven Great Philanthropists"},
@@ -6326,6 +6349,29 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
             ]
           },
           {
+            id: "c5-social-ch7",
+            chapterNumber: 7,
+            title: {"en": "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate", "ta": "பருவம் 1 - பாடம் 3: வளிமண்டலம் (அடுக்குகள், வானிலை & காலநிலை)", "hi": "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate"},
+            summary: {"en": "Five layers of the atmosphere, weather and climate, heat zones, air pressure, monsoon, clouds and weather instruments.", "ta": "வளிமண்டலத்தின் ஐந்து அடுக்குகள், வானிலை மற்றும் காலநிலை, வெப்ப மண்டலங்கள், காற்றழுத்தம், பருவக்காற்று மற்றும் மேகங்கள்.", "hi": "Five layers of the atmosphere, weather and climate, heat zones, air pressure, monsoon, clouds and weather instruments."},
+            lessonLines: [
+              "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate — Tamil Nadu State Board Samacheer Kalvi Class 5 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "sun",
+            resources: [
+              {
+                id: "c5-social-ch7-pdf",
+                title: { en: "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate Textbook PDF", ta: "பருவம் 1 - பாடம் 3: வளிமண்டலம் (அடுக்குகள், வானிலை & காலநிலை) பாடநூல் (PDF)", hi: "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
             id: "c5-social-ch3",
             chapterNumber: 3,
             title: {"en":"Term 2 - Ch 1: Ancient Excavations in Tamil Nadu (Adichanallur, Arikamedu, Keeladi)","ta":"பருவம் 2 - பாடம் 1: தமிழ்நாட்டின் தொல்பொருள் அகழாய்வுகள்","hi":"Term 2 - Ch 1: Ancient Excavations in TN"},
@@ -6482,6 +6528,29 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
                   ta: "நெய்வேலி லிக்னைட் கார்ப்பரேஷன் (NLC) நிலக்கரியை அகழ்ந்தெடுத்து அனல் மின்சாரம் தயாரித்துத் தமிழ்நாடு முழுவதும் வழங்குகிறது.",
                   hi: "நெய்வேலி லிக்னைட் கார்ப்பரேஷன் (NLC) நிலக்கரியை அகழ்ந்தெடுத்து அனல் மின்சாரம் தயாரித்துத் தமிழ்நாடு முழுவதும் வழங்குகிறது."
                 }
+              }
+            ]
+          },
+          {
+            id: "c5-social-ch8",
+            chapterNumber: 8,
+            title: {"en": "Term 3 - Ch 3: Educational Rights - Right to Education", "ta": "பருவம் 3 - பாடம் 3: கல்வி உரிமைகள்", "hi": "Term 3 - Ch 3: Educational Rights - Right to Education"},
+            summary: {"en": "Every child's right to free and compulsory education, the Right to Education Act and schemes that help children study.", "ta": "ஒவ்வொரு குழந்தைக்கும் இலவச, கட்டாயக் கல்வி உரிமை, கல்வி உரிமைச் சட்டம் மற்றும் கல்வி உதவித் திட்டங்கள்.", "hi": "Every child's right to free and compulsory education, the Right to Education Act and schemes that help children study."},
+            lessonLines: [
+              "Term 3 - Ch 3: Educational Rights - Right to Education — Tamil Nadu State Board Samacheer Kalvi Class 5 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "graduation",
+            resources: [
+              {
+                id: "c5-social-ch8-pdf",
+                title: { en: "Term 3 - Ch 3: Educational Rights - Right to Education Textbook PDF", ta: "பருவம் 3 - பாடம் 3: கல்வி உரிமைகள் பாடநூல் (PDF)", hi: "Term 3 - Ch 3: Educational Rights - Right to Education पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
               }
             ]
           }
@@ -9684,6 +9753,52 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
             ]
           },
           {
+            id: "c7-math-ch11",
+            chapterNumber: 11,
+            title: {"en": "Term 1 - Ch 5: Geometry (வடிவியல்)", "ta": "பருவம் 1 - பாடம் 5: வடிவியல்", "hi": "Term 1 - Ch 5: Geometry (வடிவியல்)"},
+            summary: {"en": "Term 1 geometry: pairs of angles, transversals and parallel lines, and the angle sum of a triangle.", "ta": "பருவம் 1 வடிவியல்: கோணச் சோடிகள், குறுக்குவெட்டி மற்றும் இணைகோடுகள், முக்கோணத்தின் கோணங்களின் கூடுதல்.", "hi": "Term 1 geometry: pairs of angles, transversals and parallel lines, and the angle sum of a triangle."},
+            lessonLines: [
+              "Term 1 - Ch 5: Geometry (வடிவியல்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "grid",
+            resources: [
+              {
+                id: "c7-math-ch11-pdf",
+                title: { en: "Term 1 - Ch 5: Geometry (வடிவியல்) Textbook PDF", ta: "பருவம் 1 - பாடம் 5: வடிவியல் பாடநூல் (PDF)", hi: "Term 1 - Ch 5: Geometry (வடிவியல்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c7-math-ch12",
+            chapterNumber: 12,
+            title: {"en": "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்)", "ta": "பருவம் 1 - பாடம் 6: தகவல் செயலாக்கம்", "hi": "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்)"},
+            summary: {"en": "Term 1 information processing: patterns, puzzles and step-by-step logical thinking with numbers and tables.", "ta": "பருவம் 1 தகவல் செயலாக்கம்: அமைப்புகள், புதிர்கள் மற்றும் எண்கள், அட்டவணைகளைக் கொண்டு படிப்படியான தருக்கச் சிந்தனை.", "hi": "Term 1 information processing: patterns, puzzles and step-by-step logical thinking with numbers and tables."},
+            lessonLines: [
+              "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "target",
+            resources: [
+              {
+                id: "c7-math-ch12-pdf",
+                title: { en: "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்) Textbook PDF", ta: "பருவம் 1 - பாடம் 6: தகவல் செயலாக்கம் பாடநூல் (PDF)", hi: "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
             id: "c7-math-ch5",
             chapterNumber: 5,
             title: {"en":"Term 2 - Ch 1: Number System II - Decimal Numbers (தசம எண்கள்)","ta":"பருவம் 2 - பாடம் 1: தசம எண்கள்","hi":"Term 2 - Ch 1: Decimals"},
@@ -9804,6 +9919,52 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
             ]
           },
           {
+            id: "c7-math-ch13",
+            chapterNumber: 13,
+            title: {"en": "Term 2 - Ch 4: Geometry II (வடிவியல்)", "ta": "பருவம் 2 - பாடம் 4: வடிவியல் II", "hi": "Term 2 - Ch 4: Geometry II (வடிவியல்)"},
+            summary: {"en": "Term 2 geometry from the Class 7 textbook, with worked exercises.", "ta": "ஏழாம் வகுப்பு பாடநூலின் பருவம் 2 வடிவியல், தீர்க்கப்பட்ட பயிற்சிகளுடன்.", "hi": "Term 2 geometry from the Class 7 textbook, with worked exercises."},
+            lessonLines: [
+              "Term 2 - Ch 4: Geometry II (வடிவியல்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "grid",
+            resources: [
+              {
+                id: "c7-math-ch13-pdf",
+                title: { en: "Term 2 - Ch 4: Geometry II (வடிவியல்) Textbook PDF", ta: "பருவம் 2 - பாடம் 4: வடிவியல் II பாடநூல் (PDF)", hi: "Term 2 - Ch 4: Geometry II (வடிவியல்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c7-math-ch14",
+            chapterNumber: 14,
+            title: {"en": "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்)", "ta": "பருவம் 2 - பாடம் 5: தகவல் செயலாக்கம் II", "hi": "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்)"},
+            summary: {"en": "Term 2 information processing from the Class 7 textbook, with worked exercises.", "ta": "ஏழாம் வகுப்பு பாடநூலின் பருவம் 2 தகவல் செயலாக்கம், தீர்க்கப்பட்ட பயிற்சிகளுடன்.", "hi": "Term 2 information processing from the Class 7 textbook, with worked exercises."},
+            lessonLines: [
+              "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "target",
+            resources: [
+              {
+                id: "c7-math-ch14-pdf",
+                title: { en: "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்) Textbook PDF", ta: "பருவம் 2 - பாடம் 5: தகவல் செயலாக்கம் II பாடநூல் (PDF)", hi: "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
             id: "c7-math-ch8",
             chapterNumber: 8,
             title: {"en":"Term 3 - Ch 1: Number System III - Fractions & Decimals (பின்னங்கள்)","ta":"பருவம் 3 - பாடம் 1: பின்னங்கள் மற்றும் தசமங்கள்","hi":"Term 3 - Ch 1: Fractions & Decimals"},
@@ -9920,6 +10081,52 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
                   ta: "அதிக முறை தோன்றும் உறுப்பு முகடு (Mode) எனப்படும்.",
                   hi: "அதிக முறை தோன்றும் உறுப்பு முகடு (Mode) எனப்படும்."
                 }
+              }
+            ]
+          },
+          {
+            id: "c7-math-ch15",
+            chapterNumber: 15,
+            title: {"en": "Term 3 - Ch 4: Geometry III (வடிவியல்)", "ta": "பருவம் 3 - பாடம் 4: வடிவியல் III", "hi": "Term 3 - Ch 4: Geometry III (வடிவியல்)"},
+            summary: {"en": "Term 3 geometry from the Class 7 textbook, with worked exercises.", "ta": "ஏழாம் வகுப்பு பாடநூலின் பருவம் 3 வடிவியல், தீர்க்கப்பட்ட பயிற்சிகளுடன்.", "hi": "Term 3 geometry from the Class 7 textbook, with worked exercises."},
+            lessonLines: [
+              "Term 3 - Ch 4: Geometry III (வடிவியல்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "grid",
+            resources: [
+              {
+                id: "c7-math-ch15-pdf",
+                title: { en: "Term 3 - Ch 4: Geometry III (வடிவியல்) Textbook PDF", ta: "பருவம் 3 - பாடம் 4: வடிவியல் III பாடநூல் (PDF)", hi: "Term 3 - Ch 4: Geometry III (வடிவியல்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c7-math-ch16",
+            chapterNumber: 16,
+            title: {"en": "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்)", "ta": "பருவம் 3 - பாடம் 5: தகவல் செயலாக்கம் III", "hi": "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்)"},
+            summary: {"en": "Term 3 information processing from the Class 7 textbook, with worked exercises.", "ta": "ஏழாம் வகுப்பு பாடநூலின் பருவம் 3 தகவல் செயலாக்கம், தீர்க்கப்பட்ட பயிற்சிகளுடன்.", "hi": "Term 3 information processing from the Class 7 textbook, with worked exercises."},
+            lessonLines: [
+              "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்) — Tamil Nadu State Board Samacheer Kalvi Class 7 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "target",
+            resources: [
+              {
+                id: "c7-math-ch16-pdf",
+                title: { en: "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்) Textbook PDF", ta: "பருவம் 3 - பாடம் 5: தகவல் செயலாக்கம் III பாடநூல் (PDF)", hi: "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
               }
             ]
           }
@@ -14034,6 +14241,282 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
                   ta: "ரைசோபியம் பாக்டீரியா தாவரங்களுடன் கூட்டுயிர் வாழ்க்கை (Symbiosis) மேற்கொண்டு வளிமண்டல நைட்ரஜனை நிலைநிறுத்துகிறது.",
                   hi: "ரைசோபியம் பாக்டீரியா தாவரங்களுடன் கூட்டுயிர் வாழ்க்கை (Symbiosis) மேற்கொண்டு வளிமண்டல நைட்ரஜனை நிலைநிறுத்துகிறது."
                 }
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch11",
+            chapterNumber: 11,
+            title: {"en": "Ch 11: Heat (வெப்பம்)", "ta": "பாடம் 11: வெப்பம்", "hi": "Ch 11: Heat (வெப்பம்)"},
+            summary: {"en": "Heat and temperature, specific heat capacity, latent heat, thermal expansion and heat transfer (conduction, convection, radiation).", "ta": "வெப்பம் மற்றும் வெப்பநிலை, தன் வெப்ப ஏற்புத்திறன், உள்ளுறை வெப்பம், வெப்ப விரிவு மற்றும் வெப்பப் பரிமாற்றம்.", "hi": "Heat and temperature, specific heat capacity, latent heat, thermal expansion and heat transfer (conduction, convection, radiation)."},
+            lessonLines: [
+              "Ch 11: Heat (வெப்பம்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "flame",
+            resources: [
+              {
+                id: "c9-science-ch11-pdf",
+                title: { en: "Ch 11: Heat (வெப்பம்) Textbook PDF", ta: "பாடம் 11: வெப்பம் பாடநூல் (PDF)", hi: "Ch 11: Heat (வெப்பம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch12",
+            chapterNumber: 12,
+            title: {"en": "Ch 12: Sound (ஒலி)", "ta": "பாடம் 12: ஒலி", "hi": "Ch 12: Sound (ஒலி)"},
+            summary: {"en": "Production and propagation of sound, longitudinal waves, speed of sound, echo and uses of ultrasound.", "ta": "ஒலியின் தோற்றமும் பரவலும், நெட்டலைகள், ஒலியின் வேகம், எதிரொலி மற்றும் மீயொலியின் பயன்கள்.", "hi": "Production and propagation of sound, longitudinal waves, speed of sound, echo and uses of ultrasound."},
+            lessonLines: [
+              "Ch 12: Sound (ஒலி) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "waveform",
+            resources: [
+              {
+                id: "c9-science-ch12-pdf",
+                title: { en: "Ch 12: Sound (ஒலி) Textbook PDF", ta: "பாடம் 12: ஒலி பாடநூல் (PDF)", hi: "Ch 12: Sound (ஒலி) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch13",
+            chapterNumber: 13,
+            title: {"en": "Ch 13: Universe (அண்டம்)", "ta": "பாடம் 13: அண்டம்", "hi": "Ch 13: Universe (அண்டம்)"},
+            summary: {"en": "Galaxies, the solar system, Kepler's laws, satellites and India's space missions.", "ta": "விண்மீன் திரள்கள், சூரியக் குடும்பம், கெப்ளர் விதிகள், செயற்கைக்கோள்கள் மற்றும் இந்திய விண்வெளித் திட்டங்கள்.", "hi": "Galaxies, the solar system, Kepler's laws, satellites and India's space missions."},
+            lessonLines: [
+              "Ch 13: Universe (அண்டம்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "globe",
+            resources: [
+              {
+                id: "c9-science-ch13-pdf",
+                title: { en: "Ch 13: Universe (அண்டம்) Textbook PDF", ta: "பாடம் 13: அண்டம் பாடநூல் (PDF)", hi: "Ch 13: Universe (அண்டம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch14",
+            chapterNumber: 14,
+            title: {"en": "Ch 14: Atomic Structure (அணு அமைப்பு)", "ta": "பாடம் 14: அணு அமைப்பு", "hi": "Ch 14: Atomic Structure (அணு அமைப்பு)"},
+            summary: {"en": "Discovery of electrons, protons and neutrons, atomic models (Thomson, Rutherford, Bohr), atomic number, mass number and isotopes.", "ta": "எலக்ட்ரான், புரோட்டான், நியூட்ரான் கண்டுபிடிப்பு, அணு மாதிரிகள், அணு எண், நிறை எண் மற்றும் ஐசோடோப்புகள்.", "hi": "Discovery of electrons, protons and neutrons, atomic models (Thomson, Rutherford, Bohr), atomic number, mass number and isotopes."},
+            lessonLines: [
+              "Ch 14: Atomic Structure (அணு அமைப்பு) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "atom",
+            resources: [
+              {
+                id: "c9-science-ch14-pdf",
+                title: { en: "Ch 14: Atomic Structure (அணு அமைப்பு) Textbook PDF", ta: "பாடம் 14: அணு அமைப்பு பாடநூல் (PDF)", hi: "Ch 14: Atomic Structure (அணு அமைப்பு) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch15",
+            chapterNumber: 15,
+            title: {"en": "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்)", "ta": "பாடம் 15: அமிலங்கள், காரங்கள் மற்றும் உப்புகள்", "hi": "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்)"},
+            summary: {"en": "Properties and uses of acids, bases and salts, indicators, the pH scale and neutralisation.", "ta": "அமிலங்கள், காரங்கள், உப்புகளின் பண்புகளும் பயன்களும், நிறங்காட்டிகள், pH அளவுகோல் மற்றும் நடுநிலையாக்கல்.", "hi": "Properties and uses of acids, bases and salts, indicators, the pH scale and neutralisation."},
+            lessonLines: [
+              "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "flask",
+            resources: [
+              {
+                id: "c9-science-ch15-pdf",
+                title: { en: "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்) Textbook PDF", ta: "பாடம் 15: அமிலங்கள், காரங்கள் மற்றும் உப்புகள் பாடநூல் (PDF)", hi: "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch16",
+            chapterNumber: 16,
+            title: {"en": "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்)", "ta": "பாடம் 16: கார்பனும் அவற்றின் சேர்மங்களும்", "hi": "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்)"},
+            summary: {"en": "Bonding in carbon, allotropes (diamond, graphite, fullerene), hydrocarbons and everyday carbon compounds.", "ta": "கார்பனின் பிணைப்பு, புறவேற்றுமை வடிவங்கள், ஹைட்ரோகார்பன்கள் மற்றும் அன்றாட கார்பன் சேர்மங்கள்.", "hi": "Bonding in carbon, allotropes (diamond, graphite, fullerene), hydrocarbons and everyday carbon compounds."},
+            lessonLines: [
+              "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "flask",
+            resources: [
+              {
+                id: "c9-science-ch16-pdf",
+                title: { en: "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்) Textbook PDF", ta: "பாடம் 16: கார்பனும் அவற்றின் சேர்மங்களும் பாடநூல் (PDF)", hi: "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch17",
+            chapterNumber: 17,
+            title: {"en": "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்)", "ta": "பாடம் 17: பயன்பாட்டு வேதியியல்", "hi": "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்)"},
+            summary: {"en": "Chemistry in daily life: nanochemistry, radiochemistry, electrochemistry, and chemistry in medicine and agriculture.", "ta": "அன்றாட வாழ்வில் வேதியியல்: நானோ வேதியியல், கதிரியக்க வேதியியல், மின்வேதியியல், மருந்து மற்றும் வேளாண் வேதியியல்.", "hi": "Chemistry in daily life: nanochemistry, radiochemistry, electrochemistry, and chemistry in medicine and agriculture."},
+            lessonLines: [
+              "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "flask",
+            resources: [
+              {
+                id: "c9-science-ch17-pdf",
+                title: { en: "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்) Textbook PDF", ta: "பாடம் 17: பயன்பாட்டு வேதியியல் பாடநூல் (PDF)", hi: "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch18",
+            chapterNumber: 18,
+            title: {"en": "Ch 18: Animal Kingdom (விலங்குலகம்)", "ta": "பாடம் 18: விலங்குலகம்", "hi": "Ch 18: Animal Kingdom (விலங்குலகம்)"},
+            summary: {"en": "Classification of animals: the basis of classification, and invertebrate and vertebrate groups with examples.", "ta": "விலங்குகளின் வகைப்பாடு: வகைப்பாட்டின் அடிப்படை, முதுகெலும்பிலிகள் மற்றும் முதுகெலும்புள்ளவை.", "hi": "Classification of animals: the basis of classification, and invertebrate and vertebrate groups with examples."},
+            lessonLines: [
+              "Ch 18: Animal Kingdom (விலங்குலகம்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "paw",
+            resources: [
+              {
+                id: "c9-science-ch18-pdf",
+                title: { en: "Ch 18: Animal Kingdom (விலங்குலகம்) Textbook PDF", ta: "பாடம் 18: விலங்குலகம் பாடநூல் (PDF)", hi: "Ch 18: Animal Kingdom (விலங்குலகம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch19",
+            chapterNumber: 19,
+            title: {"en": "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்)", "ta": "பாடம் 19: விலங்குகளின் உறுப்பு மண்டலங்கள்", "hi": "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்)"},
+            summary: {"en": "Digestive, respiratory, circulatory, excretory, nervous and reproductive systems in animals.", "ta": "விலங்குகளின் செரிமான, சுவாச, இரத்த ஓட்ட, கழிவு நீக்க, நரம்பு மற்றும் இனப்பெருக்க மண்டலங்கள்.", "hi": "Digestive, respiratory, circulatory, excretory, nervous and reproductive systems in animals."},
+            lessonLines: [
+              "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "heart",
+            resources: [
+              {
+                id: "c9-science-ch19-pdf",
+                title: { en: "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்) Textbook PDF", ta: "பாடம் 19: விலங்குகளின் உறுப்பு மண்டலங்கள் பாடநூல் (PDF)", hi: "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch20",
+            chapterNumber: 20,
+            title: {"en": "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்)", "ta": "பாடம் 20: ஊட்டச்சத்து மற்றும் ஆரோக்கியம்", "hi": "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்)"},
+            summary: {"en": "Nutrients and a balanced diet, deficiency diseases, food adulteration and food preservation.", "ta": "ஊட்டச்சத்துகள், சரிவிகித உணவு, குறைபாட்டு நோய்கள், உணவுக் கலப்படம் மற்றும் உணவுப் பாதுகாப்பு.", "hi": "Nutrients and a balanced diet, deficiency diseases, food adulteration and food preservation."},
+            lessonLines: [
+              "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "firstaid",
+            resources: [
+              {
+                id: "c9-science-ch20-pdf",
+                title: { en: "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்) Textbook PDF", ta: "பாடம் 20: ஊட்டச்சத்து மற்றும் ஆரோக்கியம் பாடநூல் (PDF)", hi: "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch21",
+            chapterNumber: 21,
+            title: {"en": "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்)", "ta": "பாடம் 21: நுண்ணுயிரிகளின் உலகம்", "hi": "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்)"},
+            summary: {"en": "Bacteria, viruses, fungi and protozoa, useful microbes, and diseases caused by microbes.", "ta": "பாக்டீரியா, வைரஸ், பூஞ்சை, புரோட்டோசோவா, பயனுள்ள நுண்ணுயிரிகள் மற்றும் நுண்ணுயிர் நோய்கள்.", "hi": "Bacteria, viruses, fungi and protozoa, useful microbes, and diseases caused by microbes."},
+            lessonLines: [
+              "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "dna",
+            resources: [
+              {
+                id: "c9-science-ch21-pdf",
+                title: { en: "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்) Textbook PDF", ta: "பாடம் 21: நுண்ணுயிரிகளின் உலகம் பாடநூல் (PDF)", hi: "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
+              }
+            ]
+          },
+          {
+            id: "c9-science-ch22",
+            chapterNumber: 22,
+            title: {"en": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்)", "ta": "பாடம் 22: கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்", "hi": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்)"},
+            summary: {"en": "What a computer is, its parts (input, output, CPU, memory), and hardware versus software.", "ta": "கணினி என்றால் என்ன, அதன் பாகங்கள் (உள்ளீடு, வெளியீடு, மையச் செயலகம், நினைவகம்), வன்பொருள் மற்றும் மென்பொருள்.", "hi": "What a computer is, its parts (input, output, CPU, memory), and hardware versus software."},
+            lessonLines: [
+              "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) — Tamil Nadu State Board Samacheer Kalvi Class 9 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "cpu",
+            resources: [
+              {
+                id: "c9-science-ch22-pdf",
+                title: { en: "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) Textbook PDF", ta: "பாடம் 22: கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள் பாடநூல் (PDF)", hi: "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்) पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
               }
             ]
           }
@@ -19873,6 +20356,29 @@ const CURRICULUM_DATA: Record<SupportedStandard, StandardCurriculum> = {
                   ta: "பாடத்தைப் புரிந்துகொண்டு முறையான பயிற்சிகளைச் செய்வதே வெற்றியைத் தரும்.",
                   hi: "सटीक समझ और निरंतर अभ्यास से ही विषय में सफलता मिलती है।"
                 }
+              }
+            ]
+          },
+          {
+            id: "c11-comp-sci-ch17",
+            chapterNumber: 17,
+            title: {"en": "Tamil Computing", "ta": "தமிழ் கணினியியல்", "hi": "Tamil Computing"},
+            summary: {"en": "Tamil on computers: Tamil fonts and keyboards, Unicode, Tamil software and Tamil on the Internet.", "ta": "கணினியில் தமிழ்: தமிழ் எழுத்துருக்கள், விசைப்பலகைகள், ஒருங்குறி, தமிழ் மென்பொருள்கள் மற்றும் இணையத்தில் தமிழ்.", "hi": "Tamil on computers: Tamil fonts and keyboards, Unicode, Tamil software and Tamil on the Internet."},
+            lessonLines: [
+              "Tamil Computing — Tamil Nadu State Board Samacheer Kalvi Class 11 curriculum.",
+              "கற்றல் நோக்கங்கள், முக்கியக் கருத்துகள் மற்றும் வினா விடைகள்.",
+              "பயிற்சி வினாக்களுக்கு விடையளித்து உங்களின் கற்றல் திறனை மேம்படுத்துங்கள்."
+            ],
+            lessonLang: "en",
+            estimatedMinutes: 6,
+            icon: "cpu",
+            resources: [
+              {
+                id: "c11-comp-sci-ch17-pdf",
+                title: { en: "Tamil Computing Textbook PDF", ta: "தமிழ் கணினியியல் பாடநூல் (PDF)", hi: "Tamil Computing पीडीएफ" },
+                type: "pdf",
+                url: TN_TEXTBOOK_PORTAL_URL,
+                available: true,
               }
             ]
           }
