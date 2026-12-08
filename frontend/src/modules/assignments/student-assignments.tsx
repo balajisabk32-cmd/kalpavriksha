@@ -1,5 +1,6 @@
 "use client";
 
+import { PracticeMarkdown } from "@/modules/practice/practice-markdown";
 import { ArrowLeft, CheckCircle, Clock } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
 import { useActionState, type ReactNode } from "react";
@@ -174,7 +175,7 @@ export function AnswerAssignment({ a, mine }: { a: { id: number; title: string; 
             {a.questions.map((q, i) => (
               <li key={i} className={CARD}>
                 <p className="whitespace-pre-line font-medium">
-                  {i + 1}. {q.q}
+                  {i + 1}. <PracticeMarkdown inline text={q.q} />
                 </p>
                 {q.kind === "mcq" ? (
                   <p className={`mt-2 text-sm ${q.answer === null ? "" : mine.answers[i] === q.answer ? "text-success" : "text-danger"}`}>
@@ -207,14 +208,14 @@ export function AnswerAssignment({ a, mine }: { a: { id: number; title: string; 
                 {q.kind === "mcq" ? (
                   <fieldset>
                     <legend className="whitespace-pre-line font-medium">
-                      {i + 1}. {q.q}
+                      {i + 1}. <PracticeMarkdown inline text={q.q} />
                     </legend>
                     <div className="mt-2 flex flex-col gap-1">
                       {q.options.map((o) => (
                         <label key={o.key} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-line px-3 text-sm has-[:checked]:border-violet has-[:checked]:bg-violet/[0.08]">
                           <input type="radio" name={`q${i}`} value={o.key} className="accent-violet" />
                           <span>
-                            ({o.key}) {o.text}
+                            ({o.key}) <PracticeMarkdown inline text={o.text} />
                           </span>
                         </label>
                       ))}
@@ -223,7 +224,7 @@ export function AnswerAssignment({ a, mine }: { a: { id: number; title: string; 
                 ) : (
                   <label className="flex flex-col gap-2">
                     <span className="whitespace-pre-line font-medium">
-                      {i + 1}. {q.q} <span className="text-sm font-normal text-muted">({c.marks(q.marks)})</span>
+                      {i + 1}. <PracticeMarkdown inline text={q.q} /> <span className="text-sm font-normal text-muted">({c.marks(q.marks)})</span>
                     </span>
                     <textarea name={`q${i}`} rows={4} maxLength={5000} className={`rounded-xl border border-line bg-bg p-3 text-sm ${FOCUS}`} />
                   </label>

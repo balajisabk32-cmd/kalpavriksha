@@ -1,5 +1,6 @@
 "use client";
 
+import { PracticeMarkdown } from "@/modules/practice/practice-markdown";
 import { ClipboardText, DownloadSimple, Table } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
 import { useActionState } from "react";
@@ -182,7 +183,7 @@ function Marking({ s, questions, hasShort }: { s: SubmissionView; questions: rea
         {questions.map((q, i) => (
           <li key={i} className="rounded-xl border border-line p-3 text-sm">
             <p className="whitespace-pre-line font-medium">
-              {i + 1}. {q.q}
+              {i + 1}. <PracticeMarkdown inline text={q.q} />
             </p>
             {q.kind === "mcq" ? (
               <>

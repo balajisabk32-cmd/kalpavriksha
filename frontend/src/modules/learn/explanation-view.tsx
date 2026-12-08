@@ -3,6 +3,7 @@
 import { BookBookmark, CaretDown, Lightbulb, ListChecks, Question, Sparkle } from "@phosphor-icons/react/ssr";
 import { useLocale } from "@/components/locale-provider";
 import type { Explanation } from "@/lib/explanation";
+import { PracticeMarkdown } from "@/modules/practice/practice-markdown";
 
 export const COPY = {
   en: {
@@ -43,7 +44,7 @@ function Paragraphs({ text, className = "" }: { text: string; className?: string
         .filter(Boolean)
         .map((p, i) => (
           <p key={i} className={className}>
-            {p}
+            <PracticeMarkdown inline text={p} />
           </p>
         ))}
     </>
@@ -90,7 +91,7 @@ export function ExplanationView({
             <li key={i} className="rounded-2xl border border-line bg-bg/30 p-4">
               <h3 className="flex items-baseline gap-2 text-base font-semibold">
                 <span className="grid size-7 shrink-0 place-items-center rounded-full bg-purple-600 text-xs font-bold text-white tabular-nums">{i + 1}</span>
-                {s.heading}
+                <PracticeMarkdown inline text={s.heading} />
               </h3>
               <div className="mt-2 flex flex-col gap-2 text-[15px] leading-relaxed">
                 <Paragraphs text={s.explanation} />
@@ -98,7 +99,7 @@ export function ExplanationView({
               <div className="mt-3 rounded-xl border-l-4 border-amber-400 bg-amber-400/10 p-3">
                 <p className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-amber-700 dark:text-amber-300">
                   <Lightbulb size={16} weight="fill" aria-hidden />
-                  {c.analogy}: <span className="normal-case tracking-normal">{s.analogy.title}</span>
+                  {c.analogy}: <span className="normal-case tracking-normal"><PracticeMarkdown inline text={s.analogy.title} /></span>
                 </p>
                 <div className="mt-1.5 flex flex-col gap-2 text-[15px] leading-relaxed">
                   <Paragraphs text={s.analogy.story} />
@@ -122,7 +123,7 @@ export function ExplanationView({
             </h3>
             <ul className="mt-2 flex list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed marker:text-violet">
               {data.keyPoints.map((k, i) => (
-                <li key={i}>{k}</li>
+                <li key={i}><PracticeMarkdown inline text={k} /></li>
               ))}
             </ul>
           </div>
@@ -135,7 +136,7 @@ export function ExplanationView({
               <dl className="mt-2 flex flex-col gap-1.5 text-sm">
                 {data.words.map((w, i) => (
                   <div key={i}>
-                    <dt className="inline font-semibold">{w.term}</dt> <dd className="inline text-muted">— {w.meaning}</dd>
+                    <dt className="inline font-semibold"><PracticeMarkdown inline text={w.term} /></dt> <dd className="inline text-muted">— <PracticeMarkdown inline text={w.meaning} /></dd>
                   </div>
                 ))}
               </dl>
@@ -155,7 +156,7 @@ export function ExplanationView({
                   <details className="group">
                     <summary className={`flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm font-medium ${FOCUS}`}>
                       <span>
-                        {i + 1}. {q.question}
+                        {i + 1}. <PracticeMarkdown inline text={q.question} />
                       </span>
                       <span className="flex shrink-0 items-center gap-1 text-xs text-muted">
                         {c.showAnswer}

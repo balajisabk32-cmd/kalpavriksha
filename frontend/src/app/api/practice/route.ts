@@ -1,3 +1,4 @@
+import { filterSubjectsByGroup } from "@/lib/curriculum";
 import { subjectLanguage } from "@/lib/subject-language";
 import { getSessionUser } from "@/server/auth/current-user";
 import { findSubject } from "@/server/content";
@@ -20,13 +21,15 @@ export async function GET(request: Request) {
     if (!(standard >= 4 && standard <= 12)) return Response.json({ error: "standard" }, { status: 400 });
     const m = url.searchParams.get("medium");
     const medium = m === "ta" || m === "en" ? m : (user.student?.medium ?? "en");
-    const subjects = await practiceSubjects(await getDb(), { standard, medium, userId: user.id, drafts: user.role !== "student" });
+    const all = await practiceSubjects(await getDb(), { standard, medium, userId: user.id, drafts: user.role !== "student" });
+    // Class 11–12 students see only their stream's subjects (and the languages).
+    const subjects = all.filter((s) => inStream(s.subjectId, user.student?.groupId));
     return Response.json({ standard, medium, subjects }, { headers: { "Cache-Control": "private, no-store" } });
   }
   const subject = findSubject(subjectId);
   if (!subject) return Response.json({ error: "not_found" }, { status: 404 });
   const standard = Number(/^c(\d+)-/.exec(subjectId)![1]);
-  if (user.student && user.student.standard !== standard) return Response.json({ error: "forbidden" }, { status: 403 });
+  if (user.student && (user.student.standard !== standard || !inStream(subjectId, user.student.groupId))) return Response.json({ error: "forbidden" }, { status: 403 });
   const asked = url.searchParams.get("medium");
   const medium = subjectLanguage(subjectId) ?? (asked === "ta" || asked === "en" ? asked : (user.student?.medium ?? "en"));
   const chapters = await practiceForSubject(await getDb(), {
@@ -40,4 +43,9 @@ export async function GET(request: Request) {
     { subject: { id: subjectId, name: subject.name, standard }, medium, single: Boolean(subjectLanguage(subjectId)), chapters },
     { headers: { "Cache-Control": "private, no-store" } },
   );
+}
+
+function inStream(subjectId: string, groupId: string | null | undefined): boolean {
+  const subject = findSubject(subjectId);
+  return !subject || filterSubjectsByGroup([subject], groupId).length > 0;
 }

@@ -795,8 +795,12 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
       const pdfjs = await import("pdfjs-dist");
       if (!alive) return;
       pdfjs.GlobalWorkerOptions.workerSrc = new URL("pdfjs-dist/build/pdf.worker.min.mjs", import.meta.url).toString();
+      // Follow the redirect to the storage link once, so each page chunk skips our server.
+      // shortcut: the link lasts an hour; reopen the chapter after that, or fetch a fresh link on 403.
+      const probe = await fetch(book.url, { headers: { Range: "bytes=0-0" } });
+      if (!alive) return;
       task = pdfjs.getDocument({
-        url: book.url,
+        url: probe.ok ? probe.url : book.url,
         disableAutoFetch: true,
         disableStream: true,
         rangeChunkSize: 128 * 1024,

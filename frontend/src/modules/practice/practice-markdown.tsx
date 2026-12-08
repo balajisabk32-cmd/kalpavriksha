@@ -11,7 +11,14 @@ import remarkMath from "remark-math";
  * Question and solution text: line breaks as written, tables, images from our
  * own storage, and maths ($…$). Raw HTML in the source is not rendered.
  */
-export function PracticeMarkdown({ text, className = "" }: { text: string; className?: string }) {
+export function PracticeMarkdown({ text, className = "", inline = false }: { text: string; className?: string; inline?: boolean }) {
+  // inline: inside a heading, list item or paragraph — no wrapping <div> or <p>.
+  if (inline)
+    return (
+      <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]} skipHtml components={{ p: ({ children }) => <span className={className}>{children}</span>, a: ({ children }) => <span>{children}</span>, img: () => null }}>
+        {text}
+      </ReactMarkdown>
+    );
   return (
     <div className={`practice-md min-w-0 break-words text-[15px] leading-relaxed [&_.katex-display]:overflow-x-auto [&_.katex-display]:py-1 [&_p+p]:mt-2 [&_table]:my-2 [&_table]:block [&_table]:overflow-x-auto [&_td]:border [&_td]:border-line [&_td]:px-2 [&_td]:py-1 [&_th]:border [&_th]:border-line [&_th]:px-2 [&_th]:py-1 [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:list-decimal [&_ol]:pl-5 ${className}`}>
       <ReactMarkdown
