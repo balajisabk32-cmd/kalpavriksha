@@ -86,7 +86,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Burst } from "@/components/burst";
 import { GrowthStage, useHydrated } from "@/components/learner-setup";
-import { useIsStaff } from "@/components/session-user";
+import { useIsStaff, useSessionUser } from "@/components/session-user";
 import { LiquidGlassSurface } from "@/components/liquid-glass-surface";
 import { useLocale } from "@/components/locale-provider";
 import { updateProgress, useProgress } from "@/components/progress-store";
@@ -115,6 +115,7 @@ import {
 import { JuniorCosmicLessonPlayer } from "./junior-lesson-scene";
 import { JuniorSuperAdventure } from "./junior-super-adventure";
 import { SeniorDigitalLearning } from "./senior-digital-learning";
+import { StreamPicker } from "./stream-picker";
 import { InteractiveChapterClassroom } from "./interactive-chapter-classroom";
 import { KaraokeLines, useReadAloud } from "@/components/read-aloud";
 import { authService } from "@/lib/auth-service";
@@ -1866,7 +1867,10 @@ function PersonalisedLearnDashboard({
   const isJunior = currentStandard <= 3; // Class 1 to 3 gets Super Learning Adventure!
   const isSenior = currentStandard >= 11;
 
-  // Class 11–12: a student sees their stream (everything until the admin sets one, as the server does); staff see every subject.
+  // Class 11–12: a student sees their stream's subjects (and is asked for it first); staff see every subject.
+  const session = useSessionUser();
+  const needsStream =
+    isSenior && session.status === "ready" && session.user.role === "student" && !session.user.student?.groupId;
   const stream = isStaff ? undefined : profile.seniorGroup;
 
   // All subjects for this standard
@@ -1949,6 +1953,9 @@ function PersonalisedLearnDashboard({
       />
 
       {/* Module 1: Digital Learning Template (Class 1 to 12) */}
+      {needsStream ? (
+        <StreamPicker standard={currentStandard} />
+      ) : (
       <SeniorDigitalLearning
         currentStandard={currentStandard}
         subjects={subjects}
@@ -1964,6 +1971,7 @@ function PersonalisedLearnDashboard({
         seniorGroupFilter={stream}
         profile={profile}
       />
+      )}
 
       {/* Interactive Lesson Dialog (Reader & Quiz) */}
       <CurriculumLessonDialog

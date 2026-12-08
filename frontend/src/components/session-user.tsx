@@ -99,6 +99,12 @@ export function useSessionUser(): State & { retry: () => void } {
   return { ...current, retry: () => void load() };
 }
 
+/** Loads the account again (after it changed on the server, e.g. a stream was chosen). */
+export function refreshSession(): Promise<void> {
+  request = null;
+  return load();
+}
+
 /** True for teachers and admins, who may browse any class. */
 export function useIsStaff(): boolean {
   const s = useSyncExternalStore(subscribe, () => state, () => SERVER_STATE);

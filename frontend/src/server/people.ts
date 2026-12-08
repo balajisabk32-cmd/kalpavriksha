@@ -4,7 +4,7 @@
  * first argument so tests can run it against an in-memory Postgres.
  */
 import { randomInt } from "node:crypto";
-import { and, asc, desc, eq, ilike, inArray, lt, or, sql, type SQL } from "drizzle-orm";
+import { and, asc, desc, eq, ilike, inArray, isNull, lt, or, sql, type SQL } from "drizzle-orm";
 import { z } from "zod";
 import { SENIOR_GROUPS } from "@/lib/curriculum";
 import { academicYearOf, DEFAULT_PROMOTION_DATE, isValidMonthDay, type MonthDay } from "./academic-year";
@@ -211,6 +211,20 @@ export async function changeClass(
       at: now,
     });
   });
+}
+
+/**
+ * A Class 11–12 student with no stream yet picks their own. Only while it is
+ * empty: once set, only an admin changes it. Returns false when nothing changed.
+ */
+export async function chooseOwnStream(db: Database, studentId: string, groupId: string): Promise<boolean> {
+  if (!GROUP_IDS.includes(groupId)) throw new InputError("group", "groupId");
+  const rows = await db
+    .update(students)
+    .set({ groupId })
+    .where(and(eq(students.userId, studentId), isNull(students.groupId), sql`${students.standard} >= 11`))
+    .returning({ id: students.userId });
+  return rows.length > 0;
 }
 
 export async function updateStudentDetails(

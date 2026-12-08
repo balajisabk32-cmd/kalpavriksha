@@ -18,6 +18,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useLocale } from "@/components/locale-provider";
 import { useIsStaff, useSessionUser } from "@/components/session-user";
+import { StreamPicker } from "@/modules/learn/stream-picker";
 import type { PracticeItem, PracticeSection } from "@/lib/practice-parse";
 import { PracticeMarkdown } from "./practice-markdown";
 
@@ -214,7 +215,10 @@ function HomeView() {
   const [medium, setMedium] = useState<Medium | null>(null);
   const std = user?.student?.standard ?? standard ?? 10;
   const med = medium ?? user?.student?.medium ?? "en";
-  const { data, error, retry } = useJson<SubjectsResponse>(user ? `/api/practice?standard=${std}&medium=${med}` : null);
+  // `g` only changes the URL when the stream is set, so the list loads again for it.
+  const { data, error, retry } = useJson<SubjectsResponse>(user ? `/api/practice?standard=${std}&medium=${med}&g=${user.student?.groupId ?? ""}` : null);
+
+  if (user?.student && user.student.standard >= 11 && !user.student.groupId) return <StreamPicker standard={user.student.standard} />;
 
   return (
     <div className="flex flex-col gap-5">

@@ -6,6 +6,7 @@ import { authenticate, createSession, deleteSession, liveSessionCount, LOCK_MINU
 import { createDatabase, type Database } from "./db/connect";
 import {
   changeClass,
+  chooseOwnStream,
   createStaff,
   createStudent,
   getStudent,
@@ -213,5 +214,17 @@ describe("yearly promotion", () => {
     await setArchived(db, s.userId, false, null, new Date("2027-06-10T00:00:00Z"));
     await runPromotion(db, new Date("2027-06-11T00:00:00Z"));
     expect((await getStudent(db, s.userId))!.standard).toBe(7);
+  });
+});
+
+describe("a student choosing their own stream", () => {
+  it("works once, only in Class 11–12, and never over an admin's choice", async () => {
+    const s11 = await createStudent(db, { displayName: "Anu", standard: 11 }, null, NOV_2026);
+    const s10 = await createStudent(db, { displayName: "Babu", standard: 10 }, null, NOV_2026);
+    await expect(chooseOwnStream(db, s11.userId, "nope")).rejects.toThrow(InputError);
+    expect(await chooseOwnStream(db, s10.userId, "cs")).toBe(false);
+    expect(await chooseOwnStream(db, s11.userId, "biology")).toBe(true);
+    expect(await chooseOwnStream(db, s11.userId, "cs")).toBe(false); // already set: only the admin changes it
+    expect((await getStudent(db, s11.userId))?.groupId).toBe("biology");
   });
 });
