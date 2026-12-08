@@ -1,0 +1,65 @@
+guide_key,app_chapter_id,confidence,note
+c4-social|en|1|-|chapter-03-municipality-and-corporation,,low,No Term 1 civics/local-governance chapter in app (ch4 is Term 2)
+c4-social|ta|1|-|chapter-03-nkraattci-mrrrrum-maankraattci,,low,No Term 1 civics/local-governance chapter in app (ch4 is Term 2)
+c5-social|en|1|-|chapter-04-atmosphere,c5-social-ch1,low,Atmosphere is Earth geography; ch1 (Our Earth) is closest Term 1 match
+c5-social|en|3|-|chapter-03-educational-rights,,low,"No Term 3 civics/rights chapter in app (ch5 history, ch6 resources)"
+c5-social|ta|1|-|chapter-04-vllimnnttlm,c5-social-ch1,low,Atmosphere is Earth geography; ch1 (Our Earth) is closest Term 1 match
+c5-social|ta|3|-|chapter-03-klvi-urimaikll,,low,"No Term 3 civics/rights chapter in app (ch5 history, ch6 resources)"
+c7-math|ta|1|-|chapter-05-geometry,,low,No Geometry chapter in c7-math Term 1
+c7-math|ta|1|-|chapter-06-information-processing,,low,No Information Processing chapter in c7-math Term 1
+c7-math|ta|2|-|chapter-04-geometry,,low,No Geometry chapter in c7-math Term 2
+c7-math|ta|2|-|chapter-05-information-processing,,low,No Information Processing chapter in c7-math Term 2
+c7-math|ta|3|-|chapter-04-geometry,,low,No Geometry chapter in c7-math Term 3
+c7-math|ta|3|-|chapter-06-information-processing,,low,No Information Processing chapter in c7-math Term 3
+c9-science|en|0|-|chapter-11-atomic-structure,,low,Book Ch 11 not in app's 10 chapters
+c9-science|en|0|-|chapter-14-acids-bases-and-salts,,low,Book Ch 14 not in app's 10 chapters
+c9-science|en|0|-|chapter-15-carbon-and-its-compounds,,low,Book Ch 15 not in app's 10 chapters
+c9-science|en|0|-|chapter-16-applied-chemistry,,low,Book Ch 16 not in app's 10 chapters
+c9-science|en|0|-|chapter-17-animal-kingdom,,low,Book Ch 17 not in app's 10 chapters
+c9-science|en|0|-|chapter-20-organ-systems-in-animals,,low,Book Ch 20 not in app's 10 chapters
+c9-science|en|0|-|chapter-21-nutrition-and-health,,low,Book Ch 21 not in app's 10 chapters
+c9-science|en|0|-|chapter-22-world-of-microbes,,low,Book Ch 22 not in app's 10 chapters
+c9-science|en|0|-|chapter-25-computer-an-introduction,,low,Book Ch 25 not in app's 10 chapters
+c9-science|en|0|-|chapter-26-parts-of-computer,,low,Book Ch 26 not in app's 10 chapters
+c9-science|en|0|-|chapter-27-hardware-and-software,,low,Book Ch 27 not in app's 10 chapters
+c9-science|ta|0|-|chapter-12-tnnnimngkllinnn-vkaippaattttu-attttvnnai,c9-science-ch7,high,
+c9-science|ta|0|-|chapter-14-amilngkll-kaarngkll-mrrrrum-uppukll,,low,Book Ch 14 not in app's 10 chapters
+c9-science|ta|0|-|chapter-15-kaarpnnnum-avrrrrinnn-ceermngkllum,,low,Book Ch 15 not in app's 10 chapters
+c9-science|ta|0|-|chapter-17-vilngkulkm,,low,Book Ch 17 not in app's 10 chapters
+c9-science|ta|0|-|chapter-20-vilngkukllinnn-urruppu-mnnttlngkll,,low,Book Ch 20 not in app's 10 chapters
+c9-science|ta|0|-|chapter-21-uuttttccttu-mrrrrum-aareeaakkiym,,low,Book Ch 21 not in app's 10 chapters
+c9-science|ta|0|-|chapter-22-nunnnnuyirikllinnn-ulkm,,low,Book Ch 22 not in app's 10 chapters
+c9-science|ta|0|-|chapter-25-knninnni-oor-arrimukm,,low,Book Ch 25 not in app's 10 chapters
+c9-science|ta|0|-|chapter-26-knninnniyinnn-paakngkll,,low,Book Ch 26 not in app's 10 chapters
+c9-science|ta|0|-|chapter-27-vnnnpeaarullum-mennnpeaarullum,,low,Book Ch 27 not in app's 10 chapters
+c10-english|-|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-math|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-math|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-science|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-science|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-social|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-social|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c10-tamil|-|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c11-business-math|en|0|-|chapter-06-applications-of-differentiation,c11-business-math-ch5,medium,Applications of Differentiation belongs under Differential Calculus (ch5)
+c11-comp-sci|en|0|-|chapter-02-boolean-algebra-part-2,c11-comp-sci-ch2,medium,Part 2 of Ch 2 (Number Systems & Boolean Algebra)
+c11-comp-sci|en|0|-|chapter-18-tamil-computing,,low,Book Ch 18 (Tamil Computing) not in app's 16 chapters
+c12-accountancy|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-accountancy|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-business-math|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-business-math|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-chemistry|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-chemistry|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-commerce|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-commerce|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-comp-app|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-comp-app|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-comp-sci|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-comp-sci|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-economics|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-economics|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-english|-|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-math|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-math|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-physics|en|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-physics|ta|papers,,low,Full-syllabus previous-year papers; no matching app chapter
+c12-tamil|-|papers,,low,Full-syllabus previous-year papers; no matching app chapter

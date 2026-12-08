@@ -1,0 +1,86 @@
+{
+  "summary": "This chapter explains why carbon forms millions of compounds through catenation, tetravalency, multiple bonding, and isomerism. You will learn about carbon's allotropes (diamond, graphite, fullerene, graphene), everyday carbon compounds, and how to identify plastic resin codes and reduce plastic pollution.",
+  "sections": [
+    {
+      "heading": "Special Features of Carbon",
+      "explanation": "Carbon (named by Antoine Lavoisier) forms an enormous variety of organic and inorganic compounds because of four unique properties:\n- **Catenation:** Carbon atoms link with each other via strong covalent bonds to form long straight, branched, or ring chains.\n- **Tetravalency:** With 4 valence electrons, carbon forms four covalent bonds to complete its octet.\n- **Multiple bonds:** Carbon forms single (alkanes), double (alkenes), and triple (alkynes) bonds.\n- **Isomerism:** Compounds with the same molecular formula can have different structural arrangements (e.g., $\\text{C}_2\\text{H}_6\\text{O}$ forms both ethanol and dimethyl ether).",
+      "analogy": {
+        "title": "Lego Bricks That Snap in Four Directions",
+        "story": "Imagine a Lego brick with 4 connectors that can snap onto other identical bricks in straight lines, branches, or rings—carbon's tetravalency and catenation let it build millions of molecular structures."
+      }
+    },
+    {
+      "heading": "Allotropes of Carbon: Diamond, Graphite, Fullerene, and Graphene",
+      "explanation": "**Allotropy** is the property of an element existing in different physical forms in the same state. Crystalline allotropes of carbon include:\n- **Diamond:** Each carbon bonds tetrahedrally to 4 others—extremely hard, transparent, non-conductor of electricity.\n- **Graphite:** Each carbon bonds to 3 others in flat hexagonal layers held by weak forces—soft, slippery, and a good conductor of electricity.\n- **Buckminsterfullerene ($\\text{C}_{60}$):** 60 carbon atoms arranged in a hollow soccer-ball (buckyball) cage.\n- **Graphene:** A single one-atom-thick sheet of graphite (pioneered by Andre Geim and Konstantin Novoselov).",
+      "analogy": {
+        "title": "Same Bricks, Different Buildings",
+        "story": "Diamond and graphite are both pure carbon—just like the same clay bricks can be stacked into a rigid solid wall (diamond) or into loose sliding sheets (graphite, your pencil lead!)."
+      }
+    },
+    {
+      "heading": "Everyday Carbon Compounds and Plastics",
+      "explanation": "Carbon compounds appear everywhere: fuels, food (carbohydrates, proteins, fats), medicines, clothes, and **plastics** (catenated organic polymers made from resins and additives).\n\nEvery plastic item carries a **resin code from 1 to 7** inside a triangle (for example, Code 1 PET water bottles, Code 2 HDPE milk jugs, Code 3 PVC pipes, Code 5 Polypropylene lunch boxes, Code 6 Polystyrene thermocol, Code 7 PC/ABS). One-time-use plastics cause severe soil, water, and wildlife pollution and release toxic gases when burned.",
+      "analogy": {
+        "title": "Checking the Number Inside the Triangle",
+        "story": "Look under your school lunch box or water bottle—the tiny number (1 to 7) inside the recycling triangle tells you which plastic polymer it is made of and whether it is safe to reuse."
+      },
+      "example": "A lunch box marked with resin code 5 is made of Polypropylene (PP)."
+    },
+    {
+      "heading": "Preventing Plastic Pollution",
+      "explanation": "Under the **Environment Protection Act (1988)** and Tamil Nadu's ban on single-use plastics, non-biodegradable carry bags, plastic straws, and disposable plates are banned.\n\nStudents can practice the 4R principles—Refuse, Reduce, Reuse, Recycle—by carrying cloth bags, steel water bottles, and steel lunch boxes instead of single-use plastics.",
+      "analogy": {
+        "title": "Steel Tiffin Box vs. Throwaway Wrapper",
+        "story": "A stainless-steel tiffin box lasts for years and creates zero waste, whereas a single-use plastic cover is used for ten minutes and stays in the soil for centuries."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Carbon's catenation and tetravalency allow it to form millions of organic compounds.",
+    "Isomers have the same molecular formula but different structural formulas.",
+    "Diamond, graphite, fullerene ($\\text{C}_{60}$), and graphene are crystalline allotropes of carbon.",
+    "Diamond is hard and non-conducting; graphite is soft and conducts electricity.",
+    "Plastics are identified by 7 resin codes (e.g., Code 5 is Polypropylene, Code 6 is Polystyrene).",
+    "Legal measures against plastic pollution come under the Environment Protection Act (1988)."
+  ],
+  "checkYourself": [
+    {
+      "question": "Why does carbon form a large number of compounds?",
+      "answer": "Due to catenation (self-linking), tetravalency (4 valence electrons), and its ability to form multiple bonds."
+    },
+    {
+      "question": "Differentiate diamond and graphite based on bonding and electrical conductivity.",
+      "answer": "In diamond, each carbon is bonded to 4 carbons (hard, does not conduct electricity). In graphite, each carbon is bonded to 3 carbons in hexagonal layers (soft, conducts electricity)."
+    },
+    {
+      "question": "Which plastic corresponds to resin code 5?",
+      "answer": "Polypropylene (PP)."
+    },
+    {
+      "question": "What are isomers? Give the molecular formula of two isomers.",
+      "answer": "Compounds with the same molecular formula but different structural formulas, such as ethanol and dimethyl ether ($\\text{C}_2\\text{H}_6\\text{O}$)."
+    }
+  ],
+  "words": [
+    {
+      "term": "Catenation",
+      "meaning": "The ability of carbon atoms to bond with other carbon atoms to form long chains or rings."
+    },
+    {
+      "term": "Tetravalency",
+      "meaning": "Carbon's tendency to share its 4 valence electrons to form four covalent bonds."
+    },
+    {
+      "term": "Allotropy",
+      "meaning": "The property by which an element exists in different physical forms in the same state."
+    },
+    {
+      "term": "Isomerism",
+      "meaning": "The phenomenon where compounds have the same molecular formula but different structural arrangements."
+    },
+    {
+      "term": "Graphene",
+      "meaning": "A single-atom-thick sheet of carbon extracted from graphite."
+    }
+  ]
+}

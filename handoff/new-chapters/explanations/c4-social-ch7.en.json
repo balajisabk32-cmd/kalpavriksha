@@ -1,0 +1,108 @@
+{
+  "summary": "This chapter explains how towns and cities in Tamil Nadu govern themselves through Municipalities, Corporations, and Town Panchayats. You will learn who leads these local bodies, what public services they provide, and how they collect taxes to fund roads, water, parks, and libraries.",
+  "sections": [
+    {
+      "heading": "What is a Municipality?",
+      "explanation": "A Municipality is a form of local government in a small town where about 50,000 to 1,00,000 people live. The town is divided into smaller areas called wards, and the number of wards depends on the population.\n\nThe head of a Municipality is called the Chairman, and one of the members is chosen as Vice-Chairman. Both the Chairman and the ward members are elected directly by the people for a tenure of five years. Townships (such as Neyveli), Cantonment Boards (such as Parangimalai and Coonoor), and Notified areas also come under Municipalities.",
+      "analogy": {
+        "title": "Class Monitors for Each Row",
+        "story": "Just like a big classroom is divided into rows with a student leader to look after each row's benches and books, a town is divided into wards so elected members can look after each street's needs."
+      },
+      "example": "In Mugilan's uncle's town, the municipality has 30 wards, and their house is in the tenth ward."
+    },
+    {
+      "heading": "Duties and Income of a Municipality",
+      "explanation": "A Municipality takes care of everyday facilities in a town so people can live cleanly and safely. Its main duties include constructing and maintaining libraries, maintaining local markets (Santhai), providing drinking water facilities, constructing roads, providing street lamps, and removing garbage dumps.\n\nTo pay for this work, the Municipality receives funds from the Central Government and State Government. It also collects taxes from people, such as house tax, professional tax, drinking water tax, shop tax, road tax, and drainage tax.",
+      "analogy": {
+        "title": "Family Piggy Bank for Home Repairs",
+        "story": "At home, everyone contributes to buy groceries, fix leaking taps, and pay the electricity bill. In the same way, townspeople pay small taxes so the Municipality can fix roads, light up streets, and supply clean water."
+      }
+    },
+    {
+      "heading": "Structure of Local Bodies in India",
+      "explanation": "Local bodies are divided into two groups: Urban local bodies and Rural local bodies. Urban local bodies are Corporation, Municipality, and Town Panchayat. Rural local bodies are District Panchayat, Panchayat Union, and Village Panchayat.\n\nLord Rippon is known as the Father of Local Self-Government. In 1957, the Balwant Rai Mehta Committee recommended a three-tier Panchayat Raj system, and in 1978, the Ashok Mehta Committee recommended a two-tier Panchayat Raj system.",
+      "analogy": {
+        "title": "School House System",
+        "story": "A big school has different levels—school pupil leader, house captains, and class monitors—so every group is cared for. Similarly, India has urban and rural local bodies at different levels to serve cities, towns, and villages."
+      }
+    },
+    {
+      "heading": "Municipal Corporations",
+      "explanation": "Certain Municipalities with a high population and high revenue are declared as Corporations by the Government of Tamil Nadu. Tamil Nadu has 25 Corporations, including Chennai (the oldest Corporation, housed at Ripon Building), Madurai, Coimbatore, Trichirappalli, Salem, Tirunelveli, Tiruppur, Erode, Vellore, and others.\n\nThe head and members of a Corporation are elected directly by the people for a 5-year term. The chairperson is called the Mayor (also called the father of the Corporation), and government-appointed IAS officers (such as the Commissioner) handle administration. Duties include constructing and maintaining city roads, providing drinking water, disposing garbage, building and maintaining libraries and parks, and maintaining birth and death records. Income comes from professional tax, wealth tax, entertainment tax, custom duties, and road tax.",
+      "analogy": {
+        "title": "A Busy Bus Stand vs. A Small Shop",
+        "story": "A small village shop needs one owner to run it, but a huge city bus stand needs a bigger team with managers, cleaners, and ticket counters. Big cities need a Corporation with a Mayor and officers to manage lakhs of people."
+      }
+    },
+    {
+      "heading": "Town Panchayats",
+      "explanation": "Besides Corporations and Municipalities, Town Panchayats also exist in places where the population exceeds 5,000 people. The head (President) and the ward members are elected directly by the people for a tenure of 5 years.\n\nA Town Panchayat is governed administratively by an Executive Officer, bridging the gap between villages and larger towns.",
+      "analogy": {
+        "title": "Growing Sapling",
+        "story": "A Town Panchayat is like a growing sapling—bigger than a small village but not yet as large as a big town, so it gets its own elected President and Executive Officer to help it grow."
+      }
+    }
+  ],
+  "keyPoints": [
+    "A Municipality governs a small town with a population between 50,000 and 1,00,000 people.",
+    "The head of a Municipality is the Chairman, elected directly by the people for 5 years.",
+    "Lord Rippon is called the Father of Local Self-Government.",
+    "The Balwant Rai Mehta Committee (1957) recommended a three-tier Panchayat Raj system.",
+    "Tamil Nadu has 25 Municipal Corporations, and Chennai is the oldest Corporation.",
+    "The chairperson of a Corporation is called the Mayor, and its term is 5 years.",
+    "A Town Panchayat functions in places where the population exceeds 5,000 people.",
+    "Local bodies earn revenue from government grants and taxes like house tax, water tax, and professional tax."
+  ],
+  "checkYourself": [
+    {
+      "question": "Which is the oldest Corporation of Tamil Nadu?",
+      "answer": "Chennai Corporation is the oldest Corporation of Tamil Nadu."
+    },
+    {
+      "question": "Who is called the Father of Local Self-Government?",
+      "answer": "Lord Rippon is called the Father of Local Self-Government."
+    },
+    {
+      "question": "What is the tenure of the members of a Municipality and a Corporation?",
+      "answer": "The tenure is 5 years."
+    },
+    {
+      "question": "Name three duties of a Corporation.",
+      "answer": "Constructing and maintaining city roads, providing drinking water facilities, and maintaining birth and death records (also disposing garbage and maintaining parks and libraries)."
+    },
+    {
+      "question": "Where does a Town Panchayat function?",
+      "answer": "A Town Panchayat functions in places where the population exceeds 5,000 people."
+    }
+  ],
+  "words": [
+    {
+      "term": "Government",
+      "meaning": "The political system by which a country or community is administered and regulated."
+    },
+    {
+      "term": "Tax",
+      "meaning": "Money paid by people to the government from their income, property, or services."
+    },
+    {
+      "term": "Revenue",
+      "meaning": "Income or fees earned by the government or local body from taxes and services."
+    },
+    {
+      "term": "Population",
+      "meaning": "All the people living in a particular area."
+    },
+    {
+      "term": "Administration",
+      "meaning": "The arrangements and tasks needed to run an organization or government smoothly."
+    },
+    {
+      "term": "Professional tax",
+      "meaning": "A tax collected by the state government from people who earn a living."
+    },
+    {
+      "term": "Mayor",
+      "meaning": "The elected chairperson of a Municipal Corporation."
+    }
+  ]
+}

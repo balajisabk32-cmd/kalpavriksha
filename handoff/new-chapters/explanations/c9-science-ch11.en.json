@@ -1,0 +1,88 @@
+{
+  "summary": "This chapter explains how heat affects matter, how heat travels by conduction, convection, and radiation, and how temperature is measured on Celsius, Fahrenheit, and Kelvin scales. You will also learn about specific heat capacity, heat capacity, change of state, and latent heat.",
+  "sections": [
+    {
+      "heading": "Effects and Transfer of Heat",
+      "explanation": "Heat is a form of energy that flows from a hotter region to a colder region. Heating a substance causes expansion, rise in temperature, or a change of state.\n\nHeat transfers in three ways:\n- **Conduction:** Transfer of heat in solids from higher to lower temperature without the actual movement of molecules.\n- **Convection:** Flow of heat through fluids (liquids and gases) by the actual movement of the fluid itself.\n- **Radiation:** Transfer of heat through electromagnetic waves, needing no medium (such as heat reaching Earth from the Sun).",
+      "analogy": {
+        "title": "Making Filter Coffee in the Kitchen",
+        "story": "When you boil water in a steel vessel, heat moves up the metal handle by conduction, circulates through the boiling water by convection, and warms your hand held near the stove by radiation."
+      }
+    },
+    {
+      "heading": "Temperature and Temperature Scales",
+      "explanation": "Temperature is the degree of hotness or coolness of a body. Its SI unit is kelvin ($\\text{K}$). Three common scales are Celsius ($^\\circ\\text{C}$), Fahrenheit ($^\\circ\\text{F}$), and Kelvin ($\\text{K}$).\n\nConversion formulas:\n$$F = \\frac{9}{5}C + 32$$\n$$K = C + 273.15$$",
+      "analogy": {
+        "title": "Measuring Height in Centimetres vs. Inches",
+        "story": "Just as you can measure a desk in centimetres or inches and convert between them, Celsius, Fahrenheit, and Kelvin are different scales for measuring the same thermal state."
+      },
+      "example": "Normal human body temperature is $37^\\circ\\text{C}$. In Kelvin, $K = 37 + 273.15 = 310.15\\text{ K}$. In Fahrenheit, $F = \\frac{9}{5}(37) + 32 = 98.6^\\circ\\text{F}$."
+    },
+    {
+      "heading": "Specific Heat Capacity and Heat Capacity",
+      "explanation": "The heat energy absorbed or lost by a body depends on its mass ($m$), change in temperature ($\\Delta T$), and nature of material ($c$): $Q = m c \\Delta T$.\n\n- **Specific heat capacity ($c$):** Heat required to raise the temperature of $1\\text{ kg}$ of a substance by $1^\\circ\\text{C}$ or $1\\text{ K}$. Its SI unit is $\\text{J kg}^{-1}\\text{ K}^{-1}$. Water has the highest specific heat capacity among common substances ($4200\\text{ J kg}^{-1}\\text{ K}^{-1}$).\n- **Heat capacity ($C'$):** Heat required to raise the temperature of the entire body by $1^\\circ\\text{C}$ ($C' = m c = \\frac{Q}{\\Delta T}$), with SI unit $\\text{J K}^{-1}$.",
+      "analogy": {
+        "title": "Heating Empty Vessel vs. Water-Filled Vessel",
+        "story": "An empty aluminium pan heats up in seconds, while the same pan filled with water takes much longer to warm—water's high specific heat capacity lets it absorb huge heat with a small temperature rise."
+      },
+      "example": "Heat needed to raise $2\\text{ kg}$ of water ($c = 4200\\text{ J kg}^{-1}\\text{ K}^{-1}$) from $20^\\circ\\text{C}$ to $70^\\circ\\text{C}$: $Q = 2 \\times 4200 \\times (70 - 20) = 4,20,000\\text{ J} = 420\\text{ kJ}$."
+    },
+    {
+      "heading": "Change of State and Latent Heat",
+      "explanation": "Matter changes state between solid, liquid, and gas through melting (fusion), freezing, vaporisation, condensation, and sublimation. During a change of state, temperature stays constant because the heat goes into breaking or forming intermolecular bonds.\n\n**Latent heat** is the heat absorbed or released during a change of state without any change in temperature. **Specific latent heat ($L$)** is the heat absorbed or liberated per unit mass: $Q = m L$ (SI unit $\\text{J kg}^{-1}$).",
+      "analogy": {
+        "title": "Ice Melting in Lemon Juice",
+        "story": "When ice cubes melt in a glass of juice, the thermometer stays at $0^\\circ\\text{C}$ until the last piece of ice melts—all the heat entering the ice is 'hidden' (latent) in turning solid ice into liquid water."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Heat flows from a hotter region to a colder region.",
+    "Conduction occurs in solids, convection in fluids (liquids and gases), and radiation via electromagnetic waves.",
+    "The SI unit of temperature is kelvin ($\\text{K}$), and $K = C + 273.15$.",
+    "Heat energy $Q = m c \\Delta T$, where $c$ is specific heat capacity ($\\text{J kg}^{-1}\\text{ K}^{-1}$).",
+    "Water has the highest specific heat capacity, making it ideal as a coolant.",
+    "Heat capacity $C' = \\frac{Q}{\\Delta T}$ has SI unit $\\text{J K}^{-1}$.",
+    "Latent heat causes a change of state without changing temperature ($Q = mL$)."
+  ],
+  "checkYourself": [
+    {
+      "question": "What is the SI unit of temperature?",
+      "answer": "Kelvin ($\\text{K}$)."
+    },
+    {
+      "question": "Convert $100^\\circ\\text{C}$ to Kelvin.",
+      "answer": "$K = 100 + 273.15 = 373.15\\text{ K}$."
+    },
+    {
+      "question": "Why is water used as a coolant in car radiators?",
+      "answer": "Because water has a very high specific heat capacity, so it can absorb a large amount of heat without its temperature rising sharply."
+    },
+    {
+      "question": "Why does temperature remain constant while ice is melting at $0^\\circ\\text{C}$?",
+      "answer": "Because the heat energy supplied (latent heat of fusion) is used entirely to change the state from solid to liquid rather than raising temperature."
+    }
+  ],
+  "words": [
+    {
+      "term": "Conduction",
+      "meaning": "Heat transfer in solids from hotter to colder regions without actual movement of molecules."
+    },
+    {
+      "term": "Convection",
+      "meaning": "Heat flow through a fluid by the movement of the fluid itself."
+    },
+    {
+      "term": "Radiation",
+      "meaning": "Heat transfer by electromagnetic waves without needing a medium."
+    },
+    {
+      "term": "Specific heat capacity",
+      "meaning": "Heat required to raise the temperature of $1\\text{ kg}$ of a substance by $1^\\circ\\text{C}$ or $1\\text{ K}$."
+    },
+    {
+      "term": "Latent heat",
+      "meaning": "Heat absorbed or released during a change of state without any change in temperature."
+    }
+  ]
+}

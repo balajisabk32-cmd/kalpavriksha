@@ -1,0 +1,74 @@
+{
+  "summary": "This chapter introduces tetrominoes—shapes made by joining four unit squares edge to edge—and shows how to tile larger rectangles with them. You will also learn how to read route maps and find the shortest route between places.",
+  "sections": [
+    {
+      "heading": "From Domino and Trinomino to Tetrominoes",
+      "explanation": "Joining two $1\\text{ cm} \\times 1\\text{ cm}$ squares edge to edge forms a Domino. Joining three squares edge to edge forms a Trinomino ('tri' means three).\n\nJoining four unit squares edge to edge forms a Tetromino ('tetra' means four). Ignoring rotations and flips, there are five distinct basic tetromino shapes: the straight I-shape ($1\\times 4$), the L-shape, the T-shape, the $2\\times 2$ square O-shape, and the Z/S-shape.",
+      "analogy": {
+        "title": "Tetris Blocks on a Grid",
+        "story": "If you have ever played the block-puzzle game Tetris, every falling piece is made of 4 squares joined along their edges—those pieces are tetrominoes!"
+      },
+      "example": "A $2\\times 2$ square tetromino looks the same no matter how you rotate it by $90^\\circ$, $180^\\circ$, or $270^\\circ$."
+    },
+    {
+      "heading": "Filling Rectangular Tiles Using Tetrominoes",
+      "explanation": "Each tetromino has an area of $4$ square units. So all five basic tetrominoes together contain $5 \\times 4 = 20$ squares. With $20$ unit squares, possible rectangles have sizes $1 \\times 20$, $2 \\times 10$, and $4 \\times 5$ (and their rotations).\n\nHowever, using the five distinct tetrominoes only once, you cannot completely fill a $4 \\times 5$ rectangle without gaps or overlapping—one square is always left uncovered or sticks out (because of checkerboard parity!). Repeating tetrominoes or combining with other pieces lets you tile rectangles cleanly.",
+      "analogy": {
+        "title": "Arranging Floor Tiles in a Room",
+        "story": "Just like a mason checks whether differently shaped granite tiles fit neatly inside a rectangular veranda without leaving gaps, tiling with tetrominoes teaches us to test shapes and area together."
+      }
+    },
+    {
+      "heading": "Reading Route Maps and Finding the Shortest Route",
+      "explanation": "A route map shows places (nodes) connected by roads (edges) with distances marked on each segment. To travel from a starting point $A$ to a destination $B$, there may be several different routes.\n\nTo find the shortest route, list the possible paths from start to finish, add up the distances along each path, and compare the totals to pick the smallest sum.",
+      "analogy": {
+        "title": "Cycling from Home to School",
+        "story": "There might be two ways to cycle to school—one through the main bazaar road and another through the temple street. Adding the distances of each turn tells you which route is shorter and saves time."
+      },
+      "example": "If Route 1 from Town A to Town D goes $A \\to B \\to D$ with distances $3\\text{ km} + 4\\text{ km} = 7\\text{ km}$, and Route 2 goes $A \\to C \\to D$ with $2.5\\text{ km} + 3.5\\text{ km} = 6\\text{ km}$, then Route 2 ($6\\text{ km}$) is the shortest route."
+    }
+  ],
+  "keyPoints": [
+    "A Domino is made of 2 unit squares; a Trinomino is made of 3 unit squares.",
+    "A Tetromino is formed by joining 4 unit squares edge to edge ('tetra' means four).",
+    "There are 5 basic tetromino shapes (I, L, T, O, and S/Z).",
+    "All 5 tetrominoes together have $5 \\times 4 = 20$ unit squares.",
+    "A route map helps us compare paths between places by summing segment distances to find the shortest route."
+  ],
+  "checkYourself": [
+    {
+      "question": "How many unit squares are joined edge to edge to form a Tetromino?",
+      "answer": "Four ($4$) unit squares."
+    },
+    {
+      "question": "How many basic tetromino shapes exist (excluding rotations)?",
+      "answer": "Five ($5$) basic shapes."
+    },
+    {
+      "question": "What is the total area of all five basic tetrominoes if each square is $1\\text{ cm} \\times 1\\text{ cm}$?",
+      "answer": "$5 \\times 4 = 20\\text{ cm}^2$."
+    },
+    {
+      "question": "Route 1 is $1.5\\text{ km} + 2.2\\text{ km}$ and Route 2 is $1.8\\text{ km} + 1.6\\text{ km}$. Which route is shorter and by how much?",
+      "answer": "Route 1 is $3.7\\text{ km}$ and Route 2 is $3.4\\text{ km}$. Route 2 is shorter by $0.3\\text{ km}$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Domino",
+      "meaning": "A shape formed by joining two unit squares edge to edge."
+    },
+    {
+      "term": "Trinomino",
+      "meaning": "A shape formed by joining three unit squares edge to edge."
+    },
+    {
+      "term": "Tetromino",
+      "meaning": "A shape formed by joining four unit squares edge to edge."
+    },
+    {
+      "term": "Route map",
+      "meaning": "A diagram showing paths and distances between places to help find routes."
+    }
+  ]
+}

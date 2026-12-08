@@ -1,0 +1,86 @@
+{
+  "summary": "This Class 11 Computer Science chapter explores Tamil Computing—how Tamil is used across the internet, search engines, e-Governance, and e-Libraries. You will learn about Tamil typing interfaces, office and translation tools, the Ezhil Tamil programming language, character encoding standards (TSCII, Unicode, TACE16), Tamil operating systems, and organisations developing Tamil computing.",
+  "sections": [
+    {
+      "heading": "Tamil on the Internet, Search Engines, e-Governance, and e-Libraries",
+      "explanation": "According to a 2017 KPMG–Google study, Tamil was the most widely used Indian language on the internet (with $42\\%$ usage in 2016), and local-language content is trusted by users.\n\n- **Search Engines:** Google, Bing, and Yahoo support Tamil search; **Thamizpori** (தமிழ்பொறி) is a Tamil search engine.\n- **e-Governance:** Tamil Nadu government portals provide online services in Tamil (`tn.gov.in/ta`, agriculture, transport, rural development, school education).\n- **e-Library:** Portals like **Project Madurai**, **Tamil Virtual Academy**, **Connemara Public Library**, and **Tamil Heritage Foundation** offer thousands of free Tamil e-books and manuscripts.",
+      "analogy": {
+        "title": "A Digital Library in Every Pocket",
+        "story": "Instead of travelling to Chennai to read rare Sangam palm-leaf texts or old books, e-Libraries like Project Madurai and Tamil Virtual Academy put thousands of Tamil classics right on your phone!"
+      }
+    },
+    {
+      "heading": "Tamil Typing Interfaces, Office Tools, and Translation",
+      "explanation": "Two main typing methods exist:\n- **Tamil Typing Interfaces:** **NHM Writer**, **E-Kalappai**, and **Lippikar** allow typing in Unicode using phonetic (English-to-Tamil) or Tamil99 keyboards.\n- **Tamil Interface Software:** **Kamban**, **Vani**, and **Ponmozhi** work across Windows applications.\n\n**Tamil Office Automation** includes Microsoft Office Tamil, **OpenOffice / LibreOffice Tamil**, and **Azhagi**, enabling menus, folders, and documents in Tamil. **Tamil Translation Applications** like **Thamizpori** (developed by Anna University's KB Chandrasekhar Research Centre) and Google Translate assist in translating English text to Tamil. **Ezhil** (எழில்) is a Tamil programming language designed for learning programming concepts using Tamil keywords.",
+      "analogy": {
+        "title": "A Bilingual Typewriter That Understands Phonetics",
+        "story": "With phonetic tools like E-Kalappai, typing 'vanakkam' on a standard English keyboard automatically turns into 'வணக்கம்' in Tamil—no separate physical Tamil keyboard needed!"
+      }
+    },
+    {
+      "heading": "Tamil Information Interchange Coding Systems",
+      "explanation": "Computers store characters as numeric codes. Key Tamil encoding standards include:\n- **TSCII (Tamil Script Code for Information Interchange):** First widely used 8-bit standard ($256$ characters, slots $128$–$255$ for Tamil), approved in 1999 by IANA.\n- **ISCII (Indian Script Code for Information Interchange):** 8-bit standard by the Government of India for Indian languages.\n- **Unicode:** Universal 16-bit (and beyond) standard supporting all world languages on one page; Tamil occupies `U+0B80` to `U+0BFF` (128 code points). Unicode is the modern standard used on the web and operating systems.\n- **TACE16 (Tamil All Character Encoding):** 16-bit encoding proposed by the Tamil Nadu government where every Tamil compound character has a single unique code.",
+      "analogy": {
+        "title": "One Universal PIN Code System",
+        "story": "Before Unicode, a Tamil file typed with one font looked like garbled symbols on another computer (just like incompatible regional codes). Unicode gave every Tamil letter one universal ID recognised by every phone and browser worldwide."
+      }
+    },
+    {
+      "heading": "Tamil Operating System and Organisations",
+      "explanation": "Modern operating systems like **Windows** (with Tamil Language Interface Pack) and **Linux** (Ubuntu, Boss Linux) allow menus, icons, dialog boxes, and file/folder names to appear completely in Tamil.\n\nMajor organisations promoting Tamil computing include:\n- **Tamil Virtual Academy (தமிழ் இணையக் கல்விக்கழகம்):** Online Tamil courses, digital library, and Tamil computing tools.\n- **INFITT (International Forum for Information Technology in Tamil):** Standardised Tamil99 keyboard and Unicode proposals.\n- **Madurai Project** and **Tamil Language Council (Singapore)**.",
+      "analogy": {
+        "title": "Speaking Your Mother Tongue to Your Computer",
+        "story": "Just as ATM screens and railway ticket counters let you choose Tamil, a Tamil OS interface lets you open folders, save files, and read menus in natural Tamil."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Tamil topped Indian regional language internet usage in 2016 (42%, KPMG–Google study).",
+    "Project Madurai and Tamil Virtual Academy provide free Tamil e-books online.",
+    "NHM Writer and E-Kalappai are popular Tamil phonetic/Unicode typing tools.",
+    "Ezhil (எழில்) is a Tamil programming language for beginners.",
+    "TSCII is an 8-bit Tamil encoding; Unicode (`U+0B80`–`U+0BFF`) is the universal encoding standard.",
+    "TACE16 is a 16-bit encoding assigning a unique code to each Tamil character.",
+    "Tamil Virtual Academy and INFITT are key organisations advancing Tamil computing."
+  ],
+  "checkYourself": [
+    {
+      "question": "Name two Tamil e-Library portals and two Tamil typing software tools.",
+      "answer": "e-Libraries: Project Madurai, Tamil Virtual Academy. Typing tools: NHM Writer, E-Kalappai."
+    },
+    {
+      "question": "Expand TSCII and state its bit width.",
+      "answer": "Tamil Script Code for Information Interchange; it is an 8-bit encoding standard."
+    },
+    {
+      "question": "Why is Unicode preferred over older 8-bit Tamil encodings?",
+      "answer": "Unicode is a universal standard (`U+0B80`–`U+0BFF` for Tamil) that displays Tamil consistently across all modern OSes, browsers, and devices alongside other languages."
+    },
+    {
+      "question": "What is Ezhil?",
+      "answer": "Ezhil is a Tamil programming language that uses Tamil keywords to help students learn programming."
+    }
+  ],
+  "words": [
+    {
+      "term": "e-Governance",
+      "meaning": "Delivering government services and information to citizens through the internet."
+    },
+    {
+      "term": "TSCII",
+      "meaning": "Tamil Script Code for Information Interchange, an early 8-bit character encoding for Tamil."
+    },
+    {
+      "term": "Unicode",
+      "meaning": "A universal character encoding standard assigning a unique code to every character in all world scripts."
+    },
+    {
+      "term": "TACE16",
+      "meaning": "Tamil All Character Encoding, a 16-bit encoding giving each Tamil character a single unique code."
+    },
+    {
+      "term": "INFITT",
+      "meaning": "International Forum for Information Technology in Tamil, an organisation advancing Tamil IT standards."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "summary": "This chapter explains how scientists classify the vast diversity of animals using body symmetry, germ layers, and coelom, along with Carolus Linnaeus's binomial nomenclature. You will explore the major invertebrate phyla (from Porifera to Hemichordata) and the vertebrate classes (fishes, amphibians, reptiles, birds, and mammals).",
+  "sections": [
+    {
+      "heading": "Basis of Classification and Binomial Nomenclature",
+      "explanation": "Animals are classified based on levels of organisation (cellular, tissue, organ), **symmetry** (asymmetry, radial, or bilateral), **germ layers** (diploblastic vs. triploblastic), and **coelom** (body cavity: acoelomate, pseudocoelomate, or coelomate).\n\nCarolus Linnaeus introduced **Binomial Nomenclature**, giving every organism a two-part scientific name: *Genus* (capitalised) followed by *species* (lowercase), written in italics—for example, *Homo sapiens* (human) and *Pavo cristatus* (Indian peacock).",
+      "analogy": {
+        "title": "Organising Books in a School Library",
+        "story": "Instead of piling thousands of books randomly, a librarian groups them by subject, shelf, and call number. Classification and binomial names let scientists anywhere in the world identify an animal without confusion."
+      }
+    },
+    {
+      "heading": "Invertebrates: Simple to Segmented Animals",
+      "explanation": "Animals without a backbone (notochord) belong to **Invertebrata**:\n- **Porifera:** Pore-bearing aquatic sponges (*Sycon*), cellular level.\n- **Coelenterata (Cnidaria):** Radial symmetry, stinging cells (cnidoblasts), e.g., *Hydra*, jellyfish.\n- **Platyhelminthes:** Flatworms, bilateral, acoelomate, e.g., tapeworm, *Planaria*.\n- **Aschelminthes (Nematoda):** Roundworms, pseudocoelomate, e.g., *Ascaris*.\n- **Annelida:** Segmented worms with true coelom, e.g., earthworm (*Lampito mauritii*), leech.",
+      "analogy": {
+        "title": "From a Sponge to Segmented Train Coaches",
+        "story": "As we move up the phyla, bodies gain symmetry and compartments—from a porous sponge to a segmented earthworm whose rings look like tiny linked train coaches!"
+      }
+    },
+    {
+      "heading": "Arthropoda, Mollusca, Echinodermata, and Hemichordata",
+      "explanation": "- **Arthropoda:** Largest phylum; jointed legs and chitinous exoskeleton, e.g., cockroach, prawn, butterfly, spider.\n- **Mollusca:** Soft unsegmented body often protected by a calcareous shell and muscular foot, e.g., snail (*Pila*), octopus, pearl oyster.\n- **Echinodermata:** Spiny-skinned marine animals with a water vascular system and tube feet, e.g., starfish (*Asterias*), sea urchin.\n- **Hemichordata:** Marine worm-like link between invertebrates and chordates, e.g., *Balanoglossus*.",
+      "analogy": {
+        "title": "Armoured Knights and Soft-Shell Snails",
+        "story": "Crabs and beetles wear tough jointed armour (Arthropoda exoskeleton), whereas garden snails carry a hard spiral house over a soft body (Mollusca)."
+      }
+    },
+    {
+      "heading": "Chordata and Vertebrate Classes",
+      "explanation": "**Chordates** possess a notochord, dorsal hollow nerve cord, and paired pharyngeal gill slits at some stage. **Prochordata** (*Amphioxus*) are primitive marine chordates, while **Vertebrata** have a vertebral column (backbone).\n\nFive vertebrate classes:\n- **Pisces (Fishes):** Cold-blooded, gills, fins, two-chambered heart (e.g., shark, rohu).\n- **Amphibia:** Live in water and land, moist skin, three-chambered heart (e.g., frog, toad).\n- **Reptilia:** Dry scaly skin, mostly three-chambered heart (four in crocodiles), lay shelled eggs (e.g., lizard, snake, turtle).\n- **Aves (Birds):** Warm-blooded, feathers, forelimbs modified into wings, pneumatic (hollow) bones, four-chambered heart (e.g., pigeon, peacock).\n- **Mammalia:** Warm-blooded, hair, mammary glands producing milk, four-chambered heart (e.g., whale, bat, human).",
+      "analogy": {
+        "title": "From Gills to Wings and Warm Blood",
+        "story": "Vertebrates show a clear journey of adaptation: fins and gills for water (fishes), dual life on land and water (frogs), dry scales for land (reptiles), hollow bones for flight (birds), and milk-feeding care for young (mammals)."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Animals are classified by organisation level, symmetry, germ layers, and coelom.",
+    "Binomial nomenclature (Carolus Linnaeus) names species with Genus + species (e.g., *Homo sapiens*).",
+    "Arthropoda (jointed-legged animals) is the largest phylum in the animal kingdom.",
+    "Echinoderms have spiny skin and move using tube feet and a water vascular system.",
+    "Chordates have a notochord, dorsal nerve cord, and gill slits.",
+    "Vertebrates are grouped into Pisces, Amphibia, Reptilia, Aves, and Mammalia.",
+    "Birds have pneumatic bones and wings (modified forelimbs); mammals have mammary glands."
+  ],
+  "checkYourself": [
+    {
+      "question": "Who introduced Binomial Nomenclature?",
+      "answer": "Carolus Linnaeus."
+    },
+    {
+      "question": "Which is the largest phylum in the animal kingdom, and what is its key feature?",
+      "answer": "Phylum Arthropoda; its key features are jointed appendages (legs) and a chitinous exoskeleton."
+    },
+    {
+      "question": "How are birds' forelimbs and bones adapted for flight?",
+      "answer": "Forelimbs are modified into wings, and bones are light and hollow (pneumatic bones)."
+    },
+    {
+      "question": "State two differences between amphibians and reptiles.",
+      "answer": "Amphibians have moist, scaleless skin and live in both water and land; reptiles have dry, scaly skin and are mostly terrestrial."
+    }
+  ],
+  "words": [
+    {
+      "term": "Binomial nomenclature",
+      "meaning": "The two-word scientific naming system (Genus and species) introduced by Linnaeus."
+    },
+    {
+      "term": "Coelom",
+      "meaning": "A fluid-filled true body cavity lined by mesoderm."
+    },
+    {
+      "term": "Notochord",
+      "meaning": "A flexible rod-like supporting structure found along the back of chordate embryos."
+    },
+    {
+      "term": "Pneumatic bones",
+      "meaning": "Hollow, air-filled bones in birds that reduce body weight for flight."
+    },
+    {
+      "term": "Warm-blooded (Homeothermic)",
+      "meaning": "Animals (birds and mammals) that maintain a constant internal body temperature."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "summary": "This chapter explains how sound is produced by vibrations and travels as a longitudinal mechanical wave through solids, liquids, and gases. You will learn about wave characteristics ($v = n\\lambda$), echo, reverberation, ultrasonic applications like SONAR and ECG, and the structure of the human ear.",
+  "sections": [
+    {
+      "heading": "Production and Longitudinal Propagation of Sound",
+      "explanation": "Sound is produced by vibrating objects and needs a material medium (solid, liquid, or gas) to travel—it cannot travel through a vacuum. Sound travels fastest in solids, slower in liquids, and slowest in gases.\n\nSound propagates as a **longitudinal wave**: particles of the medium vibrate back and forth parallel to the direction of wave travel, forming alternating high-pressure **compressions** and low-pressure **rarefactions**. Only energy travels forward, not the particles themselves.",
+      "analogy": {
+        "title": "Pushing a Slinky Spring",
+        "story": "Stretch a slinky spring on the floor and push one end back and forth. You see bunched-up coils (compressions) and stretched coils (rarefactions) race down the spring, while each coil stays near its spot."
+      }
+    },
+    {
+      "heading": "Characteristics of Sound Waves",
+      "explanation": "A sound wave is described by its amplitude ($A$), wavelength ($\\lambda$), frequency ($n$), time period ($T = \\frac{1}{n}$), and speed ($v$):\n$$v = n \\lambda$$\n\nWe distinguish sounds by:\n- **Loudness** (depends on amplitude; intensity is measured in decibels, $\\text{dB}$).\n- **Pitch** (depends on frequency; higher frequency gives a shriller sound).\n- **Quality or Timbre** (distinguishes two sounds of the same loudness and pitch, such as a veena and a flute).",
+      "analogy": {
+        "title": "Veena vs. Mridangam",
+        "story": "Plucking a veena string gently or hard changes its loudness (amplitude), tightening the string changes its pitch (frequency), and even at the same note, a veena sounds different from a flute because of timbre."
+      },
+      "example": "If a sound wave has frequency $n = 500\\text{ Hz}$ and wavelength $\\lambda = 0.68\\text{ m}$, its speed is $v = 500 \\times 0.68 = 340\\text{ m s}^{-1}$."
+    },
+    {
+      "heading": "Reflection of Sound, Echo, and Reverberation",
+      "explanation": "Sound obeys the laws of reflection: the angle of incidence equals the angle of reflection ($i = r$), and both rays and the normal lie in the same plane. Megaphones, horns, and stethoscopes use multiple reflections.\n\nAn **echo** is the repetition of sound caused by reflection. Because the sensation of sound persists in our brain for $0.1\\text{ s}$, the minimum distance to hear a distinct echo at $344\\text{ m s}^{-1}$ is $\\frac{344 \\times 0.1}{2} = 17.2\\text{ m}$. **Reverberation** is the persistence of sound in a hall due to repeated reflections.",
+      "analogy": {
+        "title": "Shouting Near a Hilltop",
+        "story": "When you shout 'Hello!' facing a distant cliff or large temple wall at least $17.2\\text{ m}$ away, the sound bounces back after $0.1\\text{ s}$ so your ear hears it as a clear second voice—an echo."
+      }
+    },
+    {
+      "heading": "Audible Range, Ultrasonics, SONAR, and Human Ear",
+      "explanation": "Humans hear frequencies from $20\\text{ Hz}$ to $20,000\\text{ Hz}$ (audible range). Sounds below $20\\text{ Hz}$ are **infrasonic** (produced by earthquakes, elephants), and above $20,000\\text{ Hz}$ are **ultrasonic** (used by bats and dolphins).\n\nUltrasound is used in cleaning, detecting metal flaws, medical imaging (echocardiography), and **SONAR** (Sound Navigation and Ranging) to measure sea depth ($2d = v \\times t$). In the **human ear**, the outer ear (pinna) collects sound onto the eardrum; three middle-ear bones (hammer, anvil, stirrup) amplify vibrations; and the inner ear's cochlea converts them into nerve signals for the brain.",
+      "analogy": {
+        "title": "Bats Navigating in the Dark",
+        "story": "Bats emit high-pitched ultrasonic squeaks and listen to the echoes bouncing off insects and walls—nature's own SONAR system!"
+      },
+      "example": "A ship sends a SONAR pulse and receives the echo after $4\\text{ s}$. If speed of sound in seawater is $1500\\text{ m s}^{-1}$, sea depth $d = \\frac{1500 \\times 4}{2} = 3000\\text{ m}$."
+    }
+  ],
+  "keyPoints": [
+    "Sound is produced by vibrations and travels as a longitudinal wave through a material medium.",
+    "Sound travels fastest in solids and cannot travel in a vacuum.",
+    "Wave speed, frequency, and wavelength are related by $v = n \\lambda$.",
+    "The human audible range is $20\\text{ Hz}$ to $20,000\\text{ Hz}$.",
+    "To hear a distinct echo, the reflecting obstacle must be at least $17.2\\text{ m}$ away (time gap $\\ge 0.1\\text{ s}$).",
+    "Reverberation is the persistence of sound due to repeated reflections.",
+    "SONAR uses ultrasonic waves to measure sea depth ($2d = v t$) and locate underwater objects."
+  ],
+  "checkYourself": [
+    {
+      "question": "Why can't astronauts hear each other directly on the Moon?",
+      "answer": "Because the Moon has no atmosphere (vacuum), and sound needs a material medium to propagate."
+    },
+    {
+      "question": "What is the minimum distance required to hear a distinct echo in air at $22^\\circ\\text{C}$ ($v = 344\\text{ m s}^{-1}$)?",
+      "answer": "$17.2\\text{ m}$."
+    },
+    {
+      "question": "A sound wave travels at $330\\text{ m s}^{-1}$ with a frequency of $110\\text{ Hz}$. Find its wavelength.",
+      "answer": "$\\lambda = \\frac{v}{n} = \\frac{330}{110} = 3\\text{ m}$."
+    },
+    {
+      "question": "What are ultrasonic waves? Give one application.",
+      "answer": "Sound waves with frequencies greater than $20,000\\text{ Hz}$. They are used in SONAR to measure ocean depth and in medical ultrasonography."
+    }
+  ],
+  "words": [
+    {
+      "term": "Longitudinal wave",
+      "meaning": "A wave in which particles vibrate parallel to the direction of wave propagation, forming compressions and rarefactions."
+    },
+    {
+      "term": "Frequency ($n$)",
+      "meaning": "The number of waves produced in one second, measured in hertz ($\\text{Hz}$)."
+    },
+    {
+      "term": "Echo",
+      "meaning": "The repetition of sound heard after reflection from a distant surface."
+    },
+    {
+      "term": "Reverberation",
+      "meaning": "Persistence of sound in an enclosed space due to repeated reflections."
+    },
+    {
+      "term": "Ultrasonic sound",
+      "meaning": "Sound waves with frequencies above $20,000\\text{ Hz}$."
+    },
+    {
+      "term": "SONAR",
+      "meaning": "Sound Navigation and Ranging, a technique using ultrasound to measure underwater distances."
+    }
+  ]
+}

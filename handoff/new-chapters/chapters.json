@@ -1,0 +1,156 @@
+[
+ {
+  "chapter_id": "c4-social-ch7",
+  "subject_id": "c4-social",
+  "title_en": "Term 1 - Ch 3: Municipality and Corporation (Local Government in Towns and Cities)",
+  "title_ta": "பருவம் 1 - பாடம் 3: நகராட்சி மற்றும் மாநகராட்சி",
+  "summary_en": "How towns and cities govern themselves: municipality, corporation, mayor and councillors, and the services they provide."
+ },
+ {
+  "chapter_id": "c5-social-ch7",
+  "subject_id": "c5-social",
+  "title_en": "Term 1 - Ch 3: Atmosphere - Layers, Weather and Climate",
+  "title_ta": "பருவம் 1 - பாடம் 3: வளிமண்டலம் (அடுக்குகள், வானிலை & காலநிலை)",
+  "summary_en": "Five layers of the atmosphere, weather and climate, heat zones, air pressure, monsoon, clouds and weather instruments."
+ },
+ {
+  "chapter_id": "c5-social-ch8",
+  "subject_id": "c5-social",
+  "title_en": "Term 3 - Ch 3: Educational Rights - Right to Education",
+  "title_ta": "பருவம் 3 - பாடம் 3: கல்வி உரிமைகள்",
+  "summary_en": "Every child's right to free and compulsory education, the Right to Education Act and schemes that help children study."
+ },
+ {
+  "chapter_id": "c7-math-ch11",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 5: Geometry (வடிவியல்)",
+  "title_ta": "பருவம் 1 - பாடம் 5: வடிவியல்",
+  "summary_en": "Term 1 geometry: pairs of angles, transversals and parallel lines, and the angle sum of a triangle."
+ },
+ {
+  "chapter_id": "c7-math-ch12",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்)",
+  "title_ta": "பருவம் 1 - பாடம் 6: தகவல் செயலாக்கம்",
+  "summary_en": "Term 1 information processing: patterns, puzzles and step-by-step logical thinking with numbers and tables."
+ },
+ {
+  "chapter_id": "c7-math-ch13",
+  "subject_id": "c7-math",
+  "title_en": "Term 2 - Ch 4: Geometry II (வடிவியல்)",
+  "title_ta": "பருவம் 2 - பாடம் 4: வடிவியல் II",
+  "summary_en": "Term 2 geometry from the Class 7 textbook, with worked exercises."
+ },
+ {
+  "chapter_id": "c7-math-ch14",
+  "subject_id": "c7-math",
+  "title_en": "Term 2 - Ch 5: Information Processing II (தகவல் செயலாக்கம்)",
+  "title_ta": "பருவம் 2 - பாடம் 5: தகவல் செயலாக்கம் II",
+  "summary_en": "Term 2 information processing from the Class 7 textbook, with worked exercises."
+ },
+ {
+  "chapter_id": "c7-math-ch15",
+  "subject_id": "c7-math",
+  "title_en": "Term 3 - Ch 4: Geometry III (வடிவியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 4: வடிவியல் III",
+  "summary_en": "Term 3 geometry from the Class 7 textbook, with worked exercises."
+ },
+ {
+  "chapter_id": "c7-math-ch16",
+  "subject_id": "c7-math",
+  "title_en": "Term 3 - Ch 5: Information Processing III (தகவல் செயலாக்கம்)",
+  "title_ta": "பருவம் 3 - பாடம் 5: தகவல் செயலாக்கம் III",
+  "summary_en": "Term 3 information processing from the Class 7 textbook, with worked exercises."
+ },
+ {
+  "chapter_id": "c9-science-ch11",
+  "subject_id": "c9-science",
+  "title_en": "Ch 11: Heat (வெப்பம்)",
+  "title_ta": "பாடம் 11: வெப்பம்",
+  "summary_en": "Heat and temperature, specific heat capacity, latent heat, thermal expansion and heat transfer (conduction, convection, radiation)."
+ },
+ {
+  "chapter_id": "c9-science-ch12",
+  "subject_id": "c9-science",
+  "title_en": "Ch 12: Sound (ஒலி)",
+  "title_ta": "பாடம் 12: ஒலி",
+  "summary_en": "Production and propagation of sound, longitudinal waves, speed of sound, echo and uses of ultrasound."
+ },
+ {
+  "chapter_id": "c9-science-ch13",
+  "subject_id": "c9-science",
+  "title_en": "Ch 13: Universe (அண்டம்)",
+  "title_ta": "பாடம் 13: அண்டம்",
+  "summary_en": "Galaxies, the solar system, Kepler's laws, satellites and India's space missions."
+ },
+ {
+  "chapter_id": "c9-science-ch14",
+  "subject_id": "c9-science",
+  "title_en": "Ch 14: Atomic Structure (அணு அமைப்பு)",
+  "title_ta": "பாடம் 14: அணு அமைப்பு",
+  "summary_en": "Discovery of electrons, protons and neutrons, atomic models (Thomson, Rutherford, Bohr), atomic number, mass number and isotopes."
+ },
+ {
+  "chapter_id": "c9-science-ch15",
+  "subject_id": "c9-science",
+  "title_en": "Ch 15: Acids, Bases and Salts (அமிலங்கள், காரங்கள் மற்றும் உப்புகள்)",
+  "title_ta": "பாடம் 15: அமிலங்கள், காரங்கள் மற்றும் உப்புகள்",
+  "summary_en": "Properties and uses of acids, bases and salts, indicators, the pH scale and neutralisation."
+ },
+ {
+  "chapter_id": "c9-science-ch16",
+  "subject_id": "c9-science",
+  "title_en": "Ch 16: Carbon and its Compounds (கார்பனும் அவற்றின் சேர்மங்களும்)",
+  "title_ta": "பாடம் 16: கார்பனும் அவற்றின் சேர்மங்களும்",
+  "summary_en": "Bonding in carbon, allotropes (diamond, graphite, fullerene), hydrocarbons and everyday carbon compounds."
+ },
+ {
+  "chapter_id": "c9-science-ch17",
+  "subject_id": "c9-science",
+  "title_en": "Ch 17: Applied Chemistry (பயன்பாட்டு வேதியியல்)",
+  "title_ta": "பாடம் 17: பயன்பாட்டு வேதியியல்",
+  "summary_en": "Chemistry in daily life: nanochemistry, radiochemistry, electrochemistry, and chemistry in medicine and agriculture."
+ },
+ {
+  "chapter_id": "c9-science-ch18",
+  "subject_id": "c9-science",
+  "title_en": "Ch 18: Animal Kingdom (விலங்குலகம்)",
+  "title_ta": "பாடம் 18: விலங்குலகம்",
+  "summary_en": "Classification of animals: the basis of classification, and invertebrate and vertebrate groups with examples."
+ },
+ {
+  "chapter_id": "c9-science-ch19",
+  "subject_id": "c9-science",
+  "title_en": "Ch 19: Organ Systems in Animals (விலங்குகளின் உறுப்பு மண்டலங்கள்)",
+  "title_ta": "பாடம் 19: விலங்குகளின் உறுப்பு மண்டலங்கள்",
+  "summary_en": "Digestive, respiratory, circulatory, excretory, nervous and reproductive systems in animals."
+ },
+ {
+  "chapter_id": "c9-science-ch20",
+  "subject_id": "c9-science",
+  "title_en": "Ch 20: Nutrition and Health (ஊட்டச்சத்து மற்றும் ஆரோக்கியம்)",
+  "title_ta": "பாடம் 20: ஊட்டச்சத்து மற்றும் ஆரோக்கியம்",
+  "summary_en": "Nutrients and a balanced diet, deficiency diseases, food adulteration and food preservation."
+ },
+ {
+  "chapter_id": "c9-science-ch21",
+  "subject_id": "c9-science",
+  "title_en": "Ch 21: World of Microbes (நுண்ணுயிரிகளின் உலகம்)",
+  "title_ta": "பாடம் 21: நுண்ணுயிரிகளின் உலகம்",
+  "summary_en": "Bacteria, viruses, fungi and protozoa, useful microbes, and diseases caused by microbes."
+ },
+ {
+  "chapter_id": "c9-science-ch22",
+  "subject_id": "c9-science",
+  "title_en": "Ch 22: Computer - Introduction, Parts, Hardware and Software (கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்)",
+  "title_ta": "பாடம் 22: கணினி – அறிமுகம், பாகங்கள், வன்பொருள் & மென்பொருள்",
+  "summary_en": "What a computer is, its parts (input, output, CPU, memory), and hardware versus software."
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch17",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Tamil Computing",
+  "title_ta": "தமிழ் கணினியியல்",
+  "summary_en": "Tamil on computers: Tamil fonts and keyboards, Unicode, Tamil software and Tamil on the Internet."
+ }
+]

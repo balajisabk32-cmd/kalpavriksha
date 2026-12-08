@@ -1,0 +1,88 @@
+{
+  "summary": "This chapter applies the angle sum property of triangles, introduces the exterior angle property, and teaches how to test whether two triangles are congruent. You will learn the four congruence criteria: SSS, SAS, ASA, and RHS.",
+  "sections": [
+    {
+      "heading": "Angle Sum Property of a Triangle",
+      "explanation": "The sum of the three interior angles of any triangle is always $180^\\circ$: in $\\triangle ABC$, $\\angle A + \\angle B + \\angle C = 180^\\circ$.\n\nThis property lets us find a missing angle when two angles are known, or solve algebraic equations when angles are given in terms of $x$ or as ratios. Note that a triangle cannot have two right angles or two obtuse angles, because their sum would reach or exceed $180^\\circ$.",
+      "analogy": {
+        "title": "Three Corners Making a Straight Line",
+        "story": "If you tear off the three corners of a paper triangle and place their tips together at one point, they always form a flat straight line ($180^\\circ$)."
+      },
+      "example": "If the angles of a triangle are in the ratio $1:2:3$, then $x + 2x + 3x = 180^\\circ \\Rightarrow 6x = 180^\\circ \\Rightarrow x = 30^\\circ$. The angles are $30^\\circ$, $60^\\circ$, and $90^\\circ$."
+    },
+    {
+      "heading": "Exterior Angle Property of a Triangle",
+      "explanation": "When one side of a triangle is extended, the angle formed outside between the extended side and the adjacent side is called an exterior angle. Each vertex has two equal vertically opposite exterior angles.\n\nThe Exterior Angle Property states: An exterior angle of a triangle is equal to the sum of its two interior opposite angles. Also, an exterior angle and its adjacent interior angle form a linear pair ($180^\\circ$).",
+      "analogy": {
+        "title": "Two Small Weights Balancing One Big Weight",
+        "story": "Since the interior angle plus the exterior angle equals $180^\\circ$, and the interior angle plus the other two interior angles also equals $180^\\circ$, the exterior angle must equal the sum of the two opposite interior angles."
+      },
+      "example": "If the two interior opposite angles of a triangle are $45^\\circ$ and $65^\\circ$, then the exterior angle is $45^\\circ + 65^\\circ = 110^\\circ$."
+    },
+    {
+      "heading": "Congruency of Shapes, Line Segments, and Angles",
+      "explanation": "Two figures are congruent ($\\cong$) if they have the exact same shape and the exact same size, so one fits completely over the other.\n\n- Two line segments are congruent if they have the same length.\n- Two angles are congruent if they have the same measure.\n- Two triangles $\\triangle ABC \\cong \\triangle PQR$ are congruent if their corresponding vertices, sides, and angles match identically (CPCTC: Corresponding Parts of Congruent Triangles are Congruent).",
+      "analogy": {
+        "title": "Two Crisp Currency Notes of the Same Value",
+        "story": "Place two fresh ₹100 notes one over the other—they match edge to edge in shape and size. They are congruent! Two passport photos from the same negative are also congruent."
+      }
+    },
+    {
+      "heading": "Four Conditions for Triangles to be Congruent",
+      "explanation": "We do not need to check all 6 parts (3 sides and 3 angles) to prove two triangles congruent. Any one of four criteria is enough:\n1. **SSS (Side-Side-Side):** Three sides of one triangle equal the three corresponding sides of the other.\n2. **SAS (Side-Angle-Side):** Two sides and the included angle between them equal the corresponding two sides and included angle.\n3. **ASA (Angle-Side-Angle):** Two angles and the included side between them equal the corresponding two angles and included side.\n4. **RHS (Right angle-Hypotenuse-Side):** In two right-angled triangles, the hypotenuse and one side of one equal the hypotenuse and one side of the other.",
+      "analogy": {
+        "title": "Locking a Bicycle Frame",
+        "story": "Once you fix three side lengths (SSS) of a triangle, the shape is completely rigid and cannot bend into any other triangle—just like a triangular bicycle frame!"
+      },
+      "example": "In $\\triangle ABC$ and $\\triangle DEF$, if $AB = DE = 5\\text{ cm}$, $\\angle B = \\angle E = 60^\\circ$, and $BC = EF = 7\\text{ cm}$, then $\\triangle ABC \\cong \\triangle DEF$ by the SAS criterion."
+    }
+  ],
+  "keyPoints": [
+    "The sum of the three interior angles of a triangle is $180^\\circ$.",
+    "An exterior angle of a triangle equals the sum of its two interior opposite angles.",
+    "Congruent figures have the exact same shape and size (symbol $\\cong$).",
+    "Two line segments are congruent if their lengths are equal; two angles are congruent if their measures are equal.",
+    "The four congruence criteria for triangles are SSS, SAS, ASA, and RHS.",
+    "In congruent triangles, corresponding parts are equal (written in matching vertex order)."
+  ],
+  "checkYourself": [
+    {
+      "question": "Two angles of a triangle are $55^\\circ$ and $75^\\circ$. Find the third angle.",
+      "answer": "$180^\\circ - (55^\\circ + 75^\\circ) = 180^\\circ - 130^\\circ = 50^\\circ$."
+    },
+    {
+      "question": "An exterior angle of a triangle is $120^\\circ$ and one interior opposite angle is $50^\\circ$. Find the other interior opposite angle.",
+      "answer": "$120^\\circ - 50^\\circ = 70^\\circ$."
+    },
+    {
+      "question": "In an isosceles triangle, the vertex angle is $40^\\circ$. Find each base angle.",
+      "answer": "Let each base angle be $x$. Then $40^\\circ + x + x = 180^\\circ \\Rightarrow 2x = 140^\\circ \\Rightarrow x = 70^\\circ$."
+    },
+    {
+      "question": "Which congruence criterion applies when two right triangles have equal hypotenuses and one pair of equal legs?",
+      "answer": "RHS (Right angle-Hypotenuse-Side) congruence criterion."
+    }
+  ],
+  "words": [
+    {
+      "term": "Angle sum property",
+      "meaning": "The rule that the three interior angles of any triangle add up to $180^\\circ$."
+    },
+    {
+      "term": "Exterior angle",
+      "meaning": "The angle formed outside a triangle between one extended side and its adjacent side."
+    },
+    {
+      "term": "Congruent ($\\cong$)",
+      "meaning": "Having the exact same shape and the exact same size."
+    },
+    {
+      "term": "Hypotenuse",
+      "meaning": "The longest side of a right-angled triangle, opposite the $90^\\circ$ angle."
+    },
+    {
+      "term": "Included angle",
+      "meaning": "The angle formed between two given sides of a triangle."
+    }
+  ]
+}

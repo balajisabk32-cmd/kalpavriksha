@@ -1,0 +1,65 @@
+key,standard,subject_id,medium,book,term,number,title,sets
+c4-social|en|1|-|chapter-03-municipality-and-corporation,4,c4-social,en,,1,3,Municipality and Corporation,1
+c4-social|ta|1|-|chapter-03-nkraattci-mrrrrum-maankraattci,4,c4-social,ta,,1,3,நகராட்சி மற்றும் மாநகராட்சி,1
+c5-social|en|1|-|chapter-04-atmosphere,5,c5-social,en,,1,4,Atmosphere,1
+c5-social|en|3|-|chapter-03-educational-rights,5,c5-social,en,,3,3,Educational Rights,1
+c5-social|ta|1|-|chapter-04-vllimnnttlm,5,c5-social,ta,,1,4,வளிமண்டலம்,1
+c5-social|ta|3|-|chapter-03-klvi-urimaikll,5,c5-social,ta,,3,3,கல்வி உரிமைகள்,1
+c7-math|ta|1|-|chapter-05-geometry,7,c7-math,ta,,1,5,Geometry,8
+c7-math|ta|1|-|chapter-06-information-processing,7,c7-math,ta,,1,6,Information Processing,4
+c7-math|ta|2|-|chapter-04-geometry,7,c7-math,ta,,2,4,Geometry,5
+c7-math|ta|2|-|chapter-05-information-processing,7,c7-math,ta,,2,5,Information Processing,5
+c7-math|ta|3|-|chapter-04-geometry,7,c7-math,ta,,3,4,Geometry,5
+c7-math|ta|3|-|chapter-06-information-processing,7,c7-math,ta,,3,6,Information Processing,2
+c9-science|en|0|-|chapter-11-atomic-structure,9,c9-science,en,,,11,Atomic Structure,1
+c9-science|en|0|-|chapter-14-acids-bases-and-salts,9,c9-science,en,,,14,"Acids, Bases and Salts",1
+c9-science|en|0|-|chapter-15-carbon-and-its-compounds,9,c9-science,en,,,15,Carbon and its Compounds,1
+c9-science|en|0|-|chapter-16-applied-chemistry,9,c9-science,en,,,16,Applied Chemistry,1
+c9-science|en|0|-|chapter-17-animal-kingdom,9,c9-science,en,,,17,Animal Kingdom,1
+c9-science|en|0|-|chapter-20-organ-systems-in-animals,9,c9-science,en,,,20,Organ Systems in Animals,1
+c9-science|en|0|-|chapter-21-nutrition-and-health,9,c9-science,en,,,21,Nutrition and Health,1
+c9-science|en|0|-|chapter-22-world-of-microbes,9,c9-science,en,,,22,World of Microbes,1
+c9-science|en|0|-|chapter-25-computer-an-introduction,9,c9-science,en,,,25,Computer – An Introduction,1
+c9-science|en|0|-|chapter-26-parts-of-computer,9,c9-science,en,,,26,Parts of Computer,1
+c9-science|en|0|-|chapter-27-hardware-and-software,9,c9-science,en,,,27,Hardware and Software,1
+c9-science|ta|0|-|chapter-12-tnnnimngkllinnn-vkaippaattttu-attttvnnai,9,c9-science,ta,,,12,தனிமங்களின் வகைப்பாட்டு அட்டவணை,1
+c9-science|ta|0|-|chapter-14-amilngkll-kaarngkll-mrrrrum-uppukll,9,c9-science,ta,,,14,"அமிலங்கள், காரங்கள் மற்றும் உப்புகள்",1
+c9-science|ta|0|-|chapter-15-kaarpnnnum-avrrrrinnn-ceermngkllum,9,c9-science,ta,,,15,கார்பனும் அவற்றின் சேர்மங்களும்,1
+c9-science|ta|0|-|chapter-17-vilngkulkm,9,c9-science,ta,,,17,விலங்குலகம்,1
+c9-science|ta|0|-|chapter-20-vilngkukllinnn-urruppu-mnnttlngkll,9,c9-science,ta,,,20,விலங்குகளின் உறுப்பு மண்டலங்கள்,1
+c9-science|ta|0|-|chapter-21-uuttttccttu-mrrrrum-aareeaakkiym,9,c9-science,ta,,,21,ஊட்டச்சத்து மற்றும் ஆரோக்கியம்,1
+c9-science|ta|0|-|chapter-22-nunnnnuyirikllinnn-ulkm,9,c9-science,ta,,,22,நுண்ணுயிரிகளின் உலகம்,1
+c9-science|ta|0|-|chapter-25-knninnni-oor-arrimukm,9,c9-science,ta,,,25,கணினி – ஓர் அறிமுகம்,1
+c9-science|ta|0|-|chapter-26-knninnniyinnn-paakngkll,9,c9-science,ta,,,26,கணினியின் பாகங்கள்,1
+c9-science|ta|0|-|chapter-27-vnnnpeaarullum-mennnpeaarullum,9,c9-science,ta,,,27,வன்பொருளும் மென்பொருளும்,1
+c10-english|-|papers,10,c10-english,,,,0,Previous-year question papers,1
+c10-math|en|papers,10,c10-math,en,,,0,Previous-year question papers,1
+c10-math|ta|papers,10,c10-math,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,1
+c10-science|en|papers,10,c10-science,en,,,0,Previous-year question papers,1
+c10-science|ta|papers,10,c10-science,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,1
+c10-social|en|papers,10,c10-social,en,,,0,Previous-year question papers,1
+c10-social|ta|papers,10,c10-social,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,1
+c10-tamil|-|papers,10,c10-tamil,,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,1
+c11-business-math|en|0|-|chapter-06-applications-of-differentiation,11,c11-business-math,en,,,6,Applications of Differentiation,6
+c11-comp-sci|en|0|-|chapter-02-boolean-algebra-part-2,11,c11-comp-sci,en,,,2,Boolean Algebra (Part 2),1
+c11-comp-sci|en|0|-|chapter-18-tamil-computing,11,c11-comp-sci,en,,,18,Tamil Computing,1
+c12-accountancy|en|papers,12,c12-accountancy,en,,,0,Previous-year question papers,6
+c12-accountancy|ta|papers,12,c12-accountancy,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-business-math|en|papers,12,c12-business-math,en,,,0,Previous-year question papers,5
+c12-business-math|ta|papers,12,c12-business-math,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,5
+c12-chemistry|en|papers,12,c12-chemistry,en,,,0,Previous-year question papers,6
+c12-chemistry|ta|papers,12,c12-chemistry,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-commerce|en|papers,12,c12-commerce,en,,,0,Previous-year question papers,6
+c12-commerce|ta|papers,12,c12-commerce,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-comp-app|en|papers,12,c12-comp-app,en,,,0,Previous-year question papers,6
+c12-comp-app|ta|papers,12,c12-comp-app,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-comp-sci|en|papers,12,c12-comp-sci,en,,,0,Previous-year question papers,6
+c12-comp-sci|ta|papers,12,c12-comp-sci,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-economics|en|papers,12,c12-economics,en,,,0,Previous-year question papers,6
+c12-economics|ta|papers,12,c12-economics,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-english|-|papers,12,c12-english,,,,0,Previous-year question papers,6
+c12-math|en|papers,12,c12-math,en,,,0,Previous-year question papers,6
+c12-math|ta|papers,12,c12-math,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-physics|en|papers,12,c12-physics,en,,,0,Previous-year question papers,6
+c12-physics|ta|papers,12,c12-physics,ta,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6
+c12-tamil|-|papers,12,c12-tamil,,,,0,முந்தைய ஆண்டு வினாத்தாள்கள்,6

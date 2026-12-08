@@ -1,0 +1,86 @@
+{
+  "summary": "This chapter introduces the microscopic world of bacteria, viruses, fungi, and prions, highlighting both their beneficial roles (in agriculture, industry, and medicine) and the diseases they cause. You will learn how airborne, waterborne, vector-borne, and sexually transmitted diseases spread, and how vaccines and immunisation protect us.",
+  "sections": [
+    {
+      "heading": "Types of Microbes: Bacteria, Viruses, Fungi, and Prions",
+      "explanation": "Microorganisms are tiny living or borderline-living agents visible only under a microscope:\n- **Bacteria:** Unicellular prokaryotes ($0.2$–$1\\ \\mu\\text{m}$ wide); shapes include cocci (spherical), bacilli (rod), spirilla (spiral), and vibrio (comma).\n- **Viruses:** Acellular particles with DNA or RNA inside a protein coat (capsid); replicate only inside a living host cell.\n- **Fungi:** Eukaryotic, heterotrophic organisms (yeast, *Penicillium*, mushrooms).\n- **Prions:** Infectious misfolded protein particles without DNA or RNA (causing mad cow disease).",
+      "analogy": {
+        "title": "A Seed vs. A USB Drive",
+        "story": "A bacterium is like a tiny self-contained seed that can grow and divide on its own when given food. A virus is like a USB drive—it cannot do anything on a table, but once plugged into a living computer (host cell), it hijacks it to make copies of itself."
+      }
+    },
+    {
+      "heading": "Beneficial Uses of Microbes",
+      "explanation": "Most microbes are helpful to humans and ecosystems:\n- **Agriculture:** Nitrogen-fixing bacteria (*Rhizobium* in legume root nodules, *Azotobacter*), nitrifying bacteria, and decomposers enrich soil fertility.\n- **Industry:** *Lactobacillus* turns milk into curd; *Saccharomyces cerevisiae* (yeast) ferments idli/dosa batter and bread; *Acetobacter* makes vinegar.\n- **Medicine:** *Penicillium notatum* produces the antibiotic penicillin (discovered by Alexander Fleming); microbes also produce insulin and vaccines.",
+      "analogy": {
+        "title": "Tiny Helpers in Idli Batter and Curd",
+        "story": "Every night in Tamil Nadu kitchens, *Lactobacillus* turns warm milk into thick curd, and wild yeast ferments rice-urad dal batter so morning idlis turn out soft and fluffy!"
+      }
+    },
+    {
+      "heading": "Microbial Diseases: Airborne, Waterborne, and Vector-Borne",
+      "explanation": "Pathogenic microbes cause infectious diseases:\n- **Airborne diseases:** Tuberculosis (*Mycobacterium tuberculosis*), diphtheria, whooping cough, common cold, influenza.\n- **Waterborne diseases:** Cholera (*Vibrio cholerae*), typhoid (*Salmonella typhi*), poliomyelitis, hepatitis A.\n- **Vector-borne diseases:** Spread by mosquitoes—**Malaria** (*Plasmodium* via female *Anopheles* mosquito), **Chikungunya** and **Dengue** (via *Aedes aegypti* mosquito), and **Filariasis** (via *Culex* mosquito). Preventing stagnant water stops mosquito breeding.\n- **Animal-borne & STDs:** Swine flu (H1N1), avian influenza (H5N1), AIDS (HIV), and Hepatitis-B.",
+      "analogy": {
+        "title": "Mosquitoes as Unwanted Delivery Riders",
+        "story": "A mosquito doesn't cause malaria or dengue by itself—it acts like a delivery rider picking up *Plasmodium* or dengue virus from one person and dropping it into another when it bites."
+      }
+    },
+    {
+      "heading": "Immunity and Immunisation (Vaccines)",
+      "explanation": "**Immunity** is the body's ability to resist infection. **Vaccination** introduces weakened or killed pathogens (or antigens) to trigger memory cells without causing severe disease.\n\nTypes of vaccines include live-attenuated (BCG, OPV), killed/inactivated (typhoid, cholera), and toxoids (tetanus, diphtheria). Following the **Universal Immunisation Schedule** (BCG at birth, DPT, OPV, MMR) protects children against deadly infections.",
+      "analogy": {
+        "title": "A Wanted Poster for the Immune Guard",
+        "story": "A vaccine shows your immune system a harmless 'mugshot' of a germ so white blood cells learn to recognise and destroy the real germ immediately if it ever attacks."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Microbes include bacteria (prokaryotes), viruses (acellular), fungi (eukaryotes), and prions (infectious proteins).",
+    "*Rhizobium* fixes atmospheric nitrogen in legume root nodules.",
+    "*Lactobacillus* converts milk to curd, and yeast (*Saccharomyces*) ferments batter and bread.",
+    "Alexander Fleming discovered penicillin from the fungus *Penicillium notatum*.",
+    "Female *Anopheles* transmits malaria; *Aedes aegypti* transmits dengue and chikungunya.",
+    "AIDS is caused by HIV; Swine flu is caused by H1N1 virus.",
+    "Vaccines stimulate the immune system to build protective antibodies and memory cells."
+  ],
+  "checkYourself": [
+    {
+      "question": "Name the bacteria involved in (a) nitrogen fixation in legumes and (b) curd formation.",
+      "answer": "(a) *Rhizobium*, (b) *Lactobacillus*."
+    },
+    {
+      "question": "Which mosquito vector transmits (a) Malaria and (b) Dengue?",
+      "answer": "(a) Female *Anopheles* mosquito, (b) *Aedes aegypti* mosquito."
+    },
+    {
+      "question": "Who discovered the first antibiotic penicillin, and from which organism?",
+      "answer": "Alexander Fleming, from the fungus *Penicillium notatum*."
+    },
+    {
+      "question": "How does a vaccine protect the body against a disease?",
+      "answer": "It introduces weakened/killed pathogens or antigens, stimulating the immune system to produce antibodies and memory cells for future defence."
+    }
+  ],
+  "words": [
+    {
+      "term": "Virus",
+      "meaning": "An acellular infectious agent containing DNA or RNA that replicates only inside a living host cell."
+    },
+    {
+      "term": "Prion",
+      "meaning": "An infectious misfolded protein particle lacking nucleic acids."
+    },
+    {
+      "term": "Vector",
+      "meaning": "An organism (such as a mosquito) that carries and transmits a pathogen from one host to another."
+    },
+    {
+      "term": "Antibiotic",
+      "meaning": "A medicine produced by microbes that kills or inhibits the growth of disease-causing bacteria."
+    },
+    {
+      "term": "Immunisation",
+      "meaning": "The process of making a person immune to an infectious disease, typically by vaccination."
+    }
+  ]
+}

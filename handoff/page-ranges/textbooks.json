@@ -1,0 +1,1650 @@
+[
+ {
+  "pdf_file": "c4-english\\en\\term-1.pdf",
+  "title": "Class 4 English (English medium) — Term 1",
+  "subject_id": "c4-english",
+  "medium": "en",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c4-english\\en\\term-2.pdf",
+  "title": "Class 4 English (English medium) — Term 2",
+  "subject_id": "c4-english",
+  "medium": "en",
+  "term": 2,
+  "pages": 53
+ },
+ {
+  "pdf_file": "c4-english\\en\\term-3.pdf",
+  "title": "Class 4 English (English medium) — Term 3",
+  "subject_id": "c4-english",
+  "medium": "en",
+  "term": 3,
+  "pages": 83
+ },
+ {
+  "pdf_file": "c4-english\\ta\\term-1.pdf",
+  "title": "Class 4 English (Tamil medium) — Term 1",
+  "subject_id": "c4-english",
+  "medium": "ta",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c4-english\\ta\\term-2.pdf",
+  "title": "Class 4 English (Tamil medium) — Term 2",
+  "subject_id": "c4-english",
+  "medium": "ta",
+  "term": 2,
+  "pages": 53
+ },
+ {
+  "pdf_file": "c4-english\\ta\\term-3.pdf",
+  "title": "Class 4 English (Tamil medium) — Term 3",
+  "subject_id": "c4-english",
+  "medium": "ta",
+  "term": 3,
+  "pages": 83
+ },
+ {
+  "pdf_file": "c4-math\\en\\term-1.pdf",
+  "title": "Class 4 Mathematics (English medium) — Term 1",
+  "subject_id": "c4-math",
+  "medium": "en",
+  "term": 1,
+  "pages": 75
+ },
+ {
+  "pdf_file": "c4-math\\en\\term-2.pdf",
+  "title": "Class 4 Mathematics (English medium) — Term 2",
+  "subject_id": "c4-math",
+  "medium": "en",
+  "term": 2,
+  "pages": 58
+ },
+ {
+  "pdf_file": "c4-math\\en\\term-3.pdf",
+  "title": "Class 4 Mathematics (English medium) — Term 3",
+  "subject_id": "c4-math",
+  "medium": "en",
+  "term": 3,
+  "pages": 64
+ },
+ {
+  "pdf_file": "c4-math\\ta\\term-1.pdf",
+  "title": "Class 4 Mathematics (Tamil medium) — Term 1",
+  "subject_id": "c4-math",
+  "medium": "ta",
+  "term": 1,
+  "pages": 75
+ },
+ {
+  "pdf_file": "c4-math\\ta\\term-2.pdf",
+  "title": "Class 4 Mathematics (Tamil medium) — Term 2",
+  "subject_id": "c4-math",
+  "medium": "ta",
+  "term": 2,
+  "pages": 58
+ },
+ {
+  "pdf_file": "c4-math\\ta\\term-3.pdf",
+  "title": "Class 4 Mathematics (Tamil medium) — Term 3",
+  "subject_id": "c4-math",
+  "medium": "ta",
+  "term": 3,
+  "pages": 64
+ },
+ {
+  "pdf_file": "c4-science\\en\\term-1.pdf",
+  "title": "Class 4 Science (English medium) — Term 1",
+  "subject_id": "c4-science",
+  "medium": "en",
+  "term": 1,
+  "pages": 45
+ },
+ {
+  "pdf_file": "c4-science\\en\\term-2.pdf",
+  "title": "Class 4 Science (English medium) — Term 2",
+  "subject_id": "c4-science",
+  "medium": "en",
+  "term": 2,
+  "pages": 38
+ },
+ {
+  "pdf_file": "c4-science\\en\\term-3.pdf",
+  "title": "Class 4 Science (English medium) — Term 3",
+  "subject_id": "c4-science",
+  "medium": "en",
+  "term": 3,
+  "pages": 40
+ },
+ {
+  "pdf_file": "c4-science\\ta\\term-1.pdf",
+  "title": "Class 4 Science (Tamil medium) — Term 1",
+  "subject_id": "c4-science",
+  "medium": "ta",
+  "term": 1,
+  "pages": 45
+ },
+ {
+  "pdf_file": "c4-science\\ta\\term-2.pdf",
+  "title": "Class 4 Science (Tamil medium) — Term 2",
+  "subject_id": "c4-science",
+  "medium": "ta",
+  "term": 2,
+  "pages": 38
+ },
+ {
+  "pdf_file": "c4-science\\ta\\term-3.pdf",
+  "title": "Class 4 Science (Tamil medium) — Term 3",
+  "subject_id": "c4-science",
+  "medium": "ta",
+  "term": 3,
+  "pages": 40
+ },
+ {
+  "pdf_file": "c4-social\\en\\term-1.pdf",
+  "title": "Class 4 Social Science (English medium) — Term 1",
+  "subject_id": "c4-social",
+  "medium": "en",
+  "term": 1,
+  "pages": 36
+ },
+ {
+  "pdf_file": "c4-social\\en\\term-2.pdf",
+  "title": "Class 4 Social Science (English medium) — Term 2",
+  "subject_id": "c4-social",
+  "medium": "en",
+  "term": 2,
+  "pages": 36
+ },
+ {
+  "pdf_file": "c4-social\\en\\term-3.pdf",
+  "title": "Class 4 Social Science (English medium) — Term 3",
+  "subject_id": "c4-social",
+  "medium": "en",
+  "term": 3,
+  "pages": 44
+ },
+ {
+  "pdf_file": "c4-social\\ta\\term-1.pdf",
+  "title": "Class 4 Social Science (Tamil medium) — Term 1",
+  "subject_id": "c4-social",
+  "medium": "ta",
+  "term": 1,
+  "pages": 36
+ },
+ {
+  "pdf_file": "c4-social\\ta\\term-2.pdf",
+  "title": "Class 4 Social Science (Tamil medium) — Term 2",
+  "subject_id": "c4-social",
+  "medium": "ta",
+  "term": 2,
+  "pages": 36
+ },
+ {
+  "pdf_file": "c4-social\\ta\\term-3.pdf",
+  "title": "Class 4 Social Science (Tamil medium) — Term 3",
+  "subject_id": "c4-social",
+  "medium": "ta",
+  "term": 3,
+  "pages": 44
+ },
+ {
+  "pdf_file": "c4-tamil\\en\\term-1.pdf",
+  "title": "Class 4 Tamil (English medium) — Term 1",
+  "subject_id": "c4-tamil",
+  "medium": "en",
+  "term": 1,
+  "pages": 56
+ },
+ {
+  "pdf_file": "c4-tamil\\en\\term-2.pdf",
+  "title": "Class 4 Tamil (English medium) — Term 2",
+  "subject_id": "c4-tamil",
+  "medium": "en",
+  "term": 2,
+  "pages": 42
+ },
+ {
+  "pdf_file": "c4-tamil\\en\\term-3.pdf",
+  "title": "Class 4 Tamil (English medium) — Term 3",
+  "subject_id": "c4-tamil",
+  "medium": "en",
+  "term": 3,
+  "pages": 60
+ },
+ {
+  "pdf_file": "c4-tamil\\ta\\term-1.pdf",
+  "title": "Class 4 Tamil (Tamil medium) — Term 1",
+  "subject_id": "c4-tamil",
+  "medium": "ta",
+  "term": 1,
+  "pages": 56
+ },
+ {
+  "pdf_file": "c4-tamil\\ta\\term-2.pdf",
+  "title": "Class 4 Tamil (Tamil medium) — Term 2",
+  "subject_id": "c4-tamil",
+  "medium": "ta",
+  "term": 2,
+  "pages": 42
+ },
+ {
+  "pdf_file": "c4-tamil\\ta\\term-3.pdf",
+  "title": "Class 4 Tamil (Tamil medium) — Term 3",
+  "subject_id": "c4-tamil",
+  "medium": "ta",
+  "term": 3,
+  "pages": 60
+ },
+ {
+  "pdf_file": "c5-english\\en\\term-1.pdf",
+  "title": "Class 5 English (English medium) — Term 1",
+  "subject_id": "c5-english",
+  "medium": "en",
+  "term": 1,
+  "pages": 84
+ },
+ {
+  "pdf_file": "c5-english\\en\\term-2.pdf",
+  "title": "Class 5 English (English medium) — Term 2",
+  "subject_id": "c5-english",
+  "medium": "en",
+  "term": 2,
+  "pages": 57
+ },
+ {
+  "pdf_file": "c5-english\\en\\term-3.pdf",
+  "title": "Class 5 English (English medium) — Term 3",
+  "subject_id": "c5-english",
+  "medium": "en",
+  "term": 3,
+  "pages": 86
+ },
+ {
+  "pdf_file": "c5-english\\ta\\term-1.pdf",
+  "title": "Class 5 English (Tamil medium) — Term 1",
+  "subject_id": "c5-english",
+  "medium": "ta",
+  "term": 1,
+  "pages": 84
+ },
+ {
+  "pdf_file": "c5-english\\ta\\term-2.pdf",
+  "title": "Class 5 English (Tamil medium) — Term 2",
+  "subject_id": "c5-english",
+  "medium": "ta",
+  "term": 2,
+  "pages": 57
+ },
+ {
+  "pdf_file": "c5-english\\ta\\term-3.pdf",
+  "title": "Class 5 English (Tamil medium) — Term 3",
+  "subject_id": "c5-english",
+  "medium": "ta",
+  "term": 3,
+  "pages": 86
+ },
+ {
+  "pdf_file": "c5-math\\en\\term-1.pdf",
+  "title": "Class 5 Mathematics (English medium) — Term 1",
+  "subject_id": "c5-math",
+  "medium": "en",
+  "term": 1,
+  "pages": 102
+ },
+ {
+  "pdf_file": "c5-math\\en\\term-2.pdf",
+  "title": "Class 5 Mathematics (English medium) — Term 2",
+  "subject_id": "c5-math",
+  "medium": "en",
+  "term": 2,
+  "pages": 60
+ },
+ {
+  "pdf_file": "c5-math\\en\\term-3.pdf",
+  "title": "Class 5 Mathematics (English medium) — Term 3",
+  "subject_id": "c5-math",
+  "medium": "en",
+  "term": 3,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c5-math\\ta\\term-1.pdf",
+  "title": "Class 5 Mathematics (Tamil medium) — Term 1",
+  "subject_id": "c5-math",
+  "medium": "ta",
+  "term": 1,
+  "pages": 102
+ },
+ {
+  "pdf_file": "c5-math\\ta\\term-2.pdf",
+  "title": "Class 5 Mathematics (Tamil medium) — Term 2",
+  "subject_id": "c5-math",
+  "medium": "ta",
+  "term": 2,
+  "pages": 60
+ },
+ {
+  "pdf_file": "c5-math\\ta\\term-3.pdf",
+  "title": "Class 5 Mathematics (Tamil medium) — Term 3",
+  "subject_id": "c5-math",
+  "medium": "ta",
+  "term": 3,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c5-science\\en\\term-1.pdf",
+  "title": "Class 5 Science (English medium) — Term 1",
+  "subject_id": "c5-science",
+  "medium": "en",
+  "term": 1,
+  "pages": 42
+ },
+ {
+  "pdf_file": "c5-science\\en\\term-2.pdf",
+  "title": "Class 5 Science (English medium) — Term 2",
+  "subject_id": "c5-science",
+  "medium": "en",
+  "term": 2,
+  "pages": 40
+ },
+ {
+  "pdf_file": "c5-science\\en\\term-3.pdf",
+  "title": "Class 5 Science (English medium) — Term 3",
+  "subject_id": "c5-science",
+  "medium": "en",
+  "term": 3,
+  "pages": 40
+ },
+ {
+  "pdf_file": "c5-science\\ta\\term-1.pdf",
+  "title": "Class 5 Science (Tamil medium) — Term 1",
+  "subject_id": "c5-science",
+  "medium": "ta",
+  "term": 1,
+  "pages": 42
+ },
+ {
+  "pdf_file": "c5-science\\ta\\term-2.pdf",
+  "title": "Class 5 Science (Tamil medium) — Term 2",
+  "subject_id": "c5-science",
+  "medium": "ta",
+  "term": 2,
+  "pages": 41
+ },
+ {
+  "pdf_file": "c5-science\\ta\\term-3.pdf",
+  "title": "Class 5 Science (Tamil medium) — Term 3",
+  "subject_id": "c5-science",
+  "medium": "ta",
+  "term": 3,
+  "pages": 40
+ },
+ {
+  "pdf_file": "c5-social\\en\\term-1.pdf",
+  "title": "Class 5 Social Science (English medium) — Term 1",
+  "subject_id": "c5-social",
+  "medium": "en",
+  "term": 1,
+  "pages": 52
+ },
+ {
+  "pdf_file": "c5-social\\en\\term-2.pdf",
+  "title": "Class 5 Social Science (English medium) — Term 2",
+  "subject_id": "c5-social",
+  "medium": "en",
+  "term": 2,
+  "pages": 48
+ },
+ {
+  "pdf_file": "c5-social\\en\\term-3.pdf",
+  "title": "Class 5 Social Science (English medium) — Term 3",
+  "subject_id": "c5-social",
+  "medium": "en",
+  "term": 3,
+  "pages": 44
+ },
+ {
+  "pdf_file": "c5-social\\ta\\term-1.pdf",
+  "title": "Class 5 Social Science (Tamil medium) — Term 1",
+  "subject_id": "c5-social",
+  "medium": "ta",
+  "term": 1,
+  "pages": 52
+ },
+ {
+  "pdf_file": "c5-social\\ta\\term-2.pdf",
+  "title": "Class 5 Social Science (Tamil medium) — Term 2",
+  "subject_id": "c5-social",
+  "medium": "ta",
+  "term": 2,
+  "pages": 49
+ },
+ {
+  "pdf_file": "c5-social\\ta\\term-3.pdf",
+  "title": "Class 5 Social Science (Tamil medium) — Term 3",
+  "subject_id": "c5-social",
+  "medium": "ta",
+  "term": 3,
+  "pages": 44
+ },
+ {
+  "pdf_file": "c5-tamil\\en\\term-1.pdf",
+  "title": "Class 5 Tamil (English medium) — Term 1",
+  "subject_id": "c5-tamil",
+  "medium": "en",
+  "term": 1,
+  "pages": 74
+ },
+ {
+  "pdf_file": "c5-tamil\\en\\term-2.pdf",
+  "title": "Class 5 Tamil (English medium) — Term 2",
+  "subject_id": "c5-tamil",
+  "medium": "en",
+  "term": 2,
+  "pages": 54
+ },
+ {
+  "pdf_file": "c5-tamil\\en\\term-3.pdf",
+  "title": "Class 5 Tamil (English medium) — Term 3",
+  "subject_id": "c5-tamil",
+  "medium": "en",
+  "term": 3,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c5-tamil\\ta\\term-1.pdf",
+  "title": "Class 5 Tamil (Tamil medium) — Term 1",
+  "subject_id": "c5-tamil",
+  "medium": "ta",
+  "term": 1,
+  "pages": 74
+ },
+ {
+  "pdf_file": "c5-tamil\\ta\\term-2.pdf",
+  "title": "Class 5 Tamil (Tamil medium) — Term 2",
+  "subject_id": "c5-tamil",
+  "medium": "ta",
+  "term": 2,
+  "pages": 54
+ },
+ {
+  "pdf_file": "c5-tamil\\ta\\term-3.pdf",
+  "title": "Class 5 Tamil (Tamil medium) — Term 3",
+  "subject_id": "c5-tamil",
+  "medium": "ta",
+  "term": 3,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c6-english\\en\\term-1.pdf",
+  "title": "Class 6 English (English medium) — Term 1",
+  "subject_id": "c6-english",
+  "medium": "en",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c6-english\\en\\term-2.pdf",
+  "title": "Class 6 English (English medium) — Term 2",
+  "subject_id": "c6-english",
+  "medium": "en",
+  "term": 2,
+  "pages": 77
+ },
+ {
+  "pdf_file": "c6-english\\en\\term-3.pdf",
+  "title": "Class 6 English (English medium) — Term 3",
+  "subject_id": "c6-english",
+  "medium": "en",
+  "term": 3,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c6-english\\ta\\term-1.pdf",
+  "title": "Class 6 English (Tamil medium) — Term 1",
+  "subject_id": "c6-english",
+  "medium": "ta",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c6-english\\ta\\term-2.pdf",
+  "title": "Class 6 English (Tamil medium) — Term 2",
+  "subject_id": "c6-english",
+  "medium": "ta",
+  "term": 2,
+  "pages": 77
+ },
+ {
+  "pdf_file": "c6-english\\ta\\term-3.pdf",
+  "title": "Class 6 English (Tamil medium) — Term 3",
+  "subject_id": "c6-english",
+  "medium": "ta",
+  "term": 3,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c6-math\\en\\term-1.pdf",
+  "title": "Class 6 Mathematics (English medium) — Term 1",
+  "subject_id": "c6-math",
+  "medium": "en",
+  "term": 1,
+  "pages": 136
+ },
+ {
+  "pdf_file": "c6-math\\en\\term-2.pdf",
+  "title": "Class 6 Mathematics (English medium) — Term 2",
+  "subject_id": "c6-math",
+  "medium": "en",
+  "term": 2,
+  "pages": 96
+ },
+ {
+  "pdf_file": "c6-math\\en\\term-3.pdf",
+  "title": "Class 6 Mathematics (English medium) — Term 3",
+  "subject_id": "c6-math",
+  "medium": "en",
+  "term": 3,
+  "pages": 96
+ },
+ {
+  "pdf_file": "c6-math\\ta\\term-1.pdf",
+  "title": "Class 6 Mathematics (Tamil medium) — Term 1",
+  "subject_id": "c6-math",
+  "medium": "ta",
+  "term": 1,
+  "pages": 136
+ },
+ {
+  "pdf_file": "c6-math\\ta\\term-2.pdf",
+  "title": "Class 6 Mathematics (Tamil medium) — Term 2",
+  "subject_id": "c6-math",
+  "medium": "ta",
+  "term": 2,
+  "pages": 104
+ },
+ {
+  "pdf_file": "c6-math\\ta\\term-3.pdf",
+  "title": "Class 6 Mathematics (Tamil medium) — Term 3",
+  "subject_id": "c6-math",
+  "medium": "ta",
+  "term": 3,
+  "pages": 104
+ },
+ {
+  "pdf_file": "c6-science\\en\\term-1.pdf",
+  "title": "Class 6 Science (English medium) — Term 1",
+  "subject_id": "c6-science",
+  "medium": "en",
+  "term": 1,
+  "pages": 108
+ },
+ {
+  "pdf_file": "c6-science\\en\\term-2.pdf",
+  "title": "Class 6 Science (English medium) — Term 2",
+  "subject_id": "c6-science",
+  "medium": "en",
+  "term": 2,
+  "pages": 100
+ },
+ {
+  "pdf_file": "c6-science\\en\\term-3.pdf",
+  "title": "Class 6 Science (English medium) — Term 3",
+  "subject_id": "c6-science",
+  "medium": "en",
+  "term": 3,
+  "pages": 88
+ },
+ {
+  "pdf_file": "c6-science\\ta\\term-1.pdf",
+  "title": "Class 6 Science (Tamil medium) — Term 1",
+  "subject_id": "c6-science",
+  "medium": "ta",
+  "term": 1,
+  "pages": 107
+ },
+ {
+  "pdf_file": "c6-science\\ta\\term-2.pdf",
+  "title": "Class 6 Science (Tamil medium) — Term 2",
+  "subject_id": "c6-science",
+  "medium": "ta",
+  "term": 2,
+  "pages": 107
+ },
+ {
+  "pdf_file": "c6-science\\ta\\term-3.pdf",
+  "title": "Class 6 Science (Tamil medium) — Term 3",
+  "subject_id": "c6-science",
+  "medium": "ta",
+  "term": 3,
+  "pages": 96
+ },
+ {
+  "pdf_file": "c6-social\\en\\term-1.pdf",
+  "title": "Class 6 Social Science (English medium) — Term 1",
+  "subject_id": "c6-social",
+  "medium": "en",
+  "term": 1,
+  "pages": 110
+ },
+ {
+  "pdf_file": "c6-social\\en\\term-2.pdf",
+  "title": "Class 6 Social Science (English medium) — Term 2",
+  "subject_id": "c6-social",
+  "medium": "en",
+  "term": 2,
+  "pages": 103
+ },
+ {
+  "pdf_file": "c6-social\\en\\term-3.pdf",
+  "title": "Class 6 Social Science (English medium) — Term 3",
+  "subject_id": "c6-social",
+  "medium": "en",
+  "term": 3,
+  "pages": 138
+ },
+ {
+  "pdf_file": "c6-social\\ta\\term-1.pdf",
+  "title": "Class 6 Social Science (Tamil medium) — Term 1",
+  "subject_id": "c6-social",
+  "medium": "ta",
+  "term": 1,
+  "pages": 110
+ },
+ {
+  "pdf_file": "c6-social\\ta\\term-2.pdf",
+  "title": "Class 6 Social Science (Tamil medium) — Term 2",
+  "subject_id": "c6-social",
+  "medium": "ta",
+  "term": 2,
+  "pages": 110
+ },
+ {
+  "pdf_file": "c6-social\\ta\\term-3.pdf",
+  "title": "Class 6 Social Science (Tamil medium) — Term 3",
+  "subject_id": "c6-social",
+  "medium": "ta",
+  "term": 3,
+  "pages": 154
+ },
+ {
+  "pdf_file": "c6-tamil\\en\\term-1.pdf",
+  "title": "Class 6 Tamil (English medium) — Term 1",
+  "subject_id": "c6-tamil",
+  "medium": "en",
+  "term": 1,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c6-tamil\\en\\term-2.pdf",
+  "title": "Class 6 Tamil (English medium) — Term 2",
+  "subject_id": "c6-tamil",
+  "medium": "en",
+  "term": 2,
+  "pages": 58
+ },
+ {
+  "pdf_file": "c6-tamil\\en\\term-3.pdf",
+  "title": "Class 6 Tamil (English medium) — Term 3",
+  "subject_id": "c6-tamil",
+  "medium": "en",
+  "term": 3,
+  "pages": 73
+ },
+ {
+  "pdf_file": "c6-tamil\\ta\\term-1.pdf",
+  "title": "Class 6 Tamil (Tamil medium) — Term 1",
+  "subject_id": "c6-tamil",
+  "medium": "ta",
+  "term": 1,
+  "pages": 72
+ },
+ {
+  "pdf_file": "c6-tamil\\ta\\term-2.pdf",
+  "title": "Class 6 Tamil (Tamil medium) — Term 2",
+  "subject_id": "c6-tamil",
+  "medium": "ta",
+  "term": 2,
+  "pages": 58
+ },
+ {
+  "pdf_file": "c6-tamil\\ta\\term-3.pdf",
+  "title": "Class 6 Tamil (Tamil medium) — Term 3",
+  "subject_id": "c6-tamil",
+  "medium": "ta",
+  "term": 3,
+  "pages": 73
+ },
+ {
+  "pdf_file": "c7-english\\en\\term-1.pdf",
+  "title": "Class 7 English (English medium) — Term 1",
+  "subject_id": "c7-english",
+  "medium": "en",
+  "term": 1,
+  "pages": 96
+ },
+ {
+  "pdf_file": "c7-english\\en\\term-2.pdf",
+  "title": "Class 7 English (English medium) — Term 2",
+  "subject_id": "c7-english",
+  "medium": "en",
+  "term": 2,
+  "pages": 71
+ },
+ {
+  "pdf_file": "c7-english\\en\\term-3.pdf",
+  "title": "Class 7 English (English medium) — Term 3",
+  "subject_id": "c7-english",
+  "medium": "en",
+  "term": 3,
+  "pages": 95
+ },
+ {
+  "pdf_file": "c7-english\\ta\\term-1.pdf",
+  "title": "Class 7 English (Tamil medium) — Term 1",
+  "subject_id": "c7-english",
+  "medium": "ta",
+  "term": 1,
+  "pages": 96
+ },
+ {
+  "pdf_file": "c7-english\\ta\\term-2.pdf",
+  "title": "Class 7 English (Tamil medium) — Term 2",
+  "subject_id": "c7-english",
+  "medium": "ta",
+  "term": 2,
+  "pages": 71
+ },
+ {
+  "pdf_file": "c7-english\\ta\\term-3.pdf",
+  "title": "Class 7 English (Tamil medium) — Term 3",
+  "subject_id": "c7-english",
+  "medium": "ta",
+  "term": 3,
+  "pages": 95
+ },
+ {
+  "pdf_file": "c7-math\\en\\term-1.pdf",
+  "title": "Class 7 Mathematics (English medium) — Term 1",
+  "subject_id": "c7-math",
+  "medium": "en",
+  "term": 1,
+  "pages": 136
+ },
+ {
+  "pdf_file": "c7-math\\en\\term-2.pdf",
+  "title": "Class 7 Mathematics (English medium) — Term 2",
+  "subject_id": "c7-math",
+  "medium": "en",
+  "term": 2,
+  "pages": 112
+ },
+ {
+  "pdf_file": "c7-math\\en\\term-3.pdf",
+  "title": "Class 7 Mathematics (English medium) — Term 3",
+  "subject_id": "c7-math",
+  "medium": "en",
+  "term": 3,
+  "pages": 144
+ },
+ {
+  "pdf_file": "c7-math\\ta\\term-1.pdf",
+  "title": "Class 7 Mathematics (Tamil medium) — Term 1",
+  "subject_id": "c7-math",
+  "medium": "ta",
+  "term": 1,
+  "pages": 144
+ },
+ {
+  "pdf_file": "c7-math\\ta\\term-2.pdf",
+  "title": "Class 7 Mathematics (Tamil medium) — Term 2",
+  "subject_id": "c7-math",
+  "medium": "ta",
+  "term": 2,
+  "pages": 120
+ },
+ {
+  "pdf_file": "c7-math\\ta\\term-3.pdf",
+  "title": "Class 7 Mathematics (Tamil medium) — Term 3",
+  "subject_id": "c7-math",
+  "medium": "ta",
+  "term": 3,
+  "pages": 144
+ },
+ {
+  "pdf_file": "c7-science\\en\\term-1.pdf",
+  "title": "Class 7 Science (English medium) — Term 1",
+  "subject_id": "c7-science",
+  "medium": "en",
+  "term": 1,
+  "pages": 102
+ },
+ {
+  "pdf_file": "c7-science\\en\\term-2.pdf",
+  "title": "Class 7 Science (English medium) — Term 2",
+  "subject_id": "c7-science",
+  "medium": "en",
+  "term": 2,
+  "pages": 97
+ },
+ {
+  "pdf_file": "c7-science\\en\\term-3.pdf",
+  "title": "Class 7 Science (English medium) — Term 3",
+  "subject_id": "c7-science",
+  "medium": "en",
+  "term": 3,
+  "pages": 106
+ },
+ {
+  "pdf_file": "c7-science\\ta\\term-1.pdf",
+  "title": "Class 7 Science (Tamil medium) — Term 1",
+  "subject_id": "c7-science",
+  "medium": "ta",
+  "term": 1,
+  "pages": 103
+ },
+ {
+  "pdf_file": "c7-science\\ta\\term-2.pdf",
+  "title": "Class 7 Science (Tamil medium) — Term 2",
+  "subject_id": "c7-science",
+  "medium": "ta",
+  "term": 2,
+  "pages": 114
+ },
+ {
+  "pdf_file": "c7-science\\ta\\term-3.pdf",
+  "title": "Class 7 Science (Tamil medium) — Term 3",
+  "subject_id": "c7-science",
+  "medium": "ta",
+  "term": 3,
+  "pages": 129
+ },
+ {
+  "pdf_file": "c7-social\\en\\term-1.pdf",
+  "title": "Class 7 Social Science (English medium) — Term 1",
+  "subject_id": "c7-social",
+  "medium": "en",
+  "term": 1,
+  "pages": 100
+ },
+ {
+  "pdf_file": "c7-social\\en\\term-2.pdf",
+  "title": "Class 7 Social Science (English medium) — Term 2",
+  "subject_id": "c7-social",
+  "medium": "en",
+  "term": 2,
+  "pages": 89
+ },
+ {
+  "pdf_file": "c7-social\\en\\term-3.pdf",
+  "title": "Class 7 Social Science (English medium) — Term 3",
+  "subject_id": "c7-social",
+  "medium": "en",
+  "term": 3,
+  "pages": 120
+ },
+ {
+  "pdf_file": "c7-social\\ta\\term-1.pdf",
+  "title": "Class 7 Social Science (Tamil medium) — Term 1",
+  "subject_id": "c7-social",
+  "medium": "ta",
+  "term": 1,
+  "pages": 123
+ },
+ {
+  "pdf_file": "c7-social\\ta\\term-2.pdf",
+  "title": "Class 7 Social Science (Tamil medium) — Term 2",
+  "subject_id": "c7-social",
+  "medium": "ta",
+  "term": 2,
+  "pages": 104
+ },
+ {
+  "pdf_file": "c7-social\\ta\\term-3.pdf",
+  "title": "Class 7 Social Science (Tamil medium) — Term 3",
+  "subject_id": "c7-social",
+  "medium": "ta",
+  "term": 3,
+  "pages": 145
+ },
+ {
+  "pdf_file": "c7-tamil\\en\\term-1.pdf",
+  "title": "Class 7 Tamil (English medium) — Term 1",
+  "subject_id": "c7-tamil",
+  "medium": "en",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c7-tamil\\en\\term-2.pdf",
+  "title": "Class 7 Tamil (English medium) — Term 2",
+  "subject_id": "c7-tamil",
+  "medium": "en",
+  "term": 2,
+  "pages": 56
+ },
+ {
+  "pdf_file": "c7-tamil\\en\\term-3.pdf",
+  "title": "Class 7 Tamil (English medium) — Term 3",
+  "subject_id": "c7-tamil",
+  "medium": "en",
+  "term": 3,
+  "pages": 80
+ },
+ {
+  "pdf_file": "c7-tamil\\ta\\term-1.pdf",
+  "title": "Class 7 Tamil (Tamil medium) — Term 1",
+  "subject_id": "c7-tamil",
+  "medium": "ta",
+  "term": 1,
+  "pages": 78
+ },
+ {
+  "pdf_file": "c7-tamil\\ta\\term-2.pdf",
+  "title": "Class 7 Tamil (Tamil medium) — Term 2",
+  "subject_id": "c7-tamil",
+  "medium": "ta",
+  "term": 2,
+  "pages": 56
+ },
+ {
+  "pdf_file": "c7-tamil\\ta\\term-3.pdf",
+  "title": "Class 7 Tamil (Tamil medium) — Term 3",
+  "subject_id": "c7-tamil",
+  "medium": "ta",
+  "term": 3,
+  "pages": 80
+ },
+ {
+  "pdf_file": "c8-english\\en\\book.pdf",
+  "title": "Class 8 English (English medium)",
+  "subject_id": "c8-english",
+  "medium": "en",
+  "term": null,
+  "pages": 240
+ },
+ {
+  "pdf_file": "c8-english\\ta\\book.pdf",
+  "title": "Class 8 English (Tamil medium)",
+  "subject_id": "c8-english",
+  "medium": "ta",
+  "term": null,
+  "pages": 240
+ },
+ {
+  "pdf_file": "c8-math\\en\\book.pdf",
+  "title": "Class 8 Mathematics (English medium)",
+  "subject_id": "c8-math",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c8-math\\ta\\book.pdf",
+  "title": "Class 8 Mathematics (Tamil medium)",
+  "subject_id": "c8-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c8-science\\en\\book.pdf",
+  "title": "Class 8 Science (English medium)",
+  "subject_id": "c8-science",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c8-science\\ta\\book.pdf",
+  "title": "Class 8 Science (Tamil medium)",
+  "subject_id": "c8-science",
+  "medium": "ta",
+  "term": null,
+  "pages": 304
+ },
+ {
+  "pdf_file": "c8-social\\en\\book.pdf",
+  "title": "Class 8 Social Science (English medium)",
+  "subject_id": "c8-social",
+  "medium": "en",
+  "term": null,
+  "pages": 256
+ },
+ {
+  "pdf_file": "c8-social\\ta\\book.pdf",
+  "title": "Class 8 Social Science (Tamil medium)",
+  "subject_id": "c8-social",
+  "medium": "ta",
+  "term": null,
+  "pages": 304
+ },
+ {
+  "pdf_file": "c8-tamil\\en\\book.pdf",
+  "title": "Class 8 Tamil (English medium)",
+  "subject_id": "c8-tamil",
+  "medium": "en",
+  "term": null,
+  "pages": 192
+ },
+ {
+  "pdf_file": "c8-tamil\\ta\\book.pdf",
+  "title": "Class 8 Tamil (Tamil medium)",
+  "subject_id": "c8-tamil",
+  "medium": "ta",
+  "term": null,
+  "pages": 192
+ },
+ {
+  "pdf_file": "c9-english\\en\\book.pdf",
+  "title": "Class 9 English (English medium)",
+  "subject_id": "c9-english",
+  "medium": "en",
+  "term": null,
+  "pages": 224
+ },
+ {
+  "pdf_file": "c9-english\\ta\\book.pdf",
+  "title": "Class 9 English (Tamil medium)",
+  "subject_id": "c9-english",
+  "medium": "ta",
+  "term": null,
+  "pages": 224
+ },
+ {
+  "pdf_file": "c9-math\\en\\book.pdf",
+  "title": "Class 9 Mathematics (English medium)",
+  "subject_id": "c9-math",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c9-math\\ta\\book.pdf",
+  "title": "Class 9 Mathematics (Tamil medium)",
+  "subject_id": "c9-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 344
+ },
+ {
+  "pdf_file": "c9-science\\en\\book.pdf",
+  "title": "Class 9 Science (English medium)",
+  "subject_id": "c9-science",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c9-science\\ta\\book.pdf",
+  "title": "Class 9 Science (Tamil medium)",
+  "subject_id": "c9-science",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c9-social\\en\\book.pdf",
+  "title": "Class 9 Social Science (English medium)",
+  "subject_id": "c9-social",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c9-social\\ta\\book.pdf",
+  "title": "Class 9 Social Science (Tamil medium)",
+  "subject_id": "c9-social",
+  "medium": "ta",
+  "term": null,
+  "pages": 344
+ },
+ {
+  "pdf_file": "c9-tamil\\en\\book.pdf",
+  "title": "Class 9 Tamil (English medium)",
+  "subject_id": "c9-tamil",
+  "medium": "en",
+  "term": null,
+  "pages": 192
+ },
+ {
+  "pdf_file": "c9-tamil\\ta\\book.pdf",
+  "title": "Class 9 Tamil (Tamil medium)",
+  "subject_id": "c9-tamil",
+  "medium": "ta",
+  "term": null,
+  "pages": 192
+ },
+ {
+  "pdf_file": "c10-english\\en\\book.pdf",
+  "title": "Class 10 English (English medium)",
+  "subject_id": "c10-english",
+  "medium": "en",
+  "term": null,
+  "pages": 224
+ },
+ {
+  "pdf_file": "c10-english\\ta\\book.pdf",
+  "title": "Class 10 English (Tamil medium)",
+  "subject_id": "c10-english",
+  "medium": "ta",
+  "term": null,
+  "pages": 224
+ },
+ {
+  "pdf_file": "c10-math\\en\\book.pdf",
+  "title": "Class 10 Mathematics (English medium)",
+  "subject_id": "c10-math",
+  "medium": "en",
+  "term": null,
+  "pages": 352
+ },
+ {
+  "pdf_file": "c10-math\\ta\\book.pdf",
+  "title": "Class 10 Mathematics (Tamil medium)",
+  "subject_id": "c10-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c10-science\\en\\book.pdf",
+  "title": "Class 10 Science (English medium)",
+  "subject_id": "c10-science",
+  "medium": "en",
+  "term": null,
+  "pages": 360
+ },
+ {
+  "pdf_file": "c10-science\\ta\\book.pdf",
+  "title": "Class 10 Science (Tamil medium)",
+  "subject_id": "c10-science",
+  "medium": "ta",
+  "term": null,
+  "pages": 360
+ },
+ {
+  "pdf_file": "c10-social\\en\\book.pdf",
+  "title": "Class 10 Social Science (English medium)",
+  "subject_id": "c10-social",
+  "medium": "en",
+  "term": null,
+  "pages": 344
+ },
+ {
+  "pdf_file": "c10-social\\ta\\book.pdf",
+  "title": "Class 10 Social Science (Tamil medium)",
+  "subject_id": "c10-social",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c10-tamil\\en\\book.pdf",
+  "title": "Class 10 Tamil (English medium)",
+  "subject_id": "c10-tamil",
+  "medium": "en",
+  "term": null,
+  "pages": 184
+ },
+ {
+  "pdf_file": "c10-tamil\\ta\\book.pdf",
+  "title": "Class 10 Tamil (Tamil medium)",
+  "subject_id": "c10-tamil",
+  "medium": "ta",
+  "term": null,
+  "pages": 184
+ },
+ {
+  "pdf_file": "c11-accountancy\\en\\book.pdf",
+  "title": "Class 11 Accountancy (English medium)",
+  "subject_id": "c11-accountancy",
+  "medium": "en",
+  "term": null,
+  "pages": 352
+ },
+ {
+  "pdf_file": "c11-accountancy\\ta\\book.pdf",
+  "title": "Class 11 Accountancy (Tamil medium)",
+  "subject_id": "c11-accountancy",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c11-business-math\\en\\book.pdf",
+  "title": "Class 11 Business Mathematics & Statistics (English medium)",
+  "subject_id": "c11-business-math",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c11-business-math\\ta\\book.pdf",
+  "title": "Class 11 Business Mathematics & Statistics (Tamil medium)",
+  "subject_id": "c11-business-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 312
+ },
+ {
+  "pdf_file": "c11-chemistry\\en\\volume-1.pdf",
+  "title": "Class 11 Chemistry (English medium) — Volume 1",
+  "subject_id": "c11-chemistry",
+  "medium": "en",
+  "term": null,
+  "pages": 304
+ },
+ {
+  "pdf_file": "c11-chemistry\\en\\volume-2.pdf",
+  "title": "Class 11 Chemistry (English medium) — Volume 2",
+  "subject_id": "c11-chemistry",
+  "medium": "en",
+  "term": null,
+  "pages": 320
+ },
+ {
+  "pdf_file": "c11-chemistry\\ta\\volume-1.pdf",
+  "title": "Class 11 Chemistry (Tamil medium) — Volume 1",
+  "subject_id": "c11-chemistry",
+  "medium": "ta",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c11-chemistry\\ta\\volume-2.pdf",
+  "title": "Class 11 Chemistry (Tamil medium) — Volume 2",
+  "subject_id": "c11-chemistry",
+  "medium": "ta",
+  "term": null,
+  "pages": 344
+ },
+ {
+  "pdf_file": "c11-commerce\\en\\book.pdf",
+  "title": "Class 11 Commerce (English medium)",
+  "subject_id": "c11-commerce",
+  "medium": "en",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c11-commerce\\ta\\book.pdf",
+  "title": "Class 11 Commerce (Tamil medium)",
+  "subject_id": "c11-commerce",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c11-comp-app\\en\\book.pdf",
+  "title": "Class 11 Computer Applications (English medium)",
+  "subject_id": "c11-comp-app",
+  "medium": "en",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c11-comp-app\\ta\\book.pdf",
+  "title": "Class 11 Computer Applications (Tamil medium)",
+  "subject_id": "c11-comp-app",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c11-comp-sci\\en\\book.pdf",
+  "title": "Class 11 Computer Science (English medium)",
+  "subject_id": "c11-comp-sci",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c11-comp-sci\\ta\\book.pdf",
+  "title": "Class 11 Computer Science (Tamil medium)",
+  "subject_id": "c11-comp-sci",
+  "medium": "ta",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c11-economics\\en\\book.pdf",
+  "title": "Class 11 Economics (English medium)",
+  "subject_id": "c11-economics",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c11-economics\\ta\\book.pdf",
+  "title": "Class 11 Economics (Tamil medium)",
+  "subject_id": "c11-economics",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c11-english\\en\\book.pdf",
+  "title": "Class 11 English (English medium)",
+  "subject_id": "c11-english",
+  "medium": "en",
+  "term": null,
+  "pages": 216
+ },
+ {
+  "pdf_file": "c11-english\\ta\\book.pdf",
+  "title": "Class 11 English (Tamil medium)",
+  "subject_id": "c11-english",
+  "medium": "ta",
+  "term": null,
+  "pages": 216
+ },
+ {
+  "pdf_file": "c11-math\\en\\volume-1.pdf",
+  "title": "Class 11 Mathematics (English medium) — Volume 1",
+  "subject_id": "c11-math",
+  "medium": "en",
+  "term": null,
+  "pages": 320
+ },
+ {
+  "pdf_file": "c11-math\\en\\volume-2.pdf",
+  "title": "Class 11 Mathematics (English medium) — Volume 2",
+  "subject_id": "c11-math",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c11-math\\ta\\volume-1.pdf",
+  "title": "Class 11 Mathematics (Tamil medium) — Volume 1",
+  "subject_id": "c11-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c11-math\\ta\\volume-2.pdf",
+  "title": "Class 11 Mathematics (Tamil medium) — Volume 2",
+  "subject_id": "c11-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 304
+ },
+ {
+  "pdf_file": "c11-physics\\en\\volume-1.pdf",
+  "title": "Class 11 Physics (English medium) — Volume 1",
+  "subject_id": "c11-physics",
+  "medium": "en",
+  "term": null,
+  "pages": 320
+ },
+ {
+  "pdf_file": "c11-physics\\en\\volume-2.pdf",
+  "title": "Class 11 Physics (English medium) — Volume 2",
+  "subject_id": "c11-physics",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c11-physics\\ta\\volume-1.pdf",
+  "title": "Class 11 Physics (Tamil medium) — Volume 1",
+  "subject_id": "c11-physics",
+  "medium": "ta",
+  "term": null,
+  "pages": 320
+ },
+ {
+  "pdf_file": "c11-physics\\ta\\volume-2.pdf",
+  "title": "Class 11 Physics (Tamil medium) — Volume 2",
+  "subject_id": "c11-physics",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c11-tamil\\en\\book.pdf",
+  "title": "Class 11 Tamil (English medium)",
+  "subject_id": "c11-tamil",
+  "medium": "en",
+  "term": null,
+  "pages": 176
+ },
+ {
+  "pdf_file": "c11-tamil\\ta\\book.pdf",
+  "title": "Class 11 Tamil (Tamil medium)",
+  "subject_id": "c11-tamil",
+  "medium": "ta",
+  "term": null,
+  "pages": 176
+ },
+ {
+  "pdf_file": "c12-accountancy\\en\\book.pdf",
+  "title": "Class 12 Accountancy (English medium)",
+  "subject_id": "c12-accountancy",
+  "medium": "en",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c12-accountancy\\ta\\book.pdf",
+  "title": "Class 12 Accountancy (Tamil medium)",
+  "subject_id": "c12-accountancy",
+  "medium": "ta",
+  "term": null,
+  "pages": 368
+ },
+ {
+  "pdf_file": "c12-business-math\\en\\book.pdf",
+  "title": "Class 12 Business Mathematics & Statistics (English medium)",
+  "subject_id": "c12-business-math",
+  "medium": "en",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c12-business-math\\ta\\book.pdf",
+  "title": "Class 12 Business Mathematics & Statistics (Tamil medium)",
+  "subject_id": "c12-business-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 312
+ },
+ {
+  "pdf_file": "c12-chemistry\\en\\volume-1.pdf",
+  "title": "Class 12 Chemistry (English medium) — Volume 1",
+  "subject_id": "c12-chemistry",
+  "medium": "en",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c12-chemistry\\en\\volume-2.pdf",
+  "title": "Class 12 Chemistry (English medium) — Volume 2",
+  "subject_id": "c12-chemistry",
+  "medium": "en",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c12-chemistry\\ta\\volume-1.pdf",
+  "title": "Class 12 Chemistry (Tamil medium) — Volume 1",
+  "subject_id": "c12-chemistry",
+  "medium": "ta",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c12-chemistry\\ta\\volume-2.pdf",
+  "title": "Class 12 Chemistry (Tamil medium) — Volume 2",
+  "subject_id": "c12-chemistry",
+  "medium": "ta",
+  "term": null,
+  "pages": 344
+ },
+ {
+  "pdf_file": "c12-commerce\\en\\book.pdf",
+  "title": "Class 12 Commerce (English medium)",
+  "subject_id": "c12-commerce",
+  "medium": "en",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c12-commerce\\ta\\book.pdf",
+  "title": "Class 12 Commerce (Tamil medium)",
+  "subject_id": "c12-commerce",
+  "medium": "ta",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c12-comp-app\\en\\book.pdf",
+  "title": "Class 12 Computer Applications (English medium)",
+  "subject_id": "c12-comp-app",
+  "medium": "en",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c12-comp-app\\ta\\book.pdf",
+  "title": "Class 12 Computer Applications (Tamil medium)",
+  "subject_id": "c12-comp-app",
+  "medium": "ta",
+  "term": null,
+  "pages": 328
+ },
+ {
+  "pdf_file": "c12-comp-sci\\en\\book.pdf",
+  "title": "Class 12 Computer Science (English medium)",
+  "subject_id": "c12-comp-sci",
+  "medium": "en",
+  "term": null,
+  "pages": 360
+ },
+ {
+  "pdf_file": "c12-comp-sci\\ta\\book.pdf",
+  "title": "Class 12 Computer Science (Tamil medium)",
+  "subject_id": "c12-comp-sci",
+  "medium": "ta",
+  "term": null,
+  "pages": 360
+ },
+ {
+  "pdf_file": "c12-economics\\en\\book.pdf",
+  "title": "Class 12 Economics (English medium)",
+  "subject_id": "c12-economics",
+  "medium": "en",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c12-economics\\ta\\book.pdf",
+  "title": "Class 12 Economics (Tamil medium)",
+  "subject_id": "c12-economics",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c12-english\\en\\book.pdf",
+  "title": "Class 12 English (English medium)",
+  "subject_id": "c12-english",
+  "medium": "en",
+  "term": null,
+  "pages": 248
+ },
+ {
+  "pdf_file": "c12-english\\ta\\book.pdf",
+  "title": "Class 12 English (Tamil medium)",
+  "subject_id": "c12-english",
+  "medium": "ta",
+  "term": null,
+  "pages": 248
+ },
+ {
+  "pdf_file": "c12-math\\en\\volume-1.pdf",
+  "title": "Class 12 Mathematics (English medium) — Volume 1",
+  "subject_id": "c12-math",
+  "medium": "en",
+  "term": null,
+  "pages": 304
+ },
+ {
+  "pdf_file": "c12-math\\en\\volume-2.pdf",
+  "title": "Class 12 Mathematics (English medium) — Volume 2",
+  "subject_id": "c12-math",
+  "medium": "en",
+  "term": null,
+  "pages": 272
+ },
+ {
+  "pdf_file": "c12-math\\ta\\volume-1.pdf",
+  "title": "Class 12 Mathematics (Tamil medium) — Volume 1",
+  "subject_id": "c12-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 336
+ },
+ {
+  "pdf_file": "c12-math\\ta\\volume-2.pdf",
+  "title": "Class 12 Mathematics (Tamil medium) — Volume 2",
+  "subject_id": "c12-math",
+  "medium": "ta",
+  "term": null,
+  "pages": 288
+ },
+ {
+  "pdf_file": "c12-physics\\en\\volume-1.pdf",
+  "title": "Class 12 Physics (English medium) — Volume 1",
+  "subject_id": "c12-physics",
+  "medium": "en",
+  "term": null,
+  "pages": 352
+ },
+ {
+  "pdf_file": "c12-physics\\en\\volume-2.pdf",
+  "title": "Class 12 Physics (English medium) — Volume 2",
+  "subject_id": "c12-physics",
+  "medium": "en",
+  "term": null,
+  "pages": 296
+ },
+ {
+  "pdf_file": "c12-physics\\ta\\volume-1.pdf",
+  "title": "Class 12 Physics (Tamil medium) — Volume 1",
+  "subject_id": "c12-physics",
+  "medium": "ta",
+  "term": null,
+  "pages": 352
+ },
+ {
+  "pdf_file": "c12-physics\\ta\\volume-2.pdf",
+  "title": "Class 12 Physics (Tamil medium) — Volume 2",
+  "subject_id": "c12-physics",
+  "medium": "ta",
+  "term": null,
+  "pages": 312
+ },
+ {
+  "pdf_file": "c12-tamil\\en\\book.pdf",
+  "title": "Class 12 Tamil (English medium)",
+  "subject_id": "c12-tamil",
+  "medium": "en",
+  "term": null,
+  "pages": 176
+ },
+ {
+  "pdf_file": "c12-tamil\\ta\\book.pdf",
+  "title": "Class 12 Tamil (Tamil medium)",
+  "subject_id": "c12-tamil",
+  "medium": "ta",
+  "term": null,
+  "pages": 176
+ }
+]

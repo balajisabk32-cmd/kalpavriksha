@@ -1,0 +1,74 @@
+{
+  "summary": "This chapter shows how to spot mathematical patterns in shapes and tables and turn them into linear rules relating two variables. You will also explore Pascal's Triangle and the fascinating number patterns hidden inside its rows and diagonals.",
+  "sections": [
+    {
+      "heading": "Tables and Patterns Leading to Linear Functions",
+      "explanation": "In nature and man-made designs, patterns often grow step by step. By writing the step number as $x$ and the resulting count (such as rings, vertices, or matchsticks) as $y$ in a table, we can discover a general linear formula connecting $x$ and $y$.\n\nWhen $y$ increases by a constant amount each time $x$ increases by $1$, the relationship is a linear function of the form $y = mx + c$.",
+      "analogy": {
+        "title": "Adding Extra Compartments to a Train",
+        "story": "Suppose an engine has 2 wheels and each coach adds 4 wheels. With $x$ coaches, the total wheels are $y = 4x + 2$. A table makes it easy to spot this steady pattern."
+      },
+      "example": "A sequence of polygons uses matchsticks: a triangle ($x=1$) needs $3$ sticks, a quadrilateral ($x=2$) needs $4$ sticks, a pentagon ($x=3$) needs $5$ sticks. In general, $y = x + 2$."
+    },
+    {
+      "heading": "Building and Reading Pascal's Triangle",
+      "explanation": "Pascal's Triangle is a triangular array of numbers where every row starts and ends with $1$, and each interior number is the sum of the two numbers directly above it.\n\nRow 1: $1$\nRow 2: $1 \\quad 1$\nRow 3: $1 \\quad 2 \\quad 1$\nRow 4: $1 \\quad 3 \\quad 3 \\quad 1$\nRow 5: $1 \\quad 4 \\quad 6 \\quad 4 \\quad 1$\n\nEach row is symmetric from left to right.",
+      "analogy": {
+        "title": "Stacking Bricks Where Each Brick Holds Two Above",
+        "story": "Imagine building a pyramid of number blocks from the top down: the outer edges are always $1$, and every inside block is simply the sum of the two blocks resting on its shoulders."
+      },
+      "example": "In Row 5 ($1, 4, 6, 4, 1$), the next row (Row 6) is $1, (1+4), (4+6), (6+4), (4+1), 1$, which gives $1, 5, 10, 10, 5, 1$."
+    },
+    {
+      "heading": "Hidden Patterns in Pascal's Triangle",
+      "explanation": "Pascal's Triangle contains many surprising patterns:\n- **Row sums:** The sum of numbers in Row $n$ is $2^{n-1}$ (for example, $1, 2, 4, 8, 16, 32, \\dots$).\n- **Diagonals:** The first diagonal is all $1$'s; the second diagonal gives counting numbers ($1, 2, 3, 4, \\dots$); the third diagonal gives triangular numbers ($1, 3, 6, 10, 15, \\dots$).\n- **Powers of 11:** Reading the first five rows as digits gives $11^0=1, 11^1=11, 11^2=121, 11^3=1331, 11^4=14641$.\n- **Hockey-stick pattern:** Adding numbers along a diagonal starting from a $1$ gives the number just below and to the side.",
+      "analogy": {
+        "title": "A Kolam Full of Secret Symmetries",
+        "story": "At first glance a pulli kolam looks like simple dots, but as you trace it you notice squares, triangles, and mirror symmetry. Pascal's Triangle is a mathematical kolam packed with hidden patterns."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Recording pattern steps ($x$) and counts ($y$) in a table helps find a general formula.",
+    "A constant step-by-step increase leads to a linear rule such as $y = 2x - 1$ or $y = x + 2$.",
+    "In Pascal's Triangle, every row starts and ends with $1$, and each inner entry is the sum of the two numbers above it.",
+    "The sum of the numbers in the $n^{\\text{th}}$ row of Pascal's Triangle is $2^{n-1}$.",
+    "The diagonals of Pascal's Triangle contain counting numbers ($1,2,3,\\dots$) and triangular numbers ($1,3,6,10,\\dots$)."
+  ],
+  "checkYourself": [
+    {
+      "question": "In a pattern, when $x = 1, 2, 3, 4$, the values of $y$ are $1, 3, 5, 7$. Write the general rule.",
+      "answer": "$y = 2x - 1$."
+    },
+    {
+      "question": "Write the 5th row of Pascal's Triangle.",
+      "answer": "$1, 4, 6, 4, 1$."
+    },
+    {
+      "question": "What is the sum of all numbers in the 6th row of Pascal's Triangle?",
+      "answer": "$2^{6-1} = 2^5 = 32$."
+    },
+    {
+      "question": "Which famous sequence appears in the 3rd diagonal of Pascal's Triangle?",
+      "answer": "Triangular numbers: $1, 3, 6, 10, 15, \\dots$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Linear function",
+      "meaning": "A relationship between $x$ and $y$ where $y$ changes by a constant amount for each unit change in $x$."
+    },
+    {
+      "term": "Generalisation",
+      "meaning": "Writing a single rule or formula that works for every step of a pattern."
+    },
+    {
+      "term": "Pascal's Triangle",
+      "meaning": "A triangular array of numbers where each entry is the sum of the two entries directly above it."
+    },
+    {
+      "term": "Triangular numbers",
+      "meaning": "Numbers ($1, 3, 6, 10, 15, \\dots$) that can form equilateral triangle dot patterns."
+    }
+  ]
+}

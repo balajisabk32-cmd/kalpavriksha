@@ -1,0 +1,79 @@
+{
+  "summary": "This chapter introduces two practical information-processing tools: scheduling tasks efficiently under time and resource constraints, and drawing flowcharts to represent step-by-step problem solving. You will learn standard flowchart symbols and how sequential, conditional, and iterative flowcharts work.",
+  "sections": [
+    {
+      "heading": "Scheduling Tasks Under Constraints",
+      "explanation": "Scheduling is the process of deciding the order of tasks and allocating appropriate resources (such as time, rooms, or people) so that everything finishes smoothly without clashes.\n\nWhen creating a schedule—like a school annual day programme, an educational trip timetable, or a class period timetable—we must check start times, durations, break times, and rules (for example, no teacher or room can be in two places at once).",
+      "analogy": {
+        "title": "Planning a Morning Before School",
+        "story": "In the morning, you cannot put on your shoes before your socks, and you might boil milk while packing your bag. Choosing the right order so tasks don't clash and you catch the bus on time is scheduling!"
+      },
+      "example": "If a school trip bus leaves at $8:00\\text{ AM}$, reaches the museum in $1\\text{ hr } 15\\text{ min}$ ($9:15\\text{ AM}$), and spends $2$ hours there, the group is ready to leave for lunch at $11:15\\text{ AM}$."
+    },
+    {
+      "heading": "What is a Flowchart and Its Symbols?",
+      "explanation": "A flowchart is a pictorial representation of the step-by-step instructions needed to perform a task or solve a calculation.\n\nStandard flowchart symbols include:\n- **Oval (Terminal):** Start or End.\n- **Parallelogram (Input/Output):** Reading data or displaying results.\n- **Rectangle (Process):** Calculations or actions.\n- **Diamond (Decision):** Yes/No or True/False conditions.\n- **Arrows (Flow lines):** Show the direction from one step to the next.",
+      "analogy": {
+        "title": "Step-by-Step Recipe Card with Pictures",
+        "story": "A flowchart is like a visual recipe card for making lemon juice: Start $\\to$ Cut lemon $\\to$ Squeeze juice $\\to$ Add sugar & water $\\to$ Is it sweet enough? $\\to$ Serve!"
+      }
+    },
+    {
+      "heading": "Types of Flowcharts: Sequential, Conditional, and Iterative",
+      "explanation": "Flowcharts follow three main control patterns:\n1. **Sequential flowchart:** Steps run one after another in a fixed order (e.g., finding the average of 5 marks: Input $T, E, M, S, SS \\to$ Compute $\\text{Average} = \\frac{T+E+M+S+SS}{5} \\to$ Print Average).\n2. **Conditional flowchart:** Uses a diamond decision box to branch into different paths based on a condition (e.g., checking if $x > 0$, $x < 0$, or $x = 0$, or checking if $\\text{SP} > \\text{CP}$ for profit vs. loss).\n3. **Iterative flowchart (Loop):** Repeats a set of steps until a condition is met (e.g., printing numbers $1$ to $10$ by incrementing a counter).",
+      "analogy": {
+        "title": "Traffic Signal Decision at a Junction",
+        "story": "When you reach a traffic signal, you check: 'Is the light green?' If Yes, go; if No, wait. That branching check is a conditional flowchart!"
+      },
+      "example": "To check if a product makes a profit or loss: Input $\\text{CP}$ and $\\text{SP}$. If $\\text{SP} > \\text{CP}$, output 'Profit'; else if $\\text{CP} > \\text{SP}$, output 'Loss'; else output 'No profit, no loss'."
+    }
+  ],
+  "keyPoints": [
+    "Scheduling orders tasks and allocates resources without time or resource conflicts.",
+    "A flowchart is a pictorial representation of step-by-step instructions to solve a problem.",
+    "Oval represents Start/End, Parallelogram represents Input/Output, Rectangle represents Process, and Diamond represents Decision.",
+    "Sequential flowcharts execute steps strictly one after another.",
+    "Conditional flowcharts branch based on a Yes/No decision.",
+    "Iterative flowcharts repeat steps in a loop until a stopping condition is reached."
+  ],
+  "checkYourself": [
+    {
+      "question": "Which flowchart symbol is used for Start and End?",
+      "answer": "An Oval (rounded terminal box)."
+    },
+    {
+      "question": "Which symbol is used to check a condition like $x > 0$ in a flowchart?",
+      "answer": "A Diamond (decision box)."
+    },
+    {
+      "question": "What are the three types of flowcharts?",
+      "answer": "Sequential flowchart, Conditional flowchart, and Iterative flowchart."
+    },
+    {
+      "question": "A train leaves Chennai at $9:30\\text{ AM}$ and takes $5\\text{ hours } 45\\text{ minutes}$ to reach Madurai. When does it arrive?",
+      "answer": "$3:15\\text{ PM}$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Scheduling",
+      "meaning": "Deciding the order of tasks and allocating resources within given time and constraints."
+    },
+    {
+      "term": "Flowchart",
+      "meaning": "A diagram using standard shapes and arrows to show step-by-step instructions for a task."
+    },
+    {
+      "term": "Sequential flowchart",
+      "meaning": "A flowchart where instructions are executed one after another in order."
+    },
+    {
+      "term": "Conditional flowchart",
+      "meaning": "A flowchart that chooses between paths using a Yes/No decision."
+    },
+    {
+      "term": "Iterative flowchart",
+      "meaning": "A flowchart that repeats a sequence of steps until a condition is satisfied."
+    }
+  ]
+}

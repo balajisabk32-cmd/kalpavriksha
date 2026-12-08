@@ -1,0 +1,1029 @@
+chapter_id,medium,pdf_file,start_page,end_page,confidence,note
+c4-english-ch1,en,c4-english\en\term-1.pdf,11,32,high,Unit 1 A World with Robots (printed p.75)
+c4-english-ch2,en,c4-english\en\term-1.pdf,33,78,medium,Unit 2 My Hobbies & Unit 3 Time for a Journey (printed p.97+)
+c4-english-ch3,en,c4-english\en\term-2.pdf,12,31,low,Term 2 book has Unit 1 Affection (p.37) & Unit 2 Savings (p.57); mapped to Unit 1
+c4-english-ch4,en,c4-english\en\term-2.pdf,32,53,low,Term 2 Unit 2 Savings (p.57)
+c4-english-ch5,en,c4-english\en\term-3.pdf,12,55,low,Term 3 book has Unit 1 The Best Policy (p.55) & Unit 2 Creativity (p.77); mapped to Units 1-2
+c4-english-ch6,en,c4-english\en\term-3.pdf,56,83,low,Term 3 Unit 3 Secret of Success (p.99)
+c4-math-ch1,en,c4-math\en\term-1.pdf,5,5,high,
+c4-math-ch1,ta,c4-math\ta\term-1.pdf,8,75,medium,"score=20, ver=False, toc='(e)  செய்தித்்தாள் (f)  ககணிதத உபகரண ப் பெட்ட'"
+c4-math-ch2,en,c4-math\en\term-1.pdf,6,75,medium,"score=120, ver=False, toc='Unit-2 Unit-2 NUMBERS NUMBERS'"
+c4-math-ch2,ta,c4-math\ta\term-1.pdf,6,7,medium,"score=70, ver=False, toc='= 2 x 5 2'"
+c4-math-ch3,en,c4-math\en\term-2.pdf,10,22,high,Unit 2 Numbers (Multiplication & Division); Unit 1 Geometry is in Term 1/2
+c4-math-ch3,ta,c4-math\ta\term-2.pdf,10,22,high,அலகு 2 எண்கள்
+c4-math-ch4,en,c4-math\en\term-2.pdf,23,58,high,Unit 3 Patterns through Unit 6 Information Processing
+c4-math-ch4,ta,c4-math\ta\term-2.pdf,23,58,high,அலகு 3 அமைப்புகள் முதல் அலகு 6 வரை
+c4-math-ch5,en,c4-math\en\term-3.pdf,60,64,high,Unit 6 Fraction (printed p.56)
+c4-math-ch5,ta,c4-math\ta\term-3.pdf,60,64,high,அலகு 6 பின்னங்கள் (பக்.56)
+c4-math-ch6,en,c4-math\en\term-3.pdf,23,39,high,Unit 3 Measurements & Unit 4 Time (printed p.19-35)
+c4-math-ch6,ta,c4-math\ta\term-3.pdf,23,39,high,அலகு 3 அளவைகள் & அலகு 4 காலம் (பக்.19-35)
+c4-science-ch1,en,c4-science\en\term-1.pdf,5,45,high,Found by page-heading scan
+c4-science-ch1,ta,c4-science\ta\term-1.pdf,6,45,medium,Found by TA page scan
+c4-science-ch2,en,c4-science\en\term-1.pdf,4,4,high,Found by page-heading scan
+c4-science-ch2,ta,c4-science\ta\term-1.pdf,4,5,low,Estimated from EN page ratio (TA text/TOC not matched)
+c4-science-ch3,en,c4-science\en\term-2.pdf,5,16,high,Unit 1 Food (printed p.57)
+c4-science-ch3,ta,c4-science\ta\term-2.pdf,5,16,high,அலகு 1 உணவு (பக்.57)
+c4-science-ch4,en,c4-science\en\term-2.pdf,17,38,low,"App topic 'Science in Everyday Life' not in Term 2 book (units: Food, Water, Plants); mapped to remaining units 2-3"
+c4-science-ch4,ta,c4-science\ta\term-2.pdf,17,38,low,"Term 2 book has Food, Water, Plants; mapped to remaining units 2-3"
+c4-science-ch5,en,c4-science\en\term-3.pdf,5,18,high,Unit 1 Green Environment (printed p.63)
+c4-science-ch5,ta,c4-science\ta\term-3.pdf,5,18,high,அலகு 1 பசுமை சுற்றுச்சூழல் (பக்.63)
+c4-science-ch6,en,c4-science\en\term-3.pdf,19,29,high,Unit 2 Life of Animals (printed p.77)
+c4-science-ch6,ta,c4-science\ta\term-3.pdf,19,29,high,அலகு 2 விலங்குகளின் வாழ்க்கை (பக்.77)
+c4-social-ch1,en,c4-social\en\term-1.pdf,5,5,high,
+c4-social-ch1,ta,c4-social\ta\term-1.pdf,11,36,medium,"score=20, ver=True, toc='மகிழ்ச்சியாகக வாழ்்ந்் ர். தினை நெல் ககரும்பு'"
+c4-social-ch2,en,c4-social\en\term-1.pdf,6,36,medium,Found by page-heading scan
+c4-social-ch2,ta,c4-social\ta\term-1.pdf,6,10,low,Estimated from EN page ratio (TA text/TOC not matched)
+c4-social-ch3,en,c4-social\en\term-2.pdf,5,17,high,Unit 1 Philanthropists of Sangam Age (printed p.93)
+c4-social-ch3,ta,c4-social\ta\term-2.pdf,5,17,high,அலகு 1 சங்க கால வள்ளல்கள் (பக்.93)
+c4-social-ch4,en,c4-social\en\term-2.pdf,18,36,low,App topic 'Rights and Duties' is in Term 3 Unit 3; mapped to remaining Term 2 units 2-3
+c4-social-ch4,ta,c4-social\ta\term-2.pdf,18,36,low,Term 2 remaining units 2-3
+c4-social-ch5,en,c4-social\en\term-3.pdf,5,28,low,"App topic 'Temple Architecture' not in Term 3 book (units: Tamils Around the World, Madras Presidency, Rights); mapped to units 1-2"
+c4-social-ch5,ta,c4-social\ta\term-3.pdf,5,29,low,Term 3 units 1-2
+c4-social-ch6,en,c4-social\en\term-3.pdf,29,44,low,App topic 'Transport and Road Safety' is in Term 2 Unit 3; mapped to Term 3 Unit 3
+c4-social-ch6,ta,c4-social\ta\term-3.pdf,30,44,low,Term 3 unit 3 (பக்.126)
+c4-tamil-ch1,ta,c4-tamil\ta\term-1.pdf,11,22,high,பாடம் 1 அன்னைத் தமிழே & பாடம் 2 பனைமரச் சிறப்பு (பக்.1-12)
+c4-tamil-ch2,ta,c4-tamil\ta\term-1.pdf,23,32,medium,பாடம் 3 யார் தலைவர் & பாடம் 4 முளைப்பாரி (பக்.13-22)
+c4-tamil-ch3,ta,c4-tamil\ta\term-1.pdf,33,52,medium,"பாடம் 5 விடியும் வேளை, 6 கரிகாலன், 7 வெற்றி வேற்கை (பக்.23-42)"
+c4-tamil-ch4,ta,c4-tamil\ta\term-2.pdf,11,18,medium,பாடம் 1 காவல்காரர் & பாடம் 2 யானையும் பானையும் (பக்.1-8)
+c4-tamil-ch5,ta,c4-tamil\ta\term-2.pdf,19,27,medium,பாடம் 3 பனிமலைப் பயணம் & பாடம் 4 உள்ளங்கையில் ஓர் உலகம் (பக்.9-17)
+c4-tamil-ch6,ta,c4-tamil\ta\term-2.pdf,28,38,medium,"பாடம் 5-7 எழில் கொஞ்சும் அருவி, அன்பின் வழி, நன்னெறி (பக்.18-28)"
+c4-tamil-ch7,ta,c4-tamil\ta\term-3.pdf,11,26,medium,பாடம் 1-3 (பக்.1-16)
+c4-tamil-ch8,ta,c4-tamil\ta\term-3.pdf,27,43,medium,பாடம் 4-6 (பக்.17-33)
+c4-tamil-ch9,ta,c4-tamil\ta\term-3.pdf,44,56,medium,பாடம் 7-8 விளையாட்டு விழா & கல்வி அழகே அழகு (பக்.34-46)
+c5-english-ch1,en,c5-english\en\term-1.pdf,12,84,medium,Found by page-heading scan
+c5-english-ch2,en,c5-english\en\term-1.pdf,9,11,medium,Found by page-heading scan
+c5-english-ch3,en,c5-english\en\term-2.pdf,12,34,high,Unit 1 Hospitality (printed p.49)
+c5-english-ch4,en,c5-english\en\term-2.pdf,35,57,low,Term 2 Unit 2 Sports (printed p.72); app topic 'Cyber Friend' not in Term 2
+c5-english-ch5,en,c5-english\en\term-3.pdf,11,56,high,Unit 1 Learn Always (Five Detectives) & Unit 2 We are One (printed p.69-114)
+c5-english-ch6,en,c5-english\en\term-3.pdf,57,86,high,Unit 3 My Duties (The Monster Tree) (printed p.115)
+c5-math-ch1,en,c5-math\en\term-1.pdf,5,5,high,
+c5-math-ch1,ta,c5-math\ta\term-1.pdf,5,27,medium,"score=70, ver=False, toc='முப்பரிமாண பொ�ொருள்்களில் உள்்ள 1.1 1'"
+c5-math-ch2,en,c5-math\en\term-1.pdf,6,100,medium,"score=120, ver=False, toc='June Unit-2 Unit-2 NUMBERS NUMBERS'"
+c5-math-ch2,ta,c5-math\ta\term-1.pdf,28,100,medium,"score=90, ver=False, toc='-2 2.1 பத்தாயிரத்திற்கு மேற்பட்ட எண்்கள் 24'"
+c5-math-ch3,en,c5-math\en\term-2.pdf,37,50,high,Unit 5 Fractions and Interconcept (printed p.33)
+c5-math-ch3,ta,c5-math\ta\term-2.pdf,10,26,medium,"score=20, ver=False, toc='கோ�ோணங்கள் அக்டோபர் அலகு அலகு-2 எண்கள் எண்கள்'"
+c5-math-ch4,en,c5-math\en\term-2.pdf,27,36,high,Unit 4 Measurements (Weight) (printed p.23)
+c5-math-ch4,ta,c5-math\ta\term-2.pdf,27,60,low,Estimated from EN page ratio (TA text/TOC not matched)
+c5-math-ch5,en,c5-math\en\term-3.pdf,25,38,high,Unit 3 Measurements (printed p.21)
+c5-math-ch5,ta,c5-math\ta\term-3.pdf,25,38,high,அலகு 3 அளவைகள் (பக்.21)
+c5-math-ch6,en,c5-math\en\term-3.pdf,5,14,high,Unit 1 Geometry (printed p.1); Data Handling is in Term 1
+c5-math-ch6,ta,c5-math\ta\term-3.pdf,5,14,high,அலகு 1 வடிவியல் (பக்.1)
+c5-science-ch1,en,c5-science\en\term-1.pdf,5,14,high,
+c5-science-ch1,ta,c5-science\ta\term-1.pdf,5,14,high,
+c5-science-ch2,en,c5-science\en\term-1.pdf,15,42,high,
+c5-science-ch2,ta,c5-science\ta\term-1.pdf,15,42,high,
+c5-science-ch3,en,c5-science\en\term-2.pdf,17,28,high,Unit 2 Water (printed p.71)
+c5-science-ch3,ta,c5-science\ta\term-2.pdf,19,41,medium,"score=20, ver=True, toc='2 நீர் 71 நவம்பர்'"
+c5-science-ch4,en,c5-science\en\term-2.pdf,5,16,high,Unit 1 Food (printed p.59)
+c5-science-ch4,ta,c5-science\ta\term-2.pdf,8,18,medium,Found by TA page scan
+c5-science-ch5,en,c5-science\en\term-3.pdf,16,40,low,App topic 'Plants - Seed Dispersal' is in Term 2 Unit 3; mapped to Term 3 Units 2-3
+c5-science-ch5,ta,c5-science\ta\term-3.pdf,16,40,low,Term 3 Units 2-3
+c5-science-ch6,en,c5-science\en\term-3.pdf,5,15,high,Unit 1 Our Environment (printed p.71)
+c5-science-ch6,ta,c5-science\ta\term-3.pdf,5,15,high,அலகு 1 நமது சுற்றுச்சூழல் (பக்.71)
+c5-social-ch1,en,c5-social\en\term-1.pdf,15,15,high,
+c5-social-ch1,ta,c5-social\ta\term-1.pdf,14,15,medium,ta_toc='தந்்த த சூரியனுக்கும் பூமிக்கும் இன'
+c5-social-ch2,en,c5-social\en\term-1.pdf,16,52,high,
+c5-social-ch2,ta,c5-social\ta\term-1.pdf,16,52,medium,Found by TA page scan
+c5-social-ch3,en,c5-social\en\term-2.pdf,5,16,high,Unit 1 Ancient Excavation (printed p.97)
+c5-social-ch3,ta,c5-social\ta\term-2.pdf,5,16,low,Estimated from EN page ratio (TA text/TOC not matched)
+c5-social-ch4,en,c5-social\en\term-2.pdf,17,48,low,"App topic 'Good Citizen' not in Term 2 book (units: Ancient Excavation, Hydrosphere, Continents); mapped to units 2-3"
+c5-social-ch4,ta,c5-social\ta\term-2.pdf,17,49,low,Estimated from EN page ratio (TA text/TOC not matched)
+c5-social-ch5,en,c5-social\en\term-3.pdf,5,18,high,Unit 1 Forts and Palaces (printed p.109)
+c5-social-ch5,ta,c5-social\ta\term-3.pdf,5,18,high,அலகு 1 கோட்டைகளும் அரண்மனைகளும் (பக்.109)
+c5-social-ch6,en,c5-social\en\term-3.pdf,19,44,high,Unit 2 Agriculture & Unit 3 Educational Rights (printed p.123-148)
+c5-social-ch6,ta,c5-social\ta\term-3.pdf,19,44,high,அலகு 2 வேளாண்மை & அலகு 3 கல்வி உரிமைகள் (பக்.123-148)
+c5-tamil-ch1,ta,c5-tamil\ta\term-1.pdf,11,30,high,இயல் 1 மொழி - தமிழின் இனிமை (பக்.1)
+c5-tamil-ch2,ta,c5-tamil\ta\term-1.pdf,31,51,medium,இயல் 2 கல்வி - மூதுரை & கல்விச்செல்வமும் பொருட்செல்வமும் (பக்.21)
+c5-tamil-ch3,ta,c5-tamil\ta\term-1.pdf,52,71,medium,இயல் 3 இயற்கை - கடல் & பழமொழிக்குப் பரிசு (பக்.42)
+c5-tamil-ch4,ta,c5-tamil\ta\term-2.pdf,11,29,low,Term 2 இயல் 1 நாகரிகம்/பண்பாடு (பக்.1-19)
+c5-tamil-ch5,ta,c5-tamil\ta\term-2.pdf,30,51,low,Term 2 இயல் 2 தொழில்/வணிகம் (பக்.20-41)
+c5-tamil-ch6,ta,c5-tamil\ta\term-2.pdf,51,51,low,Term 2 book has 2 இயல்கள்; ch6 shares end of இயல் 2
+c5-tamil-ch7,ta,c5-tamil\ta\term-3.pdf,9,28,high,இயல் 1 சிறுபஞ்சமூலம் (பக்.1)
+c5-tamil-ch8,ta,c5-tamil\ta\term-3.pdf,29,47,high,இயல் 2 கல்வியே தெய்வம் (பக்.21)
+c5-tamil-ch9,ta,c5-tamil\ta\term-3.pdf,48,67,high,இயல் 3 அறநெறிச்சாரம் (பக்.40)
+c6-english-ch1,en,c6-english\en\term-1.pdf,11,30,high,
+c6-english-ch2,en,c6-english\en\term-1.pdf,31,53,high,
+c6-english-ch3,en,c6-english\en\term-1.pdf,54,78,high,
+c6-english-ch4,en,c6-english\en\term-2.pdf,15,44,high,
+c6-english-ch5,en,c6-english\en\term-2.pdf,45,61,high,
+c6-english-ch6,en,c6-english\en\term-3.pdf,16,35,high,
+c6-english-ch7,en,c6-english\en\term-3.pdf,36,78,high,
+c6-math-ch1,en,c6-math\en\term-1.pdf,5,35,high,
+c6-math-ch1,ta,c6-math\ta\term-1.pdf,5,36,high,
+c6-math-ch2,en,c6-math\en\term-1.pdf,36,49,high,
+c6-math-ch2,ta,c6-math\ta\term-1.pdf,37,50,high,
+c6-math-ch3,en,c6-math\en\term-1.pdf,50,66,high,
+c6-math-ch3,ta,c6-math\ta\term-1.pdf,51,67,high,
+c6-math-ch4,en,c6-math\en\term-1.pdf,67,91,high,
+c6-math-ch4,ta,c6-math\ta\term-1.pdf,68,92,high,
+c6-math-ch5,en,c6-math\en\term-1.pdf,92,111,high,
+c6-math-ch5,ta,c6-math\ta\term-1.pdf,93,112,high,
+c6-math-ch6,en,c6-math\en\term-1.pdf,112,124,high,
+c6-math-ch6,ta,c6-math\ta\term-1.pdf,113,121,high,
+c6-math-ch7,en,c6-math\en\term-2.pdf,7,29,medium,"score=20, ver=True, toc='CHAPTER TITLE PAGE NUMBER MONTH 1 NUMBERS 1'"
+c6-math-ch7,ta,c6-math\ta\term-2.pdf,5,30,high,
+c6-math-ch8,en,c6-math\en\term-2.pdf,30,49,high,
+c6-math-ch8,ta,c6-math\ta\term-2.pdf,31,53,high,
+c6-math-ch9,en,c6-math\en\term-2.pdf,50,62,high,
+c6-math-ch9,ta,c6-math\ta\term-2.pdf,54,68,high,
+c6-math-ch10,en,c6-math\en\term-2.pdf,63,90,medium,"score=20, ver=True, toc='November 4 GEOMETRY 57'"
+c6-math-ch10,ta,c6-math\ta\term-2.pdf,69,104,high,
+c6-math-ch11,en,c6-math\en\term-3.pdf,5,40,high,
+c6-math-ch11,ta,c6-math\ta\term-3.pdf,5,30,high,
+c6-math-ch12,en,c6-math\en\term-3.pdf,40,40,high,
+c6-math-ch12,ta,c6-math\ta\term-3.pdf,31,46,high,
+c6-math-ch13,en,c6-math\en\term-3.pdf,41,58,high,
+c6-math-ch13,ta,c6-math\ta\term-3.pdf,47,64,high,
+c6-math-ch14,en,c6-math\en\term-3.pdf,59,88,high,
+c6-math-ch14,ta,c6-math\ta\term-3.pdf,65,96,high,
+c6-science-ch1,en,c6-science\en\term-1.pdf,5,17,high,
+c6-science-ch1,ta,c6-science\ta\term-1.pdf,5,17,high,
+c6-science-ch2,en,c6-science\en\term-1.pdf,18,37,high,
+c6-science-ch2,ta,c6-science\ta\term-1.pdf,18,37,high,
+c6-science-ch3,en,c6-science\en\term-1.pdf,38,58,high,
+c6-science-ch3,ta,c6-science\ta\term-1.pdf,38,58,high,
+c6-science-ch4,en,c6-science\en\term-1.pdf,59,71,medium,"score=20, ver=True, toc='4 The World of Plants. . . . . . 55 June'"
+c6-science-ch4,ta,c6-science\ta\term-1.pdf,59,71,high,
+c6-science-ch5,en,c6-science\en\term-1.pdf,72,83,medium,"score=20, ver=True, toc='5 The World of Animals. . . . . . 68 July'"
+c6-science-ch5,ta,c6-science\ta\term-1.pdf,72,83,high,
+c6-science-ch6,en,c6-science\en\term-1.pdf,84,108,high,
+c6-science-ch6,ta,c6-science\ta\term-1.pdf,84,107,high,
+c6-science-ch7,en,c6-science\en\term-2.pdf,5,7,high,Found by page-heading scan
+c6-science-ch7,ta,c6-science\ta\term-2.pdf,4,4,medium,Found by TA page scan
+c6-science-ch8,en,c6-science\en\term-2.pdf,8,46,high,Found by page-heading scan
+c6-science-ch8,ta,c6-science\ta\term-2.pdf,4,48,medium,Found by TA page scan
+c6-science-ch9,en,c6-science\en\term-2.pdf,47,62,high,
+c6-science-ch9,ta,c6-science\ta\term-2.pdf,49,66,high,
+c6-science-ch10,en,c6-science\en\term-2.pdf,63,73,high,
+c6-science-ch10,ta,c6-science\ta\term-2.pdf,67,77,medium,"score=70, ver=False, toc='சைல் அக்த்டாபர் 5 63'"
+c6-science-ch11,en,c6-science\en\term-2.pdf,74,100,high,
+c6-science-ch11,ta,c6-science\ta\term-2.pdf,78,107,high,
+c6-science-ch12,en,c6-science\en\term-3.pdf,5,17,high,
+c6-science-ch12,ta,c6-science\ta\term-3.pdf,5,18,medium,Found by TA page scan
+c6-science-ch13,en,c6-science\en\term-3.pdf,18,35,high,
+c6-science-ch13,ta,c6-science\ta\term-3.pdf,19,38,high,
+c6-science-ch14,en,c6-science\en\term-3.pdf,36,49,high,
+c6-science-ch14,ta,c6-science\ta\term-3.pdf,39,53,medium,"score=40, ver=True, toc='பிப்ரவரி அன்்றா்ட வாழ்வில் போவதியியல் 3 35'"
+c6-science-ch15,en,c6-science\en\term-3.pdf,50,88,high,
+c6-science-ch15,ta,c6-science\ta\term-3.pdf,54,96,high,
+c6-social-ch1,en,c6-social\en\term-1.pdf,7,16,high,
+c6-social-ch1,ta,c6-social\ta\term-1.pdf,12,14,medium,Found by TA page scan
+c6-social-ch2,en,c6-social\en\term-1.pdf,17,29,high,
+c6-social-ch2,ta,c6-social\ta\term-1.pdf,15,45,medium,Found by TA page scan
+c6-social-ch3,en,c6-social\en\term-1.pdf,30,46,high,
+c6-social-ch3,ta,c6-social\ta\term-1.pdf,46,46,medium,Found by TA page scan
+c6-social-ch4,en,c6-social\en\term-1.pdf,47,57,high,
+c6-social-ch4,ta,c6-social\ta\term-1.pdf,47,56,low,Estimated from EN page ratio (TA text/TOC not matched)
+c6-social-ch5,en,c6-social\en\term-1.pdf,58,89,high,
+c6-social-ch5,ta,c6-social\ta\term-1.pdf,57,89,medium,Found by TA page scan
+c6-social-ch6,en,c6-social\en\term-1.pdf,90,110,high,
+c6-social-ch6,ta,c6-social\ta\term-1.pdf,90,110,low,Estimated from EN page ratio (TA text/TOC not matched)
+c6-social-ch7,en,c6-social\en\term-2.pdf,20,67,high,
+c6-social-ch7,ta,c6-social\ta\term-2.pdf,36,70,medium,"score=20, ver=False, toc='மாகொபரும் சிந்ே்க்ன யாைர்்களும் புதிய நம்பிக்'"
+c6-social-ch8,en,c6-social\en\term-2.pdf,68,80,high,
+c6-social-ch8,ta,c6-social\ta\term-2.pdf,71,84,high,
+c6-social-ch9,en,c6-social\en\term-2.pdf,81,103,high,
+c6-social-ch9,ta,c6-social\ta\term-2.pdf,85,110,high,
+c6-social-ch10,en,c6-social\en\term-3.pdf,17,45,high,
+c6-social-ch10,ta,c6-social\ta\term-3.pdf,5,49,medium,ta_toc='1 ேண்னடைக்கோல்த் ்தமிழக்த்தில் சமூக'
+c6-social-ch11,en,c6-social\en\term-3.pdf,46,113,high,
+c6-social-ch11,ta,c6-social\ta\term-3.pdf,50,125,medium,ta_toc='4 க்தன்னிந்திய அரசுகள் 140'
+c6-social-ch12,en,c6-social\en\term-3.pdf,114,138,high,
+c6-social-ch12,ta,c6-social\ta\term-3.pdf,126,154,medium,ta_toc='1 மக்களோட்சி 216 சைவரி'
+c6-tamil-ch1,ta,c6-tamil\ta\term-1.pdf,9,26,high,இயல் 1 இன்பத்தமிழ் (பக்.1)
+c6-tamil-ch2,ta,c6-tamil\ta\term-1.pdf,27,48,medium,இயல் 2 இயற்கை (பக்.19)
+c6-tamil-ch3,ta,c6-tamil\ta\term-1.pdf,49,72,medium,இயல் 3 கல்வி (பக்.41)
+c6-tamil-ch4,ta,c6-tamil\ta\term-2.pdf,11,11,low,Term 2 book has 2 இயல்கள்; ch4 title (மூதுரை) from older syllabus
+c6-tamil-ch5,ta,c6-tamil\ta\term-2.pdf,11,34,high,இயல் 1 ஆசாரக்கோவை & தமிழர் பெருவிழா (பக்.1)
+c6-tamil-ch6,ta,c6-tamil\ta\term-2.pdf,35,58,high,இயல் 2 நானிலம் படைத்தவன் & வளரும் வணிகம் (பக்.25)
+c6-tamil-ch7,ta,c6-tamil\ta\term-3.pdf,13,32,medium,"score=20, ver=False, toc='எண் எண் 1 நாாடு, சமூகம், அரசு, நிருவாாகம்பாரத'"
+c6-tamil-ch8,ta,c6-tamil\ta\term-3.pdf,33,48,medium,Found by TA page scan
+c6-tamil-ch9,ta,c6-tamil\ta\term-3.pdf,49,73,high,
+c7-english-ch1,en,c7-english\en\term-1.pdf,13,36,high,
+c7-english-ch2,en,c7-english\en\term-1.pdf,37,65,high,
+c7-english-ch3,en,c7-english\en\term-1.pdf,66,84,high,
+c7-english-ch4,en,c7-english\en\term-2.pdf,13,43,high,
+c7-english-ch5,en,c7-english\en\term-2.pdf,44,58,high,
+c7-english-ch6,en,c7-english\en\term-3.pdf,14,39,high,
+c7-english-ch7,en,c7-english\en\term-3.pdf,40,95,high,
+c7-math-ch1,en,c7-math\en\term-1.pdf,5,36,high,
+c7-math-ch1,ta,c7-math\ta\term-1.pdf,5,37,high,
+c7-math-ch2,en,c7-math\en\term-1.pdf,37,54,high,
+c7-math-ch2,ta,c7-math\ta\term-1.pdf,38,76,high,
+c7-math-ch3,en,c7-math\en\term-1.pdf,55,75,high,
+c7-math-ch3,ta,c7-math\ta\term-1.pdf,76,76,high,
+c7-math-ch4,en,c7-math\en\term-1.pdf,76,128,high,
+c7-math-ch4,ta,c7-math\ta\term-1.pdf,77,136,high,
+c7-math-ch5,en,c7-math\en\term-2.pdf,11,24,high,
+c7-math-ch5,ta,c7-math\ta\term-2.pdf,25,25,high,
+c7-math-ch6,en,c7-math\en\term-2.pdf,25,45,medium,"score=20, ver=True, toc='2 MEASUREMENTS 21-41'"
+c7-math-ch6,ta,c7-math\ta\term-2.pdf,26,48,high,
+c7-math-ch7,en,c7-math\en\term-2.pdf,46,104,medium,"score=20, ver=True, toc='3 Algebra 42-64'"
+c7-math-ch7,ta,c7-math\ta\term-2.pdf,49,112,high,
+c7-math-ch8,en,c7-math\en\term-3.pdf,5,30,high,
+c7-math-ch8,ta,c7-math\ta\term-3.pdf,6,29,high,
+c7-math-ch9,en,c7-math\en\term-3.pdf,31,97,high,
+c7-math-ch9,ta,c7-math\ta\term-3.pdf,30,98,high,
+c7-math-ch10,en,c7-math\en\term-3.pdf,98,130,high,
+c7-math-ch10,ta,c7-math\ta\term-3.pdf,99,132,high,
+c7-science-ch1,en,c7-science\en\term-1.pdf,5,17,high,
+c7-science-ch1,ta,c7-science\ta\term-1.pdf,5,17,high,
+c7-science-ch2,en,c7-science\en\term-1.pdf,18,45,high,
+c7-science-ch2,ta,c7-science\ta\term-1.pdf,18,46,high,
+c7-science-ch3,en,c7-science\en\term-1.pdf,46,57,high,
+c7-science-ch3,ta,c7-science\ta\term-1.pdf,47,58,high,
+c7-science-ch4,en,c7-science\en\term-1.pdf,58,102,high,
+c7-science-ch4,ta,c7-science\ta\term-1.pdf,59,103,high,
+c7-science-ch5,en,c7-science\en\term-2.pdf,5,15,high,
+c7-science-ch5,ta,c7-science\ta\term-2.pdf,6,38,low,Estimated from EN page ratio (TA text/TOC not matched)
+c7-science-ch6,en,c7-science\en\term-2.pdf,16,60,high,
+c7-science-ch6,ta,c7-science\ta\term-2.pdf,39,71,medium,Found by TA page scan
+c7-science-ch7,en,c7-science\en\term-2.pdf,61,97,high,
+c7-science-ch7,ta,c7-science\ta\term-2.pdf,72,114,low,Estimated from EN page ratio (TA text/TOC not matched)
+c7-science-ch8,en,c7-science\en\term-3.pdf,5,45,high,
+c7-science-ch8,ta,c7-science\ta\term-3.pdf,31,54,high,
+c7-science-ch9,en,c7-science\en\term-3.pdf,46,84,high,
+c7-science-ch9,ta,c7-science\ta\term-3.pdf,56,118,high,
+c7-science-ch10,en,c7-science\en\term-3.pdf,85,106,high,
+c7-science-ch10,ta,c7-science\ta\term-3.pdf,118,129,medium,"score=20, ver=True, toc='அன்ைா்ட வொழ்வில் விலங்கு்கள் 5. 101 ேகார்ச் '"
+c7-social-ch1,en,c7-social\en\term-1.pdf,6,37,high,
+c7-social-ch1,ta,c7-social\ta\term-1.pdf,6,45,medium,"score=20, ver=True, toc='பாடப் பொ�ொருளடக்கம் வரலாறு அலகு தலைப்பு பக்க '"
+c7-social-ch2,en,c7-social\en\term-1.pdf,38,38,medium,"score=60, ver=False, toc='3. 122 August Later Cholas and Pandyas August'"
+c7-social-ch2,ta,c7-social\ta\term-1.pdf,46,46,medium,"score=70, ver=False, toc='3. 129 ஆககஸ்ட் பிற்்ககாலச் சோோ@ோழர்்களும், பா'"
+c7-social-ch3,en,c7-social\en\term-1.pdf,38,48,high,
+c7-social-ch3,ta,c7-social\ta\term-1.pdf,46,59,medium,"score=70, ver=False, toc='3. 129 ஆககஸ்ட் பிற்்ககாலச் சோோ@ோழர்்களும், பா'"
+c7-social-ch4,en,c7-social\en\term-1.pdf,49,85,high,
+c7-social-ch4,ta,c7-social\ta\term-1.pdf,60,108,medium,"score=20, ver=True, toc='செப்்டம்பர் புவியியல் 1. புவியின் உள்்ளமைப்பு'"
+c7-social-ch5,en,c7-social\en\term-2.pdf,17,71,high,
+c7-social-ch5,ta,c7-social\ta\term-2.pdf,20,91,low,Estimated from EN page ratio (TA text/TOC not matched)
+c7-social-ch6,en,c7-social\en\term-2.pdf,5,16,high,
+c7-social-ch6,ta,c7-social\ta\term-2.pdf,4,19,medium,Found by TA page scan
+c7-social-ch7,en,c7-social\en\term-2.pdf,72,89,high,
+c7-social-ch7,ta,c7-social\ta\term-2.pdf,92,104,medium,"score=20, ver=True, toc='அறிமுகம் பீடொர், பீரொர் என ஐந்து சுல்தொனிைஙகை'"
+c7-social-ch8,en,c7-social\en\term-3.pdf,14,82,high,
+c7-social-ch8,ta,c7-social\ta\term-3.pdf,17,99,low,Estimated from EN page ratio (TA text/TOC not matched)
+c7-social-ch9,en,c7-social\en\term-3.pdf,83,95,high,
+c7-social-ch9,ta,c7-social\ta\term-3.pdf,100,145,low,Estimated from EN page ratio (TA text/TOC not matched)
+c7-tamil-ch1,ta,c7-tamil\ta\term-1.pdf,9,30,high,
+c7-tamil-ch2,ta,c7-tamil\ta\term-1.pdf,31,54,high,இயல் 2 இயற்கை - காடு (பக்.23)
+c7-tamil-ch3,ta,c7-tamil\ta\term-1.pdf,55,78,medium,"இயல் 3 நாடு, சமூகம் (பக்.47)"
+c7-tamil-ch4,ta,c7-tamil\ta\term-2.pdf,11,30,low,Term 2 இயல் 1 கல்வி (பக்.1); app title differs from revised syllabus
+c7-tamil-ch5,ta,c7-tamil\ta\term-2.pdf,31,56,low,"Term 2 இயல் 2 கலை, அழகியல் (பக்.21); app title differs from revised syllabus"
+c7-tamil-ch6,ta,c7-tamil\ta\term-2.pdf,56,56,low,Term 2 book has 2 இயல்கள்; ch6 shares end of இயல் 2
+c7-tamil-ch7,ta,c7-tamil\ta\term-3.pdf,11,29,high,
+c7-tamil-ch8,ta,c7-tamil\ta\term-3.pdf,29,55,high,
+c7-tamil-ch9,ta,c7-tamil\ta\term-3.pdf,55,69,high,
+c8-english-ch1,en,c8-english\en\book.pdf,7,40,high,
+c8-english-ch2,en,c8-english\en\book.pdf,41,68,high,
+c8-english-ch3,en,c8-english\en\book.pdf,69,97,high,
+c8-english-ch4,en,c8-english\en\book.pdf,98,125,high,
+c8-english-ch5,en,c8-english\en\book.pdf,126,176,high,
+c8-english-ch6,en,c8-english\en\book.pdf,177,185,high,
+c8-english-ch7,en,c8-english\en\book.pdf,186,206,high,
+c8-math-ch1,en,c8-math\en\book.pdf,7,7,medium,"score=20, ver=True, toc='UNIT TITLE PAGE NO. MONTH 1 NUMBERS 1-49'"
+c8-math-ch1,ta,c8-math\ta\book.pdf,12,41,high,
+c8-math-ch2,en,c8-math\en\book.pdf,56,79,high,
+c8-math-ch2,ta,c8-math\ta\book.pdf,9,11,medium,"score=90, ver=False, toc='கொ�ொள்வ ோ ம். அதன் தொ�ொகுதியையும் பகுதியையும்'"
+c8-math-ch3,en,c8-math\en\book.pdf,80,80,high,
+c8-math-ch3,ta,c8-math\ta\book.pdf,42,42,medium,"score=70, ver=False, toc='(அ) (ஆ) (இ) (ஈ) 3 24 60 36'"
+c8-math-ch4,en,c8-math\en\book.pdf,161,161,high,
+c8-math-ch4,ta,c8-math\ta\book.pdf,168,168,high,
+c8-math-ch5,en,c8-math\en\book.pdf,127,160,high,
+c8-math-ch5,ta,c8-math\ta\book.pdf,133,167,high,
+c8-math-ch6,en,c8-math\en\book.pdf,80,126,medium,"score=20, ver=True, toc='July 3 ALGEBRA 74-120'"
+c8-math-ch6,ta,c8-math\ta\book.pdf,42,132,medium,"score=70, ver=False, toc='(அ) (ஆ) (இ) (ஈ) 3 24 60 36'"
+c8-math-ch7,en,c8-math\en\book.pdf,238,278,high,
+c8-math-ch7,ta,c8-math\ta\book.pdf,247,286,high,
+c8-math-ch8,en,c8-math\en\book.pdf,7,55,high,
+c8-math-ch8,ta,c8-math\ta\book.pdf,7,8,high,
+c8-math-ch9,en,c8-math\en\book.pdf,161,216,medium,"score=20, ver=True, toc='September November iv 5 GEOMETRY 155-210'"
+c8-math-ch9,ta,c8-math\ta\book.pdf,168,224,medium,"score=70, ver=False, toc='நநவம்பர் நேரம் மற்றும் வே லை iv 5 வடிவியல் 16'"
+c8-math-ch10,en,c8-math\en\book.pdf,217,237,high,
+c8-math-ch10,ta,c8-math\ta\book.pdf,225,246,medium,"score=70, ver=False, toc='சாாய்சதுரம் வரைதல் பிப்ரவரி சதுரம் வரைதல் 6 ப'"
+c8-science-ch1,en,c8-science\en\book.pdf,5,15,high,
+c8-science-ch1,ta,c8-science\ta\book.pdf,16,16,high,
+c8-science-ch2,en,c8-science\en\book.pdf,16,25,medium,"score=20, ver=True, toc='2 Force and Pressure 12 July'"
+c8-science-ch2,ta,c8-science\ta\book.pdf,17,27,high,
+c8-science-ch3,en,c8-science\en\book.pdf,26,38,high,
+c8-science-ch3,ta,c8-science\ta\book.pdf,28,40,high,
+c8-science-ch4,en,c8-science\en\book.pdf,98,107,high,
+c8-science-ch4,ta,c8-science\ta\book.pdf,100,110,high,
+c8-science-ch5,en,c8-science\en\book.pdf,39,49,high,
+c8-science-ch5,ta,c8-science\ta\book.pdf,41,51,high,
+c8-science-ch6,en,c8-science\en\book.pdf,50,63,high,
+c8-science-ch6,ta,c8-science\ta\book.pdf,52,66,high,
+c8-science-ch7,en,c8-science\en\book.pdf,108,247,medium,"score=20, ver=True, toc='10 Changes around us 104 July'"
+c8-science-ch7,ta,c8-science\ta\book.pdf,111,258,high,
+c8-science-ch8,en,c8-science\en\book.pdf,64,86,high,
+c8-science-ch8,ta,c8-science\ta\book.pdf,67,88,high,
+c8-science-ch9,en,c8-science\en\book.pdf,87,97,high,
+c8-science-ch9,ta,c8-science\ta\book.pdf,89,99,high,
+c8-science-ch10,en,c8-science\en\book.pdf,248,285,high,
+c8-science-ch10,ta,c8-science\ta\book.pdf,259,304,high,
+c8-social-ch1,en,c8-social\en\book.pdf,7,16,high,
+c8-social-ch1,ta,c8-social\ta\book.pdf,7,17,high,
+c8-social-ch2,en,c8-social\en\book.pdf,17,31,high,
+c8-social-ch2,ta,c8-social\ta\book.pdf,18,34,high,
+c8-social-ch3,en,c8-social\en\book.pdf,32,40,high,
+c8-social-ch3,ta,c8-social\ta\book.pdf,35,44,high,
+c8-social-ch4,en,c8-social\en\book.pdf,91,100,high,
+c8-social-ch4,ta,c8-social\ta\book.pdf,105,116,high,
+c8-social-ch5,en,c8-social\en\book.pdf,41,52,high,
+c8-social-ch5,ta,c8-social\ta\book.pdf,45,58,high,
+c8-social-ch6,en,c8-social\en\book.pdf,101,173,high,
+c8-social-ch6,ta,c8-social\ta\book.pdf,117,204,high,
+c8-social-ch7,en,c8-social\en\book.pdf,174,231,high,
+c8-social-ch7,ta,c8-social\ta\book.pdf,205,275,high,
+c8-social-ch8,en,c8-social\en\book.pdf,53,90,medium,"score=20, ver=True, toc='5 Development of Education in India 47 Octobe'"
+c8-social-ch8,ta,c8-social\ta\book.pdf,59,104,high,
+c8-social-ch9,en,c8-social\en\book.pdf,232,256,high,
+c8-social-ch9,ta,c8-social\ta\book.pdf,276,304,high,
+c8-tamil-ch1,ta,c8-tamil\ta\book.pdf,11,32,high,இயல் 1 மொழி - தமிழ்மொழி வாழ்த்து (பக்.1)
+c8-tamil-ch2,ta,c8-tamil\ta\book.pdf,33,56,medium,இயல் 2 இயற்கை (பக்.23)
+c8-tamil-ch3,ta,c8-tamil\ta\book.pdf,165,167,high,
+c8-tamil-ch4,ta,c8-tamil\ta\book.pdf,62,84,medium,"score=40, ver=True, toc='ஆகஸ்ட், கல்வி கரையிலல பல்துறைக் கல்வி 52'"
+c8-tamil-ch5,ta,c8-tamil\ta\book.pdf,85,100,medium,"score=40, ver=False, toc='கைவினைக் கலைகள் அக்டோபர் தமிழர் இசைக்கருவிகள்'"
+c8-tamil-ch6,ta,c8-tamil\ta\book.pdf,101,126,high,
+c8-tamil-ch7,ta,c8-tamil\ta\book.pdf,127,145,medium,"score=20, ver=False, toc='பாாருக்குள்்ளளே நல்்ல நாாடு பாரத ரத்் னனாா எம'"
+c8-tamil-ch8,ta,c8-tamil\ta\book.pdf,146,164,medium,"score=40, ver=True, toc='அறத்்ததாால் வருவதே இன்பம் அயோ�ோத்திதாசர் சிந்'"
+c8-tamil-ch9,ta,c8-tamil\ta\book.pdf,168,192,medium,"score=20, ver=True, toc='குன்்றறென நிமிர்ந்துநில் சட்்டமேதை அம்்பபேத்க'"
+c9-english-ch1,en,c9-english\en\book.pdf,7,33,high,
+c9-english-ch2,en,c9-english\en\book.pdf,34,55,high,
+c9-english-ch3,en,c9-english\en\book.pdf,56,93,high,
+c9-english-ch4,en,c9-english\en\book.pdf,94,122,high,
+c9-english-ch5,en,c9-english\en\book.pdf,123,157,high,
+c9-english-ch6,en,c9-english\en\book.pdf,158,182,high,
+c9-english-ch7,en,c9-english\en\book.pdf,183,205,high,
+c9-math-ch1,en,c9-math\en\book.pdf,7,46,high,
+c9-math-ch1,ta,c9-math\ta\book.pdf,7,48,high,
+c9-math-ch2,en,c9-math\en\book.pdf,47,83,high,
+c9-math-ch2,ta,c9-math\ta\book.pdf,49,128,high,
+c9-math-ch3,en,c9-math\en\book.pdf,84,143,high,
+c9-math-ch3,ta,c9-math\ta\book.pdf,129,154,medium,"score=100, ver=False, toc='ஆகஸ்ட் காாரணிப்்படுத்துதல் பபல்லுறுப்புக் கோ�'"
+c9-math-ch4,en,c9-math\en\book.pdf,144,190,high,
+c9-math-ch4,ta,c9-math\ta\book.pdf,155,202,high,
+c9-math-ch5,en,c9-math\en\book.pdf,191,227,high,
+c9-math-ch5,ta,c9-math\ta\book.pdf,203,241,high,
+c9-math-ch6,en,c9-math\en\book.pdf,228,253,high,
+c9-math-ch6,ta,c9-math\ta\book.pdf,242,267,high,
+c9-math-ch7,en,c9-math\en\book.pdf,254,271,high,
+c9-math-ch7,ta,c9-math\ta\book.pdf,268,286,high,
+c9-math-ch8,en,c9-math\en\book.pdf,272,296,high,
+c9-math-ch8,ta,c9-math\ta\book.pdf,287,312,high,
+c9-math-ch9,en,c9-math\en\book.pdf,297,310,high,
+c9-math-ch9,ta,c9-math\ta\book.pdf,313,326,high,
+c9-science-ch1,en,c9-science\en\book.pdf,5,17,high,
+c9-science-ch1,ta,c9-science\ta\book.pdf,5,5,high,
+c9-science-ch2,en,c9-science\en\book.pdf,18,29,high,
+c9-science-ch2,ta,c9-science\ta\book.pdf,18,29,medium,ta_toc='2 இயக்்கம் 14 ஜூனM'
+c9-science-ch3,en,c9-science\en\book.pdf,30,42,high,
+c9-science-ch3,ta,c9-science\ta\book.pdf,30,142,medium,ta_toc='3்ப ோய்மங்கள் 26 ஆ்கஸட'
+c9-science-ch4,en,c9-science\en\book.pdf,43,55,high,
+c9-science-ch4,ta,c9-science\ta\book.pdf,5,5,high,
+c9-science-ch5,en,c9-science\en\book.pdf,56,69,high,
+c9-science-ch5,ta,c9-science\ta\book.pdf,14,14,high,
+c9-science-ch6,en,c9-science\en\book.pdf,70,116,high,
+c9-science-ch6,ta,c9-science\ta\book.pdf,6,6,medium,"score=70, ver=False, toc='6. 7. விட்ச நிடற முடுககம் கி கிமீ/ வி2 (kgms-'"
+c9-science-ch7,en,c9-science\en\book.pdf,142,229,high,
+c9-science-ch7,ta,c9-science\ta\book.pdf,143,216,medium,ta_toc='12 தனிமங்களின் வன்கப்போடடு அடேவனை 1'
+c9-science-ch8,en,c9-science\en\book.pdf,117,141,high,
+c9-science-ch8,ta,c9-science\ta\book.pdf,14,17,medium,"score=70, ver=False, toc='10-3 மிலலி m µ பவப்பநிட்ல என்்பது பவப்பம் மற்'"
+c9-science-ch9,en,c9-science\en\book.pdf,230,293,high,
+c9-science-ch9,ta,c9-science\ta\book.pdf,217,336,medium,ta_toc='18 திசுக்்களின் அனமபபு 213 ஜூனM'
+c9-science-ch10,en,c9-science\en\book.pdf,294,312,high,
+c9-science-ch10,ta,c9-science\ta\book.pdf,7,13,medium,"score=20, ver=False, toc='10. எநதபவாரு இயற்பியல அைவின் எண் மதிபட்பயும் '"
+c9-social-ch1,en,c9-social\en\book.pdf,9,23,high,
+c9-social-ch1,ta,c9-social\ta\book.pdf,7,7,high,
+c9-social-ch2,en,c9-social\en\book.pdf,24,40,medium,"score=20, ver=True, toc='2 Ancient Civilisations 016'"
+c9-social-ch2,ta,c9-social\ta\book.pdf,23,40,high,
+c9-social-ch3,en,c9-social\en\book.pdf,41,95,high,
+c9-social-ch3,ta,c9-social\ta\book.pdf,41,75,high,
+c9-social-ch4,en,c9-social\en\book.pdf,96,164,medium,"score=20, ver=True, toc='7 State and Society in Medieval India 088'"
+c9-social-ch4,ta,c9-social\ta\book.pdf,99,175,high,
+c9-social-ch5,en,c9-social\en\book.pdf,165,187,high,
+c9-social-ch5,ta,c9-social\ta\book.pdf,176,198,high,
+c9-social-ch6,en,c9-social\en\book.pdf,188,209,medium,"score=20, ver=True, toc='3 Atmosphere 180 July'"
+c9-social-ch6,ta,c9-social\ta\book.pdf,199,293,high,
+c9-social-ch7,en,c9-social\en\book.pdf,210,278,high,
+c9-social-ch7,ta,c9-social\ta\book.pdf,76,98,medium,"score=70, ver=False, toc='5 செவ்வியல் உலகம் 70 ஆகஸ்ட்'"
+c9-social-ch8,en,c9-social\en\book.pdf,279,292,high,
+c9-social-ch8,ta,c9-social\ta\book.pdf,294,344,high,
+c9-social-ch9,en,c9-social\en\book.pdf,293,328,high,
+c9-social-ch9,ta,c9-social\ta\book.pdf,7,22,medium,"score=70, ver=False, toc='அலகு தலைப்பு மாாதம் எண் மனிதப் பரிணாம வளர்ச்ச'"
+c9-tamil-ch1,ta,c9-tamil\ta\book.pdf,14,37,high,
+c9-tamil-ch2,ta,c9-tamil\ta\book.pdf,38,58,medium,"score=40, ver=True, toc='உயிருக்கு வே�ர் பெெரியபுராாாணம் * 29'"
+c9-tamil-ch3,ta,c9-tamil\ta\book.pdf,59,96,high,
+c9-tamil-ch4,ta,c9-tamil\ta\book.pdf,147,162,medium,"score=100, ver=False, toc='ஜனவரி வாாாழிய நிலனே� விண்ணை�யும் சாாாடுவோ�ோம்'"
+c9-tamil-ch5,ta,c9-tamil\ta\book.pdf,97,114,high,
+c9-tamil-ch6,ta,c9-tamil\ta\book.pdf,115,138,high,
+c9-tamil-ch7,ta,c9-tamil\ta\book.pdf,139,146,medium,"score=40, ver=True, toc='இந்திய தேசிய இராாாணுவத்தில் 6 நாாாடு, சமூகம்,'"
+c9-tamil-ch8,ta,c9-tamil\ta\book.pdf,163,192,high,
+c9-tamil-ch9,ta,c9-tamil\ta\book.pdf,192,192,low,Revised 9th Tamil book has 7 இயல்கள்; old-edition Unit 9 not present
+c10-english-ch1,en,c10-english\en\book.pdf,6,33,high,
+c10-english-ch2,en,c10-english\en\book.pdf,34,63,high,
+c10-english-ch3,en,c10-english\en\book.pdf,64,97,high,
+c10-english-ch4,en,c10-english\en\book.pdf,98,129,high,
+c10-english-ch5,en,c10-english\en\book.pdf,130,165,high,
+c10-english-ch6,en,c10-english\en\book.pdf,166,192,high,
+c10-english-ch7,en,c10-english\en\book.pdf,193,224,high,
+c10-math-ch1,en,c10-math\en\book.pdf,7,41,high,
+c10-math-ch1,ta,c10-math\ta\book.pdf,7,42,high,
+c10-math-ch2,en,c10-math\en\book.pdf,42,90,high,
+c10-math-ch2,ta,c10-math\ta\book.pdf,43,91,high,
+c10-math-ch3,en,c10-math\en\book.pdf,91,166,high,
+c10-math-ch3,ta,c10-math\ta\book.pdf,92,170,high,
+c10-math-ch4,en,c10-math\en\book.pdf,167,208,high,
+c10-math-ch4,ta,c10-math\ta\book.pdf,171,215,high,
+c10-math-ch5,en,c10-math\en\book.pdf,209,244,high,
+c10-math-ch5,ta,c10-math\ta\book.pdf,216,252,high,
+c10-math-ch6,en,c10-math\en\book.pdf,245,274,high,
+c10-math-ch6,ta,c10-math\ta\book.pdf,254,282,high,
+c10-math-ch7,en,c10-math\en\book.pdf,275,306,high,
+c10-math-ch7,ta,c10-math\ta\book.pdf,283,314,high,
+c10-math-ch8,en,c10-math\en\book.pdf,307,340,high,
+c10-math-ch8,ta,c10-math\ta\book.pdf,315,354,high,
+c10-science-ch1,en,c10-science\en\book.pdf,9,23,high,
+c10-science-ch1,ta,c10-science\ta\book.pdf,10,42,high,
+c10-science-ch2,en,c10-science\en\book.pdf,24,39,high,
+c10-science-ch2,ta,c10-science\ta\book.pdf,6,9,medium,Found by TA page scan
+c10-science-ch3,en,c10-science\en\book.pdf,40,49,high,
+c10-science-ch3,ta,c10-science\ta\book.pdf,43,49,medium,Found by TA page scan
+c10-science-ch4,en,c10-science\en\book.pdf,50,66,high,
+c10-science-ch4,ta,c10-science\ta\book.pdf,50,68,low,Estimated from EN page ratio (TA text/TOC not matched)
+c10-science-ch5,en,c10-science\en\book.pdf,67,81,high,
+c10-science-ch5,ta,c10-science\ta\book.pdf,69,88,medium,Found by TA page scan
+c10-science-ch6,en,c10-science\en\book.pdf,82,98,high,
+c10-science-ch6,ta,c10-science\ta\book.pdf,89,100,medium,Found by TA page scan
+c10-science-ch7,en,c10-science\en\book.pdf,99,113,high,
+c10-science-ch7,ta,c10-science\ta\book.pdf,101,142,medium,Found by TA page scan
+c10-science-ch8,en,c10-science\en\book.pdf,114,162,high,
+c10-science-ch8,ta,c10-science\ta\book.pdf,143,159,medium,"score=40, ver=False, toc='9.்க னரசல்்கள் ஆ்கஸட 121 டவதிவினை்களின் வன்க்'"
+c10-science-ch9,en,c10-science\en\book.pdf,163,180,high,
+c10-science-ch9,ta,c10-science\ta\book.pdf,160,177,high,
+c10-science-ch10,en,c10-science\en\book.pdf,181,250,high,
+c10-science-ch10,ta,c10-science\ta\book.pdf,178,246,medium,"score=110, ver=False, toc='தாவர உள்ளனமப்பியல் மற்றும் தாவர வசயலியல் ஜூன்'"
+c10-science-ch11,en,c10-science\en\book.pdf,251,322,medium,"score=20, ver=True, toc='17 Reproduction in Plants and Animals 243 Aug'"
+c10-science-ch11,ta,c10-science\ta\book.pdf,247,323,high,
+c10-science-ch12,en,c10-science\en\book.pdf,323,341,high,
+c10-science-ch12,ta,c10-science\ta\book.pdf,324,360,high,
+c10-social-ch1,en,c10-social\en\book.pdf,7,21,high,
+c10-social-ch1,ta,c10-social\ta\book.pdf,7,23,high,
+c10-social-ch2,en,c10-social\en\book.pdf,22,58,high,
+c10-social-ch2,ta,c10-social\ta\book.pdf,24,24,high,
+c10-social-ch3,en,c10-social\en\book.pdf,59,68,high,
+c10-social-ch3,ta,c10-social\ta\book.pdf,26,73,high,
+c10-social-ch4,en,c10-social\en\book.pdf,69,94,high,
+c10-social-ch4,ta,c10-social\ta\book.pdf,74,85,medium,"score=70, ver=False, toc='58 செப்டம்பர் ஆங்கிலேய ஆட்சிக்கு எதிராாக தமிழ'"
+c10-social-ch5,en,c10-social\en\book.pdf,95,134,high,
+c10-social-ch5,ta,c10-social\ta\book.pdf,87,143,medium,"score=20, ver=True, toc='தொ�ொடக்ககால கிளர்ச்சிகள் காலனியத்துக்கு எதிரா'"
+c10-social-ch6,en,c10-social\en\book.pdf,135,149,high,
+c10-social-ch6,ta,c10-social\ta\book.pdf,144,158,high,
+c10-social-ch7,en,c10-social\en\book.pdf,150,159,high,
+c10-social-ch7,ta,c10-social\ta\book.pdf,159,168,high,
+c10-social-ch8,en,c10-social\en\book.pdf,160,244,high,
+c10-social-ch8,ta,c10-social\ta\book.pdf,169,258,high,
+c10-social-ch9,en,c10-social\en\book.pdf,245,297,high,
+c10-social-ch9,ta,c10-social\ta\book.pdf,259,314,high,
+c10-social-ch10,en,c10-social\en\book.pdf,298,344,high,
+c10-social-ch10,ta,c10-social\ta\book.pdf,315,368,medium,"score=90, ver=False, toc='பொ�ொருளியல் மொ�ொத்த உள்்நநாாட்டு உற்பத்தி (GD'"
+c10-tamil-ch1,ta,c10-tamil\ta\book.pdf,14,32,medium,"score=40, ver=True, toc='மொ�ொழி, மனிதம் பாாவாாாணர் பாாார்வைையில் தமிழ்'"
+c10-tamil-ch2,ta,c10-tamil\ta\book.pdf,33,37,medium,"score=40, ver=True, toc='13 சொ�ொல் இயற்கைை, சுற்றுச்சூழல், 2 கேேட்கிறத'"
+c10-tamil-ch3,ta,c10-tamil\ta\book.pdf,55,80,high,
+c10-tamil-ch4,ta,c10-tamil\ta\book.pdf,38,54,medium,"score=40, ver=True, toc='அறிவியல் பரிபாாடல் 28'"
+c10-tamil-ch5,ta,c10-tamil\ta\book.pdf,81,108,high,
+c10-tamil-ch6,ta,c10-tamil\ta\book.pdf,109,147,medium,"score=40, ver=True, toc='கம்பராாமாாாயணம்* 99'"
+c10-tamil-ch7,ta,c10-tamil\ta\book.pdf,148,162,medium,Found by TA page scan
+c10-tamil-ch8,ta,c10-tamil\ta\book.pdf,163,184,medium,"score=40, ver=True, toc='டிசம்பர் பெருவழி இராாமாாானுசர் - நாாாடகம் 153'"
+c10-tamil-ch9,ta,c10-tamil\ta\book.pdf,13,13,medium,"score=40, ver=True, toc='மொ�ொழி, மனிதம் பாாவாாாணர் பாாார்வைையில் தமிழ்'"
+c11-accountancy-ch1,en,c11-accountancy\en\book.pdf,9,22,high,
+c11-accountancy-ch1,ta,c11-accountancy\ta\book.pdf,9,25,high,அலகு 1 கணக்கியல் அறிமுகம் (பக்.01)
+c11-accountancy-ch2,en,c11-accountancy\en\book.pdf,23,33,high,
+c11-accountancy-ch2,ta,c11-accountancy\ta\book.pdf,26,37,high,அலகு 2 கணக்கியலின் கருத்துக் கட்டமைப்பு (பக்.18)
+c11-accountancy-ch3,en,c11-accountancy\en\book.pdf,34,71,high,
+c11-accountancy-ch3,ta,c11-accountancy\ta\book.pdf,38,78,high,அலகு 3 முதன்மைப் பதிவேடுகள் (பக்.30)
+c11-accountancy-ch4,en,c11-accountancy\en\book.pdf,72,88,high,
+c11-accountancy-ch4,ta,c11-accountancy\ta\book.pdf,79,97,high,அலகு 4 பேரேடு (பக்.71)
+c11-accountancy-ch5,en,c11-accountancy\en\book.pdf,89,106,high,
+c11-accountancy-ch5,ta,c11-accountancy\ta\book.pdf,98,117,high,அலகு 5 இருப்பாய்வு (பக்.90)
+c11-accountancy-ch6,en,c11-accountancy\en\book.pdf,107,133,high,
+c11-accountancy-ch6,ta,c11-accountancy\ta\book.pdf,118,149,high,
+c11-accountancy-ch7,en,c11-accountancy\en\book.pdf,134,158,high,
+c11-accountancy-ch7,ta,c11-accountancy\ta\book.pdf,150,174,high,
+c11-accountancy-ch8,en,c11-accountancy\en\book.pdf,159,184,high,
+c11-accountancy-ch8,ta,c11-accountancy\ta\book.pdf,175,200,high,
+c11-accountancy-ch9,en,c11-accountancy\en\book.pdf,185,209,high,
+c11-accountancy-ch9,ta,c11-accountancy\ta\book.pdf,201,225,high,
+c11-accountancy-ch10,en,c11-accountancy\en\book.pdf,210,235,high,
+c11-accountancy-ch10,ta,c11-accountancy\ta\book.pdf,226,252,high,
+c11-accountancy-ch11,en,c11-accountancy\en\book.pdf,236,246,high,
+c11-accountancy-ch11,ta,c11-accountancy\ta\book.pdf,253,263,high,
+c11-accountancy-ch12,en,c11-accountancy\en\book.pdf,247,346,high,
+c11-accountancy-ch12,ta,c11-accountancy\ta\book.pdf,264,368,high,
+c11-business-math-ch1,en,c11-business-math\en\book.pdf,7,30,high,
+c11-business-math-ch1,ta,c11-business-math\ta\book.pdf,7,31,high,
+c11-business-math-ch2,en,c11-business-math\en\book.pdf,31,56,high,
+c11-business-math-ch2,ta,c11-business-math\ta\book.pdf,32,59,high,
+c11-business-math-ch3,en,c11-business-math\en\book.pdf,57,81,high,
+c11-business-math-ch3,ta,c11-business-math\ta\book.pdf,60,86,high,
+c11-business-math-ch4,en,c11-business-math\en\book.pdf,82,101,high,
+c11-business-math-ch4,ta,c11-business-math\ta\book.pdf,87,107,high,
+c11-business-math-ch5,en,c11-business-math\en\book.pdf,102,102,high,
+c11-business-math-ch5,ta,c11-business-math\ta\book.pdf,108,108,high,
+c11-business-math-ch6,en,c11-business-math\en\book.pdf,102,166,medium,"score=20, ver=True, toc='August 5 Differential Calculus 96-127'"
+c11-business-math-ch6,ta,c11-business-math\ta\book.pdf,108,176,high,
+c11-business-math-ch7,en,c11-business-math\en\book.pdf,167,183,high,
+c11-business-math-ch7,ta,c11-business-math\ta\book.pdf,177,195,high,
+c11-business-math-ch8,en,c11-business-math\en\book.pdf,184,215,high,
+c11-business-math-ch8,ta,c11-business-math\ta\book.pdf,196,231,high,
+c11-business-math-ch9,en,c11-business-math\en\book.pdf,216,241,high,
+c11-business-math-ch9,ta,c11-business-math\ta\book.pdf,232,259,high,
+c11-business-math-ch10,en,c11-business-math\en\book.pdf,242,262,high,
+c11-business-math-ch10,ta,c11-business-math\ta\book.pdf,260,282,high,
+c11-chemistry-ch1,en,c11-chemistry\en\volume-1.pdf,11,47,high,
+c11-chemistry-ch1,ta,c11-chemistry\ta\volume-1.pdf,11,82,high,
+c11-chemistry-ch2,en,c11-chemistry\en\volume-1.pdf,48,77,high,
+c11-chemistry-ch2,ta,c11-chemistry\ta\volume-1.pdf,82,82,high,
+c11-chemistry-ch3,en,c11-chemistry\en\volume-1.pdf,78,109,high,
+c11-chemistry-ch3,ta,c11-chemistry\ta\volume-1.pdf,83,119,high,
+c11-chemistry-ch4,en,c11-chemistry\en\volume-1.pdf,110,134,high,
+c11-chemistry-ch4,ta,c11-chemistry\ta\volume-1.pdf,120,147,high,
+c11-chemistry-ch5,en,c11-chemistry\en\volume-1.pdf,135,167,high,
+c11-chemistry-ch5,ta,c11-chemistry\ta\volume-1.pdf,148,183,high,
+c11-chemistry-ch6,en,c11-chemistry\en\volume-1.pdf,168,195,high,
+c11-chemistry-ch6,ta,c11-chemistry\ta\volume-1.pdf,184,215,high,
+c11-chemistry-ch7,en,c11-chemistry\en\volume-1.pdf,196,304,high,
+c11-chemistry-ch7,ta,c11-chemistry\ta\volume-1.pdf,216,328,high,
+c11-chemistry-ch8,en,c11-chemistry\en\volume-2.pdf,5,33,high,
+c11-chemistry-ch8,ta,c11-chemistry\ta\volume-2.pdf,5,34,high,
+c11-chemistry-ch9,en,c11-chemistry\en\volume-2.pdf,34,70,high,
+c11-chemistry-ch9,ta,c11-chemistry\ta\volume-2.pdf,35,74,high,
+c11-chemistry-ch10,en,c11-chemistry\en\volume-2.pdf,71,113,high,
+c11-chemistry-ch10,ta,c11-chemistry\ta\volume-2.pdf,75,124,high,
+c11-chemistry-ch11,en,c11-chemistry\en\volume-2.pdf,114,164,high,
+c11-chemistry-ch11,ta,c11-chemistry\ta\volume-2.pdf,125,179,high,
+c11-chemistry-ch12,en,c11-chemistry\en\volume-2.pdf,165,181,high,
+c11-chemistry-ch12,ta,c11-chemistry\ta\volume-2.pdf,180,197,high,
+c11-chemistry-ch13,en,c11-chemistry\en\volume-2.pdf,182,228,high,
+c11-chemistry-ch13,ta,c11-chemistry\ta\volume-2.pdf,198,249,high,
+c11-chemistry-ch14,en,c11-chemistry\en\volume-2.pdf,229,262,high,
+c11-chemistry-ch14,ta,c11-chemistry\ta\volume-2.pdf,250,285,high,
+c11-chemistry-ch15,en,c11-chemistry\en\volume-2.pdf,263,284,high,
+c11-chemistry-ch15,ta,c11-chemistry\ta\volume-2.pdf,286,344,high,
+c11-commerce-ch1,en,c11-commerce\en\book.pdf,14,21,medium,Found by page-heading scan
+c11-commerce-ch1,ta,c11-commerce\ta\book.pdf,257,257,medium,"score=20, ver=True, toc='பன்னா ட்டு வணிகம் மற்றும் வரைவில க்கணம் வழிமு'"
+c11-commerce-ch2,en,c11-commerce\en\book.pdf,22,28,high,
+c11-commerce-ch2,ta,c11-commerce\ta\book.pdf,13,13,medium,"score=20, ver=True, toc='த�ொழிலின் நFோக்கக்கஙகள் த�ொழிலின் அடிப்படை க்'"
+c11-commerce-ch3,en,c11-commerce\en\book.pdf,29,34,high,
+c11-commerce-ch3,ta,c11-commerce\ta\book.pdf,29,59,high,
+c11-commerce-ch4,en,c11-commerce\en\book.pdf,35,41,medium,toc='4.02 Definition of Sole Trader 23 June'
+c11-commerce-ch4,ta,c11-commerce\ta\book.pdf,257,336,medium,"score=20, ver=True, toc='பன்னா ட்டு வணிகம் மற்றும் வரைவில க்கணம் வழிமு'"
+c11-commerce-ch5,en,c11-commerce\en\book.pdf,42,58,high,
+c11-commerce-ch5,ta,c11-commerce\ta\book.pdf,14,15,medium,"score=100, ver=False, toc='23 குறைபாடுகளும் இந்து கூட்டுக்குடும்பம் மற்ற'"
+c11-commerce-ch6,en,c11-commerce\en\book.pdf,59,71,high,
+c11-commerce-ch6,ta,c11-commerce\ta\book.pdf,60,87,high,
+c11-commerce-ch7,en,c11-commerce\en\book.pdf,72,81,high,
+c11-commerce-ch7,ta,c11-commerce\ta\book.pdf,88,88,medium,"score=20, ver=True, toc='70 குறைபாடுகளும் அரசு அமைப்புகள் 9 76 ஜூலை'"
+c11-commerce-ch8,en,c11-commerce\en\book.pdf,82,87,high,
+c11-commerce-ch8,ta,c11-commerce\ta\book.pdf,219,256,medium,"score=20, ver=True, toc='மற்றும் சுய உததவிக் குழுக்கள் நிறுவனஙகள் நிறு'"
+c11-commerce-ch9,en,c11-commerce\en\book.pdf,88,97,medium,"score=20, ver=True, toc='Government Organisation Undertaking 9 9.03 Me'"
+c11-commerce-ch9,ta,c11-commerce\ta\book.pdf,88,106,high,
+c11-commerce-ch10,en,c11-commerce\en\book.pdf,98,108,high,Found by page-heading scan
+c11-commerce-ch10,ta,c11-commerce\ta\book.pdf,107,107,high,
+c11-commerce-ch11,en,c11-commerce\en\book.pdf,109,129,high,
+c11-commerce-ch11,ta,c11-commerce\ta\book.pdf,107,126,high,
+c11-commerce-ch12,en,c11-commerce\en\book.pdf,130,138,high,
+c11-commerce-ch12,ta,c11-commerce\ta\book.pdf,127,135,high,
+c11-commerce-ch13,en,c11-commerce\en\book.pdf,139,150,high,
+c11-commerce-ch13,ta,c11-commerce\ta\book.pdf,136,218,medium,ta_toc='14.03 ெதாழிலுக்கான ப�ோக்குவரத்தின் '
+c11-commerce-ch14,en,c11-commerce\en\book.pdf,151,336,high,
+c11-commerce-ch14,ta,c11-commerce\ta\book.pdf,16,28,high,
+c11-comp-app-ch1,en,c11-comp-app\en\book.pdf,7,7,high,
+c11-comp-app-ch1,ta,c11-comp-app\ta\book.pdf,7,20,high,
+c11-comp-app-ch2,en,c11-comp-app\en\book.pdf,20,46,high,
+c11-comp-app-ch2,ta,c11-comp-app\ta\book.pdf,21,39,high,
+c11-comp-app-ch3,en,c11-comp-app\en\book.pdf,7,19,medium,"score=20, ver=True, toc='UNIT I –FUNDAMENTALS OF COMPUTER AND WORKING '"
+c11-comp-app-ch3,ta,c11-comp-app\ta\book.pdf,40,49,high,
+c11-comp-app-ch4,en,c11-comp-app\en\book.pdf,47,53,high,
+c11-comp-app-ch4,ta,c11-comp-app\ta\book.pdf,50,57,high,
+c11-comp-app-ch5,en,c11-comp-app\en\book.pdf,54,72,high,
+c11-comp-app-ch5,ta,c11-comp-app\ta\book.pdf,58,78,high,
+c11-comp-app-ch6,en,c11-comp-app\en\book.pdf,73,107,high,
+c11-comp-app-ch6,ta,c11-comp-app\ta\book.pdf,79,116,high,
+c11-comp-app-ch7,en,c11-comp-app\en\book.pdf,108,175,high,
+c11-comp-app-ch7,ta,c11-comp-app\ta\book.pdf,117,174,high,
+c11-comp-app-ch8,en,c11-comp-app\en\book.pdf,176,207,high,
+c11-comp-app-ch8,ta,c11-comp-app\ta\book.pdf,175,207,high,
+c11-comp-app-ch9,en,c11-comp-app\en\book.pdf,208,224,high,
+c11-comp-app-ch9,ta,c11-comp-app\ta\book.pdf,208,225,high,
+c11-comp-app-ch10,en,c11-comp-app\en\book.pdf,225,243,high,
+c11-comp-app-ch10,ta,c11-comp-app\ta\book.pdf,226,247,high,
+c11-comp-app-ch11,en,c11-comp-app\en\book.pdf,244,273,high,
+c11-comp-app-ch11,ta,c11-comp-app\ta\book.pdf,248,274,high,
+c11-comp-app-ch12,en,c11-comp-app\en\book.pdf,274,291,high,
+c11-comp-app-ch12,ta,c11-comp-app\ta\book.pdf,275,292,high,
+c11-comp-app-ch13,en,c11-comp-app\en\book.pdf,292,299,high,
+c11-comp-app-ch13,ta,c11-comp-app\ta\book.pdf,293,300,high,
+c11-comp-app-ch14,en,c11-comp-app\en\book.pdf,300,320,high,
+c11-comp-app-ch14,ta,c11-comp-app\ta\book.pdf,301,320,high,
+c11-comp-app-ch15,en,c11-comp-app\en\book.pdf,321,336,high,
+c11-comp-app-ch15,ta,c11-comp-app\ta\book.pdf,321,332,high,
+c11-comp-app-ch16,en,c11-comp-app\en\book.pdf,337,342,high,
+c11-comp-app-ch16,ta,c11-comp-app\ta\book.pdf,333,338,high,
+c11-comp-app-ch17,en,c11-comp-app\en\book.pdf,343,348,high,
+c11-comp-app-ch17,ta,c11-comp-app\ta\book.pdf,339,344,high,
+c11-comp-app-ch18,en,c11-comp-app\en\book.pdf,349,368,high,
+c11-comp-app-ch18,ta,c11-comp-app\ta\book.pdf,345,368,high,
+c11-comp-sci-ch1,en,c11-comp-sci\en\book.pdf,7,19,high,Chapter 1 Introduction to Computers (p.1)
+c11-comp-sci-ch1,ta,c11-comp-sci\ta\book.pdf,7,20,high,இயல் 1 கணினி அறிமுகம் (பக்.1)
+c11-comp-sci-ch2,en,c11-comp-sci\en\book.pdf,20,46,high,
+c11-comp-sci-ch2,ta,c11-comp-sci\ta\book.pdf,21,48,high,
+c11-comp-sci-ch3,en,c11-comp-sci\en\book.pdf,47,55,high,
+c11-comp-sci-ch3,ta,c11-comp-sci\ta\book.pdf,49,58,high,
+c11-comp-sci-ch4,en,c11-comp-sci\en\book.pdf,56,62,high,Chapter 4 Theoretical Concepts of Operating System (p.50)
+c11-comp-sci-ch4,ta,c11-comp-sci\ta\book.pdf,59,66,high,இயல் 4 இயக்க அமைப்பின் கோட்பாட்டு கருத்துக்கள் (பக்.53)
+c11-comp-sci-ch5,en,c11-comp-sci\en\book.pdf,63,81,high,Chapter 5 Working with Windows Operating System (p.57)
+c11-comp-sci-ch5,ta,c11-comp-sci\ta\book.pdf,67,87,high,இயல் 5 விண்டோஸ் - ல் வேலை செய்தல் (பக்.61)
+c11-comp-sci-ch6,en,c11-comp-sci\en\book.pdf,82,93,high,
+c11-comp-sci-ch6,ta,c11-comp-sci\ta\book.pdf,88,98,high,
+c11-comp-sci-ch7,en,c11-comp-sci\en\book.pdf,94,107,high,
+c11-comp-sci-ch7,ta,c11-comp-sci\ta\book.pdf,99,111,medium,"score=70, ver=False, toc='7 பிரித்தல் மற்றும் ஒருங்கிணைத்தல் 93 ஆகஸ்ட்'"
+c11-comp-sci-ch8,en,c11-comp-sci\en\book.pdf,108,120,high,
+c11-comp-sci-ch8,ta,c11-comp-sci\ta\book.pdf,112,124,high,
+c11-comp-sci-ch9,en,c11-comp-sci\en\book.pdf,121,157,high,Chapter 9 Introduction to C++ (p.115)
+c11-comp-sci-ch9,ta,c11-comp-sci\ta\book.pdf,125,160,high,
+c11-comp-sci-ch10,en,c11-comp-sci\en\book.pdf,158,185,high,
+c11-comp-sci-ch10,ta,c11-comp-sci\ta\book.pdf,161,183,high,
+c11-comp-sci-ch11,en,c11-comp-sci\en\book.pdf,186,211,medium,"score=20, ver=True, toc='11 Functions 180 October'"
+c11-comp-sci-ch11,ta,c11-comp-sci\ta\book.pdf,184,211,high,
+c11-comp-sci-ch12,en,c11-comp-sci\en\book.pdf,212,233,high,
+c11-comp-sci-ch12,ta,c11-comp-sci\ta\book.pdf,212,232,high,
+c11-comp-sci-ch13,en,c11-comp-sci\en\book.pdf,234,238,high,
+c11-comp-sci-ch13,ta,c11-comp-sci\ta\book.pdf,233,238,high,
+c11-comp-sci-ch14,en,c11-comp-sci\en\book.pdf,239,254,high,
+c11-comp-sci-ch14,ta,c11-comp-sci\ta\book.pdf,239,253,high,
+c11-comp-sci-ch15,en,c11-comp-sci\en\book.pdf,255,280,medium,"score=20, ver=True, toc='15 Polymorphism 249 November'"
+c11-comp-sci-ch15,ta,c11-comp-sci\ta\book.pdf,254,281,high,
+c11-comp-sci-ch16,en,c11-comp-sci\en\book.pdf,281,328,high,
+c11-comp-sci-ch16,ta,c11-comp-sci\ta\book.pdf,282,328,high,
+c11-economics-ch1,en,c11-economics\en\book.pdf,7,10,high,
+c11-economics-ch1,ta,c11-economics\ta\book.pdf,7,19,medium,Found by TA page scan
+c11-economics-ch2,en,c11-economics\en\book.pdf,31,59,high,
+c11-economics-ch2,ta,c11-economics\ta\book.pdf,36,69,low,Estimated from EN page ratio (TA text/TOC not matched)
+c11-economics-ch3,en,c11-economics\en\book.pdf,60,85,high,
+c11-economics-ch3,ta,c11-economics\ta\book.pdf,70,100,low,Estimated from EN page ratio (TA text/TOC not matched)
+c11-economics-ch4,en,c11-economics\en\book.pdf,86,126,high,
+c11-economics-ch4,ta,c11-economics\ta\book.pdf,101,147,medium,ta_toc='இயல் 4 செலவு மற்றும் வருவாய் பற்றிய'
+c11-economics-ch5,en,c11-economics\en\book.pdf,11,13,medium,"score=120, ver=False, toc='Chapter �����5 Market Structure and Pricing'"
+c11-economics-ch5,ta,c11-economics\ta\book.pdf,25,35,medium,Found by TA page scan
+c11-economics-ch6,en,c11-economics\en\book.pdf,127,148,medium,"score=20, ver=True, toc='Chapter �����6 Distribution Analysis 121 Aug'"
+c11-economics-ch6,ta,c11-economics\ta\book.pdf,148,173,medium,ta_toc='இயல் 6 பகிர்வு பற்றிய ஆய்வு 142 ஆகக'
+c11-economics-ch7,en,c11-economics\en\book.pdf,149,194,high,
+c11-economics-ch7,ta,c11-economics\ta\book.pdf,174,174,medium,ta_toc='இயல் 7 இந்தியப் பொHொருளாதாரம் 168 ஆ'
+c11-economics-ch8,en,c11-economics\en\book.pdf,14,16,medium,"score=60, ver=False, toc='Chapter ����� 8 Indian Economy Before and'"
+c11-economics-ch8,ta,c11-economics\ta\book.pdf,174,229,medium,ta_toc='இயல் 7 இந்தியப் பொHொருளாதாரம் 168 ஆ'
+c11-economics-ch9,en,c11-economics\en\book.pdf,195,210,high,
+c11-economics-ch9,ta,c11-economics\ta\book.pdf,230,247,medium,ta_toc='இயல் 9 இந்தியாவின் மேம்்பபாடு அனுபவ'
+c11-economics-ch10,en,c11-economics\en\book.pdf,211,253,high,
+c11-economics-ch10,ta,c11-economics\ta\book.pdf,248,298,medium,Found by TA page scan
+c11-economics-ch11,en,c11-economics\en\book.pdf,17,30,high,
+c11-economics-ch11,ta,c11-economics\ta\book.pdf,20,24,low,Estimated from EN page ratio (TA text/TOC not matched)
+c11-economics-ch12,en,c11-economics\en\book.pdf,254,288,high,
+c11-economics-ch12,ta,c11-economics\ta\book.pdf,299,336,medium,ta_toc='இயல் 12 பொHொருளியலுக்்ககான ககணித மு'
+c11-english-ch1,en,c11-english\en\book.pdf,7,7,high,
+c11-english-ch2,en,c11-english\en\book.pdf,26,32,high,
+c11-english-ch3,en,c11-english\en\book.pdf,33,58,high,
+c11-english-ch4,en,c11-english\en\book.pdf,8,9,medium,"score=40, ver=False, toc='Unit 2- The Queen of Boxing is an E.V. Lucas,'"
+c11-english-ch5,en,c11-english\en\book.pdf,59,63,high,
+c11-english-ch6,en,c11-english\en\book.pdf,64,90,high,
+c11-english-ch7,en,c11-english\en\book.pdf,7,7,medium,"score=40, ver=False, toc='what they have gained from it. The Unit 1 –Th'"
+c11-english-ch8,en,c11-english\en\book.pdf,91,95,high,
+c11-english-ch9,en,c11-english\en\book.pdf,96,131,high,
+c11-english-ch10,en,c11-english\en\book.pdf,10,10,medium,"score=40, ver=False, toc='friend and his professional loyalty. Bryson, '"
+c11-english-ch11,en,c11-english\en\book.pdf,132,137,high,
+c11-english-ch12,en,c11-english\en\book.pdf,138,161,medium,"score=20, ver=True, toc='Supplementary With the Photographer 132'"
+c11-english-ch13,en,c11-english\en\book.pdf,11,11,medium,"score=40, ver=False, toc='Unit 5- The Convocation Address'"
+c11-english-ch14,en,c11-english\en\book.pdf,162,165,high,
+c11-english-ch15,en,c11-english\en\book.pdf,166,188,medium,"score=20, ver=True, toc='Supplementary The Singing Lesson 160'"
+c11-english-ch16,en,c11-english\en\book.pdf,12,25,medium,"score=40, ver=False, toc='high humour in the reaction of O.Henry deline'"
+c11-english-ch17,en,c11-english\en\book.pdf,189,195,high,
+c11-english-ch18,en,c11-english\en\book.pdf,196,216,high,
+c11-math-ch1,en,c11-math\en\volume-1.pdf,9,59,high,
+c11-math-ch1,ta,c11-math\ta\volume-1.pdf,11,11,high,
+c11-math-ch2,en,c11-math\en\volume-1.pdf,60,94,high,
+c11-math-ch2,ta,c11-math\ta\volume-1.pdf,119,164,medium,ta_toc='3.2 அடிப்்படை முடிவுகளின் மீள் பார்'
+c11-math-ch3,en,c11-math\en\volume-1.pdf,95,162,high,
+c11-math-ch3,ta,c11-math\ta\volume-1.pdf,165,294,medium,ta_toc='3.6 முக்கோணவியல் சமன்பாடுகள் 157'
+c11-math-ch4,en,c11-math\en\volume-1.pdf,163,209,high,
+c11-math-ch4,ta,c11-math\ta\volume-1.pdf,10,10,medium,"score=20, ver=True, toc='வரையறுக்கப்்பட்ட ஒரு தொEொகுப்பு ஆகும். மற்றும'"
+c11-math-ch5,en,c11-math\en\volume-1.pdf,210,244,high,
+c11-math-ch5,ta,c11-math\ta\volume-1.pdf,11,118,medium,"score=20, ver=False, toc='வரையறுக்கப்்பட்ட ஒரு தொEொகுப்பு ஆகும். மற்றும'"
+c11-math-ch6,en,c11-math\en\volume-1.pdf,245,297,high,
+c11-math-ch6,ta,c11-math\ta\volume-1.pdf,295,368,medium,Found by TA page scan
+c11-math-ch7,en,c11-math\en\volume-2.pdf,5,50,high,
+c11-math-ch7,ta,c11-math\ta\volume-2.pdf,5,5,medium,Found by TA page scan
+c11-math-ch8,en,c11-math\en\volume-2.pdf,51,89,high,
+c11-math-ch8,ta,c11-math\ta\volume-2.pdf,58,158,medium,ta_toc='8.4 வெக்்டர்களின் மீதான இயற்கணிதம் '
+c11-math-ch9,en,c11-math\en\volume-2.pdf,90,90,high,
+c11-math-ch9,ta,c11-math\ta\volume-2.pdf,57,57,medium,ta_toc='8.3 வெக்்டரைக் குறிப்பிடும் முறை மற'
+c11-math-ch10,en,c11-math\en\volume-2.pdf,90,185,high,
+c11-math-ch10,ta,c11-math\ta\volume-2.pdf,159,197,medium,ta_toc='10.3 வகைமை மற்றும் தொ�ொடடர்ச்சி 155'
+c11-math-ch11,en,c11-math\en\volume-2.pdf,186,235,high,
+c11-math-ch11,ta,c11-math\ta\volume-2.pdf,198,304,medium,Found by TA page scan
+c11-math-ch12,en,c11-math\en\volume-2.pdf,236,274,high,
+c11-math-ch12,ta,c11-math\ta\volume-2.pdf,5,56,medium,ta_toc='7.1 அறிமுகம் 1'
+c11-physics-ch1,en,c11-physics\en\volume-1.pdf,9,48,high,
+c11-physics-ch1,ta,c11-physics\ta\volume-1.pdf,9,49,medium,"score=40, ver=True, toc='இல் விவரிக்கப்பட்டுள்ளன. இயற்பியல் அளவுகளை (ந'"
+c11-physics-ch2,en,c11-physics\en\volume-1.pdf,49,112,high,
+c11-physics-ch2,ta,c11-physics\ta\volume-1.pdf,50,113,high,
+c11-physics-ch3,en,c11-physics\en\volume-1.pdf,113,174,high,
+c11-physics-ch3,ta,c11-physics\ta\volume-1.pdf,114,176,high,
+c11-physics-ch4,en,c11-physics\en\volume-1.pdf,175,215,high,
+c11-physics-ch4,ta,c11-physics\ta\volume-1.pdf,177,216,high,
+c11-physics-ch5,en,c11-physics\en\volume-1.pdf,216,307,high,
+c11-physics-ch5,ta,c11-physics\ta\volume-1.pdf,217,320,high,
+c11-physics-ch6,en,c11-physics\en\volume-2.pdf,9,56,high,
+c11-physics-ch6,ta,c11-physics\ta\volume-2.pdf,9,9,high,
+c11-physics-ch7,en,c11-physics\en\volume-2.pdf,57,102,high,
+c11-physics-ch7,ta,c11-physics\ta\volume-2.pdf,10,103,medium,"score=20, ver=False, toc='4 ஃ விசையின் எண் மதிப்பு ஈர்ப்பியல் விசையின் '"
+c11-physics-ch8,en,c11-physics\en\volume-2.pdf,103,171,high,
+c11-physics-ch8,ta,c11-physics\ta\volume-2.pdf,104,176,medium,Found by TA page scan
+c11-physics-ch9,en,c11-physics\en\volume-2.pdf,172,195,high,
+c11-physics-ch9,ta,c11-physics\ta\volume-2.pdf,177,203,medium,Found by TA page scan
+c11-physics-ch10,en,c11-physics\en\volume-2.pdf,196,231,high,
+c11-physics-ch10,ta,c11-physics\ta\volume-2.pdf,204,238,medium,Found by TA page scan
+c11-physics-ch11,en,c11-physics\en\volume-2.pdf,232,321,high,
+c11-physics-ch11,ta,c11-physics\ta\volume-2.pdf,239,336,medium,Found by TA page scan
+c11-tamil-ch1,ta,c11-tamil\ta\book.pdf,13,13,high,
+c11-tamil-ch2,ta,c11-tamil\ta\book.pdf,33,39,high,
+c11-tamil-ch3,ta,c11-tamil\ta\book.pdf,74,91,medium,"score=40, ver=True, toc='காாவடிச்சிந்து 62'"
+c11-tamil-ch4,ta,c11-tamil\ta\book.pdf,91,121,high,
+c11-tamil-ch5,ta,c11-tamil\ta\book.pdf,121,145,high,
+c11-tamil-ch6,ta,c11-tamil\ta\book.pdf,13,33,high,
+c11-tamil-ch7,ta,c11-tamil\ta\book.pdf,145,176,high,
+c11-tamil-ch8,ta,c11-tamil\ta\book.pdf,40,73,medium,"score=40, ver=True, toc='மனோ�ோன்மணீயம் 28'"
+c12-accountancy-ch1,en,c12-accountancy\en\book.pdf,9,11,high,
+c12-accountancy-ch1,ta,c12-accountancy\ta\book.pdf,9,46,high,
+c12-accountancy-ch2,en,c12-accountancy\en\book.pdf,47,126,high,
+c12-accountancy-ch2,ta,c12-accountancy\ta\book.pdf,47,88,high,
+c12-accountancy-ch3,en,c12-accountancy\en\book.pdf,12,46,high,
+c12-accountancy-ch3,ta,c12-accountancy\ta\book.pdf,89,126,high,
+c12-accountancy-ch4,en,c12-accountancy\en\book.pdf,127,144,high,
+c12-accountancy-ch4,ta,c12-accountancy\ta\book.pdf,127,144,medium,"score=20, ver=True, toc='அடிப்படை கள் அலகு கூட்டாண் மை கணக்குகள் - நற்'"
+c12-accountancy-ch5,en,c12-accountancy\en\book.pdf,145,190,high,
+c12-accountancy-ch5,ta,c12-accountancy\ta\book.pdf,145,190,high,
+c12-accountancy-ch6,en,c12-accountancy\en\book.pdf,191,232,high,
+c12-accountancy-ch6,ta,c12-accountancy\ta\book.pdf,191,232,high,
+c12-accountancy-ch7,en,c12-accountancy\en\book.pdf,233,270,high,
+c12-accountancy-ch7,ta,c12-accountancy\ta\book.pdf,233,270,high,
+c12-accountancy-ch8,en,c12-accountancy\en\book.pdf,271,300,high,
+c12-accountancy-ch8,ta,c12-accountancy\ta\book.pdf,271,300,high,
+c12-accountancy-ch9,en,c12-accountancy\en\book.pdf,301,334,high,
+c12-accountancy-ch9,ta,c12-accountancy\ta\book.pdf,301,334,high,
+c12-accountancy-ch10,en,c12-accountancy\en\book.pdf,335,365,high,
+c12-accountancy-ch10,ta,c12-accountancy\ta\book.pdf,335,368,high,
+c12-business-math-ch1,en,c12-business-math\en\book.pdf,7,31,high,
+c12-business-math-ch1,ta,c12-business-math\ta\book.pdf,7,32,high,
+c12-business-math-ch2,en,c12-business-math\en\book.pdf,32,65,high,
+c12-business-math-ch2,ta,c12-business-math\ta\book.pdf,33,68,high,
+c12-business-math-ch3,en,c12-business-math\en\book.pdf,66,85,high,
+c12-business-math-ch3,ta,c12-business-math\ta\book.pdf,69,89,high,
+c12-business-math-ch4,en,c12-business-math\en\book.pdf,86,109,high,
+c12-business-math-ch4,ta,c12-business-math\ta\book.pdf,90,113,high,
+c12-business-math-ch5,en,c12-business-math\en\book.pdf,110,129,high,
+c12-business-math-ch5,ta,c12-business-math\ta\book.pdf,115,133,high,
+c12-business-math-ch6,en,c12-business-math\en\book.pdf,130,154,high,
+c12-business-math-ch6,ta,c12-business-math\ta\book.pdf,134,160,high,
+c12-business-math-ch7,en,c12-business-math\en\book.pdf,155,180,high,
+c12-business-math-ch7,ta,c12-business-math\ta\book.pdf,161,188,high,
+c12-business-math-ch8,en,c12-business-math\en\book.pdf,181,205,high,
+c12-business-math-ch8,ta,c12-business-math\ta\book.pdf,189,216,high,
+c12-business-math-ch9,en,c12-business-math\en\book.pdf,206,243,high,
+c12-business-math-ch9,ta,c12-business-math\ta\book.pdf,217,254,high,
+c12-business-math-ch10,en,c12-business-math\en\book.pdf,244,270,high,
+c12-business-math-ch10,ta,c12-business-math\ta\book.pdf,255,282,high,
+c12-chemistry-ch1,en,c12-chemistry\en\volume-1.pdf,11,35,high,
+c12-chemistry-ch1,ta,c12-chemistry\ta\volume-1.pdf,38,38,high,
+c12-chemistry-ch2,en,c12-chemistry\en\volume-1.pdf,36,36,high,
+c12-chemistry-ch2,ta,c12-chemistry\ta\volume-1.pdf,39,39,high,
+c12-chemistry-ch3,en,c12-chemistry\en\volume-1.pdf,36,109,high,
+c12-chemistry-ch3,ta,c12-chemistry\ta\volume-1.pdf,39,120,high,
+c12-chemistry-ch4,en,c12-chemistry\en\volume-1.pdf,110,139,high,
+c12-chemistry-ch4,ta,c12-chemistry\ta\volume-1.pdf,121,155,high,
+c12-chemistry-ch5,en,c12-chemistry\en\volume-1.pdf,140,185,high,
+c12-chemistry-ch5,ta,c12-chemistry\ta\volume-1.pdf,156,204,high,
+c12-chemistry-ch6,en,c12-chemistry\en\volume-1.pdf,186,213,high,
+c12-chemistry-ch6,ta,c12-chemistry\ta\volume-1.pdf,205,236,high,
+c12-chemistry-ch7,en,c12-chemistry\en\volume-1.pdf,214,243,high,
+c12-chemistry-ch7,ta,c12-chemistry\ta\volume-1.pdf,237,270,high,
+c12-chemistry-ch8,en,c12-chemistry\en\volume-2.pdf,5,36,high,
+c12-chemistry-ch8,ta,c12-chemistry\ta\volume-2.pdf,5,38,high,
+c12-chemistry-ch9,en,c12-chemistry\en\volume-2.pdf,37,72,high,
+c12-chemistry-ch9,ta,c12-chemistry\ta\volume-2.pdf,39,76,high,
+c12-chemistry-ch10,en,c12-chemistry\en\volume-2.pdf,73,107,high,
+c12-chemistry-ch10,ta,c12-chemistry\ta\volume-2.pdf,77,113,high,
+c12-chemistry-ch11,en,c12-chemistry\en\volume-2.pdf,108,148,high,
+c12-chemistry-ch11,ta,c12-chemistry\ta\volume-2.pdf,114,155,high,
+c12-chemistry-ch12,en,c12-chemistry\en\volume-2.pdf,149,199,high,
+c12-chemistry-ch12,ta,c12-chemistry\ta\volume-2.pdf,156,208,high,
+c12-chemistry-ch13,en,c12-chemistry\en\volume-2.pdf,200,240,high,
+c12-chemistry-ch13,ta,c12-chemistry\ta\volume-2.pdf,209,249,high,
+c12-chemistry-ch14,en,c12-chemistry\en\volume-2.pdf,241,275,high,
+c12-chemistry-ch14,ta,c12-chemistry\ta\volume-2.pdf,250,288,high,
+c12-chemistry-ch15,en,c12-chemistry\en\volume-2.pdf,276,300,high,
+c12-chemistry-ch15,ta,c12-chemistry\ta\volume-2.pdf,289,344,high,
+c12-commerce-ch1,en,c12-commerce\en\book.pdf,23,23,high,
+c12-commerce-ch1,ta,c12-commerce\ta\book.pdf,24,24,high,
+c12-commerce-ch2,en,c12-commerce\en\book.pdf,23,27,high,
+c12-commerce-ch2,ta,c12-commerce\ta\book.pdf,25,29,high,
+c12-commerce-ch3,en,c12-commerce\en\book.pdf,28,46,high,
+c12-commerce-ch3,ta,c12-commerce\ta\book.pdf,30,40,medium,"score=70, ver=False, toc='செயல்முறைகள் மேலாாண்் மமை வரைவிலக்்கணண ம் 3 1'"
+c12-commerce-ch4,en,c12-commerce\en\book.pdf,112,127,medium,toc='13.03. Classification of Markets 100'
+c12-commerce-ch4,ta,c12-commerce\ta\book.pdf,112,120,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-commerce-ch5,en,c12-commerce\en\book.pdf,47,47,medium,toc='6.04 Participants in Money Market 35'
+c12-commerce-ch5,ta,c12-commerce\ta\book.pdf,41,47,high,
+c12-commerce-ch6,en,c12-commerce\en\book.pdf,47,47,high,
+c12-commerce-ch6,ta,c12-commerce\ta\book.pdf,48,56,high,
+c12-commerce-ch7,en,c12-commerce\en\book.pdf,56,56,high,
+c12-commerce-ch7,ta,c12-commerce\ta\book.pdf,57,71,high,
+c12-commerce-ch8,en,c12-commerce\en\book.pdf,57,85,medium,"score=20, ver=True, toc='6 July VII STOCK EXCHANGE 7 7.04 Benefits and'"
+c12-commerce-ch8,ta,c12-commerce\ta\book.pdf,72,72,high,
+c12-commerce-ch9,en,c12-commerce\en\book.pdf,91,91,high,
+c12-commerce-ch9,ta,c12-commerce\ta\book.pdf,91,91,high,
+c12-commerce-ch10,en,c12-commerce\en\book.pdf,86,90,high,
+c12-commerce-ch10,ta,c12-commerce\ta\book.pdf,87,90,high,
+c12-commerce-ch11,en,c12-commerce\en\book.pdf,91,100,high,
+c12-commerce-ch11,ta,c12-commerce\ta\book.pdf,92,101,high,
+c12-commerce-ch12,en,c12-commerce\en\book.pdf,101,111,high,
+c12-commerce-ch12,ta,c12-commerce\ta\book.pdf,102,111,high,
+c12-commerce-ch13,en,c12-commerce\en\book.pdf,47,55,medium,toc='6.04 Participants in Money Market 35'
+c12-commerce-ch13,ta,c12-commerce\ta\book.pdf,72,86,medium,"score=20, ver=True, toc='நிதிச் சந்்த தை -II பரிமாாற்றத்திற்்ககான வே ற'"
+c12-commerce-ch14,en,c12-commerce\en\book.pdf,128,128,high,
+c12-commerce-ch14,ta,c12-commerce\ta\book.pdf,121,127,medium,"score=40, ver=True, toc='வரைஇலக்்கணண ம் சந்்ததையிடுகை மற்றும் சந்்ததைய'"
+c12-commerce-ch15,en,c12-commerce\en\book.pdf,128,136,medium,toc='15.07 Services Marketing 116'
+c12-commerce-ch15,ta,c12-commerce\ta\book.pdf,128,128,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-commerce-ch16,en,c12-commerce\en\book.pdf,137,288,high,
+c12-commerce-ch16,ta,c12-commerce\ta\book.pdf,129,288,high,
+c12-comp-app-ch1,en,c12-comp-app\en\book.pdf,11,22,high,
+c12-comp-app-ch1,ta,c12-comp-app\ta\book.pdf,132,132,medium,"score=20, ver=False, toc='PHP செயற்கூறுகள் மற்றும் அணிகள். . . . . . . '"
+c12-comp-app-ch2,en,c12-comp-app\en\book.pdf,23,62,high,
+c12-comp-app-ch2,ta,c12-comp-app\ta\book.pdf,28,71,medium,"score=100, ver=False, toc='அடோ�ோப் பேஜ்மேக்கர் - ஓர் அறிமுகம். . . . . .'"
+c12-comp-app-ch3,en,c12-comp-app\en\book.pdf,63,89,high,
+c12-comp-app-ch3,ta,c12-comp-app\ta\book.pdf,72,72,high,
+c12-comp-app-ch4,en,c12-comp-app\en\book.pdf,90,90,medium,toc='CHAPTER 04  PHP: Hypertext Preprocessor '
+c12-comp-app-ch4,ta,c12-comp-app\ta\book.pdf,104,104,medium,"score=40, ver=True, toc='மீவுரை முன்செயலி (PHP) - ஓர் அறிமுகம். . . . '"
+c12-comp-app-ch5,en,c12-comp-app\en\book.pdf,90,90,medium,toc='CHAPTER 04  PHP: Hypertext Preprocessor '
+c12-comp-app-ch5,ta,c12-comp-app\ta\book.pdf,131,131,high,
+c12-comp-app-ch6,en,c12-comp-app\en\book.pdf,114,137,high,
+c12-comp-app-ch6,ta,c12-comp-app\ta\book.pdf,132,148,high,
+c12-comp-app-ch7,en,c12-comp-app\en\book.pdf,90,113,medium,toc='CHAPTER 04  PHP: Hypertext Preprocessor '
+c12-comp-app-ch7,ta,c12-comp-app\ta\book.pdf,104,130,medium,"score=20, ver=True, toc='மீவுரை முன்செயலி (PHP) - ஓர் அறிமுகம். . . . '"
+c12-comp-app-ch8,en,c12-comp-app\en\book.pdf,9,10,medium,"score=20, ver=False, toc='file formats available, the most common forma'"
+c12-comp-app-ch8,ta,c12-comp-app\ta\book.pdf,149,163,high,
+c12-comp-app-ch9,en,c12-comp-app\en\book.pdf,138,144,high,
+c12-comp-app-ch9,ta,c12-comp-app\ta\book.pdf,131,131,medium,"score=40, ver=True, toc='PHP செயற்கூறுகள் மற்றும் அணிகள். . . . . . . '"
+c12-comp-app-ch10,en,c12-comp-app\en\book.pdf,145,167,high,
+c12-comp-app-ch10,ta,c12-comp-app\ta\book.pdf,164,174,medium,"score=40, ver=True, toc='கணினி வலையமைப்பு ஓர் அறிமுகம். . . . . . . . '"
+c12-comp-app-ch11,en,c12-comp-app\en\book.pdf,262,262,medium,"score=20, ver=False, toc='much data, in bits is used to determine Figur'"
+c12-comp-app-ch11,ta,c12-comp-app\ta\book.pdf,175,175,medium,"score=40, ver=True, toc='எண். எண். 11  பாடடம் வலையமைப்பு எடுத்துக்்ககா'"
+c12-comp-app-ch12,en,c12-comp-app\en\book.pdf,168,181,high,
+c12-comp-app-ch12,ta,c12-comp-app\ta\book.pdf,72,103,medium,"score=20, ver=True, toc='03  பாடடம் ததரவுததள மேலாாண்் மமை அமைப்பு – ஓர'"
+c12-comp-app-ch13,en,c12-comp-app\en\book.pdf,182,195,high,
+c12-comp-app-ch13,ta,c12-comp-app\ta\book.pdf,202,219,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-comp-app-ch14,en,c12-comp-app\en\book.pdf,196,203,high,
+c12-comp-app-ch14,ta,c12-comp-app\ta\book.pdf,220,227,medium,"score=20, ver=True, toc='14  அக்டோ பர்/ பாடடம் திறந்்த மூல கருத்துருக்'"
+c12-comp-app-ch15,en,c12-comp-app\en\book.pdf,204,204,high,
+c12-comp-app-ch15,ta,c12-comp-app\ta\book.pdf,228,270,medium,"score=20, ver=True, toc='மின்-வணிகம். . . . . . . . . . . . . . . . . '"
+c12-comp-app-ch16,en,c12-comp-app\en\book.pdf,225,261,high,
+c12-comp-app-ch16,ta,c12-comp-app\ta\book.pdf,175,201,medium,"score=20, ver=True, toc='எண். எண். 11  பாடடம் வலையமைப்பு எடுத்துக்்ககா'"
+c12-comp-app-ch17,en,c12-comp-app\en\book.pdf,204,224,medium,"score=20, ver=True, toc='November CHAPTER 15  E-Commerce .............'"
+c12-comp-app-ch17,ta,c12-comp-app\ta\book.pdf,271,283,medium,"score=20, ver=True, toc='17  பாடடம் மின்-வணிக பாாதுகாாப்பு அமைப்புகள்.'"
+c12-comp-app-ch18,en,c12-comp-app\en\book.pdf,262,296,medium,"score=20, ver=False, toc='much data, in bits is used to determine Figur'"
+c12-comp-app-ch18,ta,c12-comp-app\ta\book.pdf,284,328,medium,Found by TA page scan
+c12-comp-sci-ch1,en,c12-comp-sci\en\book.pdf,7,16,high,
+c12-comp-sci-ch1,ta,c12-comp-sci\ta\book.pdf,7,17,high,
+c12-comp-sci-ch2,en,c12-comp-sci\en\book.pdf,17,26,high,
+c12-comp-sci-ch2,ta,c12-comp-sci\ta\book.pdf,18,27,high,
+c12-comp-sci-ch3,en,c12-comp-sci\en\book.pdf,27,36,high,
+c12-comp-sci-ch3,ta,c12-comp-sci\ta\book.pdf,28,28,high,
+c12-comp-sci-ch4,en,c12-comp-sci\en\book.pdf,37,52,high,
+c12-comp-sci-ch4,ta,c12-comp-sci\ta\book.pdf,28,54,medium,"score=20, ver=False, toc='சிக்கலை த் வரையெல்லை ஜூன் தீர்க்கும் உத்திகள்'"
+c12-comp-sci-ch5,en,c12-comp-sci\en\book.pdf,53,72,high,
+c12-comp-sci-ch5,ta,c12-comp-sci\ta\book.pdf,55,76,high,
+c12-comp-sci-ch6,en,c12-comp-sci\en\book.pdf,73,94,high,
+c12-comp-sci-ch6,ta,c12-comp-sci\ta\book.pdf,77,98,high,
+c12-comp-sci-ch7,en,c12-comp-sci\en\book.pdf,95,119,high,
+c12-comp-sci-ch7,ta,c12-comp-sci\ta\book.pdf,99,123,high,
+c12-comp-sci-ch8,en,c12-comp-sci\en\book.pdf,120,137,high,
+c12-comp-sci-ch8,ta,c12-comp-sci\ta\book.pdf,124,179,high,
+c12-comp-sci-ch9,en,c12-comp-sci\en\book.pdf,138,175,high,
+c12-comp-sci-ch9,ta,c12-comp-sci\ta\book.pdf,6,6,high,
+c12-comp-sci-ch10,en,c12-comp-sci\en\book.pdf,176,187,high,
+c12-comp-sci-ch10,ta,c12-comp-sci\ta\book.pdf,180,187,high,
+c12-comp-sci-ch11,en,c12-comp-sci\en\book.pdf,188,203,high,
+c12-comp-sci-ch11,ta,c12-comp-sci\ta\book.pdf,188,208,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-comp-sci-ch12,en,c12-comp-sci\en\book.pdf,204,229,high,
+c12-comp-sci-ch12,ta,c12-comp-sci\ta\book.pdf,209,236,high,
+c12-comp-sci-ch13,en,c12-comp-sci\en\book.pdf,230,264,high,
+c12-comp-sci-ch13,ta,c12-comp-sci\ta\book.pdf,237,271,high,
+c12-comp-sci-ch14,en,c12-comp-sci\en\book.pdf,265,283,high,
+c12-comp-sci-ch14,ta,c12-comp-sci\ta\book.pdf,272,290,medium,"score=20, ver=True, toc='பைத்தா்தானில் C++ நிரல்களை ததருவித்தல் அக்டோப'"
+c12-comp-sci-ch15,en,c12-comp-sci\en\book.pdf,284,312,high,
+c12-comp-sci-ch15,ta,c12-comp-sci\ta\book.pdf,291,319,high,
+c12-comp-sci-ch16,en,c12-comp-sci\en\book.pdf,313,326,high,
+c12-comp-sci-ch16,ta,c12-comp-sci\ta\book.pdf,320,360,high,
+c12-economics-ch1,en,c12-economics\en\book.pdf,7,24,high,
+c12-economics-ch1,ta,c12-economics\ta\book.pdf,7,7,medium,"score=20, ver=True, toc='பக்்க இயல் பாடப்பொருள் மாதம் எண் 1 பேரியல் பொ'"
+c12-economics-ch2,en,c12-economics\en\book.pdf,25,42,high,
+c12-economics-ch2,ta,c12-economics\ta\book.pdf,28,67,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-economics-ch3,en,c12-economics\en\book.pdf,43,57,high,
+c12-economics-ch3,ta,c12-economics\ta\book.pdf,8,16,medium,"score=20, ver=False, toc='பகுதிகளாவன: வேலைவாய்ப்பு, நாட்டு காணவும், சரி'"
+c12-economics-ch4,en,c12-economics\en\book.pdf,58,81,high,
+c12-economics-ch4,ta,c12-economics\ta\book.pdf,68,93,medium,Found by TA page scan
+c12-economics-ch5,en,c12-economics\en\book.pdf,82,100,high,
+c12-economics-ch5,ta,c12-economics\ta\book.pdf,94,116,high,
+c12-economics-ch6,en,c12-economics\en\book.pdf,101,130,high,
+c12-economics-ch6,ta,c12-economics\ta\book.pdf,117,153,medium,Found by TA page scan
+c12-economics-ch7,en,c12-economics\en\book.pdf,131,159,high,
+c12-economics-ch7,ta,c12-economics\ta\book.pdf,154,191,medium,Found by TA page scan
+c12-economics-ch8,en,c12-economics\en\book.pdf,160,181,high,
+c12-economics-ch8,ta,c12-economics\ta\book.pdf,192,206,medium,Found by TA page scan
+c12-economics-ch9,en,c12-economics\en\book.pdf,182,217,high,
+c12-economics-ch9,ta,c12-economics\ta\book.pdf,207,304,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-economics-ch10,en,c12-economics\en\book.pdf,218,242,high,
+c12-economics-ch10,ta,c12-economics\ta\book.pdf,17,17,medium,"score=100, ver=False, toc='10 சுற்றுச்சூழல் பொHொருளியல் அக்டோபர் 274 11 '"
+c12-economics-ch11,en,c12-economics\en\book.pdf,243,262,high,
+c12-economics-ch11,ta,c12-economics\ta\book.pdf,17,27,medium,"score=20, ver=True, toc='10 சுற்றுச்சூழல் பொHொருளியல் அக்டோபர் 274 11 '"
+c12-economics-ch12,en,c12-economics\en\book.pdf,263,296,high,Found by page-heading scan
+c12-economics-ch12,ta,c12-economics\ta\book.pdf,305,336,medium,"score=20, ver=True, toc='புள்ளியியல் முறைககளும் பொHொருளாதார 12 299 நவம'"
+c12-english-ch1,en,c12-english\en\book.pdf,7,24,high,
+c12-english-ch2,en,c12-english\en\book.pdf,25,29,medium,"score=20, ver=True, toc='Poem The Castle 19 June'"
+c12-english-ch3,en,c12-english\en\book.pdf,30,39,high,
+c12-english-ch4,en,c12-english\en\book.pdf,40,57,high,
+c12-english-ch5,en,c12-english\en\book.pdf,58,63,high,
+c12-english-ch6,en,c12-english\en\book.pdf,64,72,medium,"score=20, ver=True, toc='Supplementary Life of Pi 58'"
+c12-english-ch7,en,c12-english\en\book.pdf,73,93,high,
+c12-english-ch8,en,c12-english\en\book.pdf,94,100,high,
+c12-english-ch9,en,c12-english\en\book.pdf,101,116,high,
+c12-english-ch10,en,c12-english\en\book.pdf,117,132,medium,"score=20, ver=True, toc='4 Prose The Summit 111 August'"
+c12-english-ch11,en,c12-english\en\book.pdf,133,140,medium,"score=20, ver=True, toc='Poem Ulysses 127 &'"
+c12-english-ch12,en,c12-english\en\book.pdf,141,147,high,
+c12-english-ch13,en,c12-english\en\book.pdf,148,167,medium,"score=20, ver=True, toc='5 Prose The Chair 142'"
+c12-english-ch14,en,c12-english\en\book.pdf,168,174,high,
+c12-english-ch15,en,c12-english\en\book.pdf,175,183,high,
+c12-english-ch16,en,c12-english\en\book.pdf,184,195,high,
+c12-english-ch17,en,c12-english\en\book.pdf,196,201,high,
+c12-english-ch18,en,c12-english\en\book.pdf,202,230,high,
+c12-math-ch1,en,c12-math\en\volume-1.pdf,9,59,high,
+c12-math-ch1,ta,c12-math\ta\volume-1.pdf,9,65,high,
+c12-math-ch2,en,c12-math\en\volume-1.pdf,60,104,high,
+c12-math-ch2,ta,c12-math\ta\volume-1.pdf,66,110,high,
+c12-math-ch3,en,c12-math\en\volume-1.pdf,105,136,high,
+c12-math-ch3,ta,c12-math\ta\volume-1.pdf,111,149,medium,"score=190, ver=False, toc='3 சமன்பாட்டியல் 103 ஜுலை'"
+c12-math-ch4,en,c12-math\en\volume-1.pdf,137,179,high,
+c12-math-ch4,ta,c12-math\ta\volume-1.pdf,150,196,high,
+c12-math-ch5,en,c12-math\en\volume-1.pdf,180,228,high,
+c12-math-ch5,ta,c12-math\ta\volume-1.pdf,197,248,high,
+c12-math-ch6,en,c12-math\en\volume-1.pdf,229,289,high,
+c12-math-ch6,ta,c12-math\ta\volume-1.pdf,249,317,high,
+c12-math-ch7,en,c12-math\en\volume-2.pdf,5,61,high,
+c12-math-ch7,ta,c12-math\ta\volume-2.pdf,5,64,high,
+c12-math-ch8,en,c12-math\en\volume-2.pdf,62,93,high,
+c12-math-ch8,ta,c12-math\ta\volume-2.pdf,65,97,high,
+c12-math-ch9,en,c12-math\en\volume-2.pdf,94,147,high,
+c12-math-ch9,ta,c12-math\ta\volume-2.pdf,98,154,high,
+c12-math-ch10,en,c12-math\en\volume-2.pdf,148,182,high,
+c12-math-ch10,ta,c12-math\ta\volume-2.pdf,155,193,high,
+c12-math-ch11,en,c12-math\en\volume-2.pdf,183,227,high,
+c12-math-ch11,ta,c12-math\ta\volume-2.pdf,194,240,high,
+c12-math-ch12,en,c12-math\en\volume-2.pdf,228,258,high,
+c12-math-ch12,ta,c12-math\ta\volume-2.pdf,241,274,high,
+c12-physics-ch1,en,c12-physics\en\volume-1.pdf,9,87,high,
+c12-physics-ch1,ta,c12-physics\ta\volume-1.pdf,9,87,high,
+c12-physics-ch2,en,c12-physics\en\volume-1.pdf,88,132,high,
+c12-physics-ch2,ta,c12-physics\ta\volume-1.pdf,88,132,medium,"score=70, ver=False, toc='2 மின்மைடாட்வியல் 80 ேூன் / ேூலை'"
+c12-physics-ch3,en,c12-physics\en\volume-1.pdf,133,202,high,
+c12-physics-ch3,ta,c12-physics\ta\volume-1.pdf,134,202,high,
+c12-physics-ch4,en,c12-physics\en\volume-1.pdf,203,273,high,
+c12-physics-ch4,ta,c12-physics\ta\volume-1.pdf,203,274,medium,"score=70, ver=False, toc='4 மின்்கடாந்Eததூண்லும் ேடாறுதிலச மின்மைடாட்மு'"
+c12-physics-ch5,en,c12-physics\en\volume-1.pdf,274,335,high,
+c12-physics-ch5,ta,c12-physics\ta\volume-1.pdf,275,352,high,
+c12-physics-ch6,en,c12-physics\en\volume-2.pdf,9,115,high,
+c12-physics-ch6,ta,c12-physics\ta\volume-2.pdf,11,202,high,
+c12-physics-ch7,en,c12-physics\en\volume-2.pdf,116,148,high,
+c12-physics-ch7,ta,c12-physics\ta\volume-2.pdf,9,9,medium,"score=20, ver=False, toc='do di எதிரKொளிக்கும் பரப்பு ABக்கு, பபடுகதிர்'"
+c12-physics-ch8,en,c12-physics\en\volume-2.pdf,149,202,high,
+c12-physics-ch8,ta,c12-physics\ta\volume-2.pdf,9,10,medium,"score=20, ver=False, toc='do di எதிரKொளிக்கும் பரப்பு ABக்கு, பபடுகதிர்'"
+c12-physics-ch9,en,c12-physics\en\volume-2.pdf,203,203,medium,"score=20, ver=True, toc='10 Electronics and Communication 195 November'"
+c12-physics-ch9,ta,c12-physics\ta\volume-2.pdf,214,260,low,Estimated from EN page ratio (TA text/TOC not matched)
+c12-physics-ch10,en,c12-physics\en\volume-2.pdf,203,260,medium,"score=20, ver=True, toc='10 Electronics and Communication 195 November'"
+c12-physics-ch10,ta,c12-physics\ta\volume-2.pdf,203,213,medium,Found by TA page scan
+c12-physics-ch11,en,c12-physics\en\volume-2.pdf,261,292,high,
+c12-physics-ch11,ta,c12-physics\ta\volume-2.pdf,261,312,medium,Found by TA page scan
+c12-tamil-ch1,ta,c12-tamil\ta\book.pdf,91,121,medium,Found by TA page scan
+c12-tamil-ch2,ta,c12-tamil\ta\book.pdf,33,64,high,
+c12-tamil-ch3,ta,c12-tamil\ta\book.pdf,65,84,medium,Found by TA page scan
+c12-tamil-ch4,ta,c12-tamil\ta\book.pdf,85,90,high,
+c12-tamil-ch5,ta,c12-tamil\ta\book.pdf,122,134,medium,"score=30, ver=True, toc='5. 106 வணிகம், ஆளுமை அருமை உடைய தெய்வமணிமாலை*'"
+c12-tamil-ch6,ta,c12-tamil\ta\book.pdf,13,32,high,
+c12-tamil-ch7,ta,c12-tamil\ta\book.pdf,141,176,high,
+c12-tamil-ch8,ta,c12-tamil\ta\book.pdf,135,140,medium,Found by TA page scan

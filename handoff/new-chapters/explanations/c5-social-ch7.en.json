@@ -1,0 +1,117 @@
+{
+  "summary": "This chapter introduces the atmosphere—the blanket of air around Earth—and explains how it supports life within the biosphere. You will learn about the five atmospheric layers, weather versus climate, heat zones, air pressure, different winds, clouds, and types of rainfall.",
+  "sections": [
+    {
+      "heading": "Biosphere and Composition of the Atmosphere",
+      "explanation": "The Biosphere is the combination of the Lithosphere (land), Hydrosphere (water), and Atmosphere (air) that supports life on Earth. The atmosphere is the envelope of air surrounding the Earth.\n\nAir in the atmosphere is a mixture of gases: Nitrogen makes up $78\\%$, Oxygen makes up $21\\%$, and other gases (such as carbon dioxide, ozone, argon, neon, helium, hydrogen, krypton, xenon, and methane) make up $1\\%$.",
+      "analogy": {
+        "title": "A Protective Blanket Around Earth",
+        "story": "Just like a soft blanket keeps you warm at night and protects you from the chill, the atmosphere wraps around Earth, giving us air to breathe and keeping the planet at a livable temperature."
+      }
+    },
+    {
+      "heading": "Weather, Climate, and Atmospheric Layers",
+      "explanation": "Weather is the day-to-day condition of the atmosphere at any place regarding temperature, pressure, wind, humidity, and rainfall. Climate is the average weather condition of a vast area over more than 30 years. The study of weather is called Meteorology, and World Meteorological Day is observed on March 23.\n\nBecause gravitational force decreases as we go higher, air density changes and forms five layers: Troposphere, Stratosphere, Mesosphere, Thermosphere, and Exosphere. All weather changes occur in the Troposphere. World Ozone Day is observed on September 16.",
+      "analogy": {
+        "title": "Daily Mood vs. Year-Round Personality",
+        "story": "Weather is like how sunny or rainy your school morning feels today, whereas climate is what your town's weather is usually like over many years—like Chennai usually being hot and humid."
+      },
+      "example": "Temperature is measured in Fahrenheit, Celsius, and Kelvin."
+    },
+    {
+      "heading": "Solar Radiation and Heat Zones",
+      "explanation": "The Earth receives heat energy from the Sun as solar radiation. Gases like carbon dioxide trap some reflected heat, keeping the Earth warm—this is the Greenhouse Effect. Temperature varies by latitude, altitude, distance from the sea, and mountain positions.\n\nBased on how the Sun's rays fall, Earth has three heat zones: the Torrid (Tropical) zone between Tropic of Cancer ($23\\frac{1}{2}{}^\\circ\\text{ N}$) and Tropic of Capricorn ($23\\frac{1}{2}{}^\\circ\\text{ S}$) gets vertical rays; the Temperate zone ($23\\frac{1}{2}{}^\\circ$ to $66\\frac{1}{2}{}^\\circ$ N and S) gets slanting rays; and the Frigid zone ($66\\frac{1}{2}{}^\\circ$ to $90{}^\\circ$ N and S) gets extreme slanting rays and stays very cold.",
+      "analogy": {
+        "title": "Torchlight Straight Down vs. Tilted",
+        "story": "Shine a torch straight onto a table and the light is bright and concentrated in one spot (Torrid zone). Tilt the torch sideways and the same light spreads out weakly (Temperate and Frigid zones)."
+      }
+    },
+    {
+      "heading": "Air Pressure and Weather Instruments",
+      "explanation": "Air has weight and exerts pressure. When temperature increases, air pressure decreases; when temperature decreases, air pressure increases. The average air pressure at sea level is $1013\\text{ mb}$ (millibar).\n\nDifferent instruments measure weather elements: a Barometer measures air pressure, an Anemometer measures wind speed, a Wind Vane shows wind direction, and a Thermometer measures temperature.",
+      "analogy": {
+        "title": "Hot Air Rising Like Steam",
+        "story": "When idli steam rises from a hot pot, the warm air pushes upward and leaves lower pressure below. Cool air is heavier and presses down harder."
+      }
+    },
+    {
+      "heading": "Winds: Planetary, Monsoon, Breezes, and Local Winds",
+      "explanation": "Wind is air moving horizontally from a high-pressure area to a low-pressure area. Due to Earth's rotation, winds change direction.\n\nMajor wind types include Planetary winds (blow in the same direction all year), Monsoon winds (seasonal winds from the Arabic word 'mausim', such as South West and North East monsoons in India), Sea Breeze (from sea to land during the day) and Land Breeze (from land to sea at night), and Local winds (warm Loo in North West India, cool Norwesters in North East India). Jet streams are upper-atmosphere air currents that influence monsoon arrival, and cyclones bring circular winds and heavy rain.",
+      "analogy": {
+        "title": "Beach Walk Day and Night",
+        "story": "At Marina Beach in the afternoon, cool air blows from the sea onto the hot sand (Sea Breeze). At night, the sand cools faster than the sea, so air blows from the land back toward the sea (Land Breeze)."
+      }
+    },
+    {
+      "heading": "Clouds and Types of Rainfall",
+      "explanation": "Clouds are large collections of tiny water droplets, grouped into four types: Cirrus (high-altitude, silver-grey, usually no rain), Stratus (grey, spread-out sheets, light showers), Cumulus (puffy white cotton-like, convectional rain with thunder and lightning), and Nimbus (dark grey vertical rain clouds giving heavy rain).\n\nCondensation of water vapour causes rainfall. There are three types: Convectional rainfall (warm air rises after summer heating, causing evening thunder showers), Cyclonic rainfall (warm air rises in a low-pressure centre), and Orographic rainfall (moist sea air rises over mountains and rains on the windward side, leaving the leeward side dry as a rain shadow). Rainwater harvesting collects and stores rainwater, such as through rooftop harvesting.",
+      "analogy": {
+        "title": "Water Drops on a Cold Steel Tumbler",
+        "story": "When warm moist air cools high in the sky, water vapour turns back into liquid droplets (condensation) to form clouds and rain—just like water drops forming on the outside of a cold steel glass of buttermilk."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Biosphere is the combination of Lithosphere, Hydrosphere, and Atmosphere that supports life.",
+    "Air contains 78% Nitrogen, 21% Oxygen, and 1% other gases.",
+    "The five atmospheric layers are Troposphere, Stratosphere, Mesosphere, Thermosphere, and Exosphere.",
+    "All weather changes happen in the Troposphere; Meteorology is the study of weather.",
+    "Earth's three heat zones are the Torrid zone, Temperate zone, and Frigid zone.",
+    "Barometer measures air pressure, Anemometer measures wind speed, and Wind Vane shows wind direction.",
+    "Wind blows horizontally from a high-pressure area to a low-pressure area.",
+    "Four cloud types are Cirrus, Stratus, Cumulus, and Nimbus (rain cloud).",
+    "Three rainfall types are Convectional, Cyclonic, and Orographic rainfall."
+  ],
+  "checkYourself": [
+    {
+      "question": "What is climate?",
+      "answer": "Climate is the average weather condition of a vast area over more than 30 years."
+    },
+    {
+      "question": "Name the five atmospheric layers.",
+      "answer": "Troposphere, Stratosphere, Mesosphere, Thermosphere, and Exosphere."
+    },
+    {
+      "question": "Which instrument is used to measure air pressure?",
+      "answer": "A Barometer is used to measure air pressure."
+    },
+    {
+      "question": "Which cloud is called a rain cloud and gives heavy rainfall?",
+      "answer": "Nimbus cloud is called a rain cloud and gives heavy rainfall."
+    },
+    {
+      "question": "What is Orographic rainfall?",
+      "answer": "When moisture-laden winds from the sea rise over a mountain range, they cool and cause heavy rainfall on the windward side; the opposite leeward side receives very little rain."
+    }
+  ],
+  "words": [
+    {
+      "term": "Atmosphere",
+      "meaning": "The envelope of air surrounding the Earth."
+    },
+    {
+      "term": "Meteorology",
+      "meaning": "The scientific study of weather."
+    },
+    {
+      "term": "Condensation",
+      "meaning": "The process of gas (water vapour) changing into liquid water."
+    },
+    {
+      "term": "Reservoir",
+      "meaning": "A large natural or artificial lake used to store water."
+    },
+    {
+      "term": "Monsoon",
+      "meaning": "A seasonal wind (from the Arabic word 'mausim' meaning season) that brings rain."
+    },
+    {
+      "term": "Jet streams",
+      "meaning": "Fast air currents in the upper layers of the atmosphere."
+    },
+    {
+      "term": "Rainwater harvesting",
+      "meaning": "Collecting and storing rainwater in tanks or underground aquifers before it runs off."
+    }
+  ]
+}

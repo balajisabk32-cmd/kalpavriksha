@@ -1,0 +1,90 @@
+{
+  "summary": "This chapter explains the properties, classification, and everyday uses of acids, bases, and salts. You will learn how indicators and the pH scale measure acidity and basicity, what happens in neutralisation reactions, and how important salts like baking soda and Plaster of Paris are used.",
+  "sections": [
+    {
+      "heading": "Acids: Types, Properties, Uses, and Aquaregia",
+      "explanation": "An **acid** is a substance that furnishes $\\text{H}^+$ (or $\\text{H}_3\\text{O}^+$) ions when dissolved in water. Organic acids occur in plants and animals (malic acid in apples, ascorbic acid in oranges, citric acid in lemons), while inorganic/mineral acids come from rocks and minerals ($\\text{HCl}, \\text{H}_2\\text{SO}_4, \\text{HNO}_3$).\n\nAcids taste sour, turn **blue litmus red**, and react with active metals to liberate $\\text{H}_2$ gas ($\\text{Zn} + 2\\text{HCl} \\to \\text{ZnCl}_2 + \\text{H}_2\\uparrow$) and with metal carbonates to release $\\text{CO}_2$. Sulphuric acid ($\\text{H}_2\\text{SO}_4$) is called the **King of Chemicals**. **Aquaregia** is a $3:1$ molar mixture of concentrated $\\text{HCl}$ and $\\text{HNO}_3$ capable of dissolving gold and platinum.",
+      "analogy": {
+        "title": "Tangy Lemon Juice on Baking Soda",
+        "story": "Squeeze lemon juice (citric acid) onto a pinch of baking soda—it immediately fizzes with $\\text{CO}_2$ bubbles! That everyday kitchen reaction shows how acids react with bicarbonates."
+      }
+    },
+    {
+      "heading": "Bases: Types, Properties, and Uses",
+      "explanation": "A **base** is a substance that furnishes $\\text{OH}^-$ ions in water. Water-soluble bases are called **alkalis** (e.g., $\\text{NaOH}, \\text{KOH}$).\n\nBases taste bitter, feel soapy to touch, turn **red litmus blue**, and react with acids to form salt and water. Common uses: $\\text{NaOH}$ in soap making, $\\text{Ca(OH)}_2$ (slaked lime) in whitewashing, and $\\text{Mg(OH)}_2$ (milk of magnesia) as an antacid to relieve stomach acidity.",
+      "analogy": {
+        "title": "Slippery Soap in Your Hands",
+        "story": "That smooth, slippery feel of bath soap comes from bases like sodium hydroxide used in making soap."
+      }
+    },
+    {
+      "heading": "Indicators and the pH Scale",
+      "explanation": "**Indicators** show whether a solution is acidic or basic by changing colour: litmus (red in acid, blue in base), phenolphthalein (colourless in acid, pink in base), and methyl orange (pink in acid, yellow in base).\n\nThe **pH scale** ($0$ to $14$) measures hydrogen ion concentration: $\\text{pH} < 7$ is acidic, $\\text{pH} = 7$ is neutral (pure water), and $\\text{pH} > 7$ is basic. Soil pH is crucial in agriculture because different crops grow best in specific pH ranges, and our stomach uses $\\text{HCl}$ ($\\text{pH} \\approx 2$) for digestion.",
+      "analogy": {
+        "title": "Traffic Signal for Acid-Base Strength",
+        "story": "Universal indicator pH paper acts like a colour code: red/orange warns of strong acid ($0$–$3$), green means safe neutral ($7$), and blue/violet signals strong base ($11$–$14$)."
+      }
+    },
+    {
+      "heading": "Neutralisation and Salts",
+      "explanation": "When an acid reacts with a base, they cancel each other's properties to form **salt and water**—this is a **neutralisation reaction**:\n$$\\text{HCl} + \\text{NaOH} \\to \\text{NaCl} + \\text{H}_2\\text{O}$$\n\nSalts may be normal, acidic, basic, or double salts. **Hydrated salts** contain water of crystallisation (e.g., blue copper sulphate $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ turns white when heated to anhydrous $\\text{CuSO}_4$). Important salts include common salt ($\\text{NaCl}$), washing soda ($\\text{Na}_2\\text{CO}_3$), baking soda ($\\text{NaHCO}_3$ for soft cakes/bread), bleaching powder ($\\text{CaOCl}_2$ for disinfecting), and **Plaster of Paris** ($\\text{CaSO}_4\\cdot \\frac{1}{2}\\text{H}_2\\text{O}$) for setting fractured bones and making statues.",
+      "analogy": {
+        "title": "Cool Relief for Antacid or Bee Sting",
+        "story": "When too much stomach acid causes acidity, taking mild basic milk of magnesia neutralises the excess acid into harmless salt and water—restoring comfort!"
+      }
+    }
+  ],
+  "keyPoints": [
+    "Acids produce $\\text{H}^+$ ions in water and turn blue litmus red.",
+    "Bases produce $\\text{OH}^-$ ions in water, feel soapy, and turn red litmus blue.",
+    "Sulphuric acid ($\\text{H}_2\\text{SO}_4$) is called the King of Chemicals.",
+    "Aquaregia is a $3:1$ mixture of $\\text{HCl}$ and $\\text{HNO}_3$ that dissolves gold.",
+    "On the pH scale ($0$–$14$), $\\text{pH} < 7$ is acidic, $\\text{pH} = 7$ is neutral, and $\\text{pH} > 7$ is basic.",
+    "Acid $+$ Base $\\to$ Salt $+$ Water is called a neutralisation reaction.",
+    "Hydrated copper sulphate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$) is blue; anhydrous $\\text{CuSO}_4$ is white."
+  ],
+  "checkYourself": [
+    {
+      "question": "Which acid is called the King of Chemicals?",
+      "answer": "Sulphuric acid ($\\text{H}_2\\text{SO}_4$)."
+    },
+    {
+      "question": "What is Aquaregia and what is it used for?",
+      "answer": "A $3:1$ molar mixture of concentrated hydrochloric acid ($\\text{HCl}$) and nitric acid ($\\text{HNO}_3$), used to dissolve noble metals like gold and platinum."
+    },
+    {
+      "question": "What is the colour of hydrated copper sulphate, and what happens when it is heated?",
+      "answer": "Hydrated copper sulphate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$) is blue; on heating, it loses water of crystallisation and turns into white anhydrous $\\text{CuSO}_4$."
+    },
+    {
+      "question": "Write one example of a neutralisation reaction.",
+      "answer": "$\\text{HCl} + \\text{NaOH} \\to \\text{NaCl} + \\text{H}_2\\text{O}$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Acid",
+      "meaning": "A substance that furnishes $\\text{H}^+$ (or $\\text{H}_3\\text{O}^+$) ions when dissolved in water."
+    },
+    {
+      "term": "Base",
+      "meaning": "A substance that furnishes $\\text{OH}^-$ ions when dissolved in water."
+    },
+    {
+      "term": "Indicator",
+      "meaning": "A chemical substance that changes colour to show whether a solution is acidic or basic."
+    },
+    {
+      "term": "pH scale",
+      "meaning": "A scale from $0$ to $14$ measuring hydrogen ion concentration in a solution."
+    },
+    {
+      "term": "Aquaregia",
+      "meaning": "A $3:1$ mixture of $\\text{HCl}$ and $\\text{HNO}_3$ capable of dissolving gold."
+    },
+    {
+      "term": "Neutralisation",
+      "meaning": "The reaction between an acid and a base to produce salt and water."
+    }
+  ]
+}

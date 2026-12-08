@@ -1,0 +1,78 @@
+{
+  "summary": "This chapter introduces what a computer is, how it processes data using the IPO (Input–Process–Output) cycle, and its main parts: input devices, output devices, CPU, and memory. You will also learn the difference between hardware and software (system software and application software).",
+  "sections": [
+    {
+      "heading": "What is a Computer? (IPO Cycle)",
+      "explanation": "A **computer** is an electronic device that accepts raw data as **input**, processes it according to stored instructions (**process**), stores it if needed, and produces meaningful information as **output**. This is called the **Input–Process–Output (IPO) cycle**.\n\nComputers work with great speed, accuracy, diligence (never getting tired), versatility, and large storage capacity.",
+      "analogy": {
+        "title": "Grinding Rice and Dal into Dosa Batter",
+        "story": "You put soaked rice and dal into a wet grinder (Input), the stone grinds them (Process), and smooth dosa batter comes out (Output). A computer follows that same IPO cycle with data!"
+      },
+      "example": "Entering $25 + 17$ on a calculator app (Input), adding them inside the processor (Process), and showing $42$ on the screen (Output)."
+    },
+    {
+      "heading": "Main Parts of a Computer",
+      "explanation": "A computer system has four main functional parts:\n- **Input devices:** Send data and commands into the computer (keyboard, mouse, scanner, microphone, webcam).\n- **Central Processing Unit (CPU):** The 'brain' of the computer inside the system unit, made of the **ALU** (Arithmetic Logic Unit for maths and comparisons), **CU** (Control Unit to direct operations), and registers.\n- **Memory:** Primary memory (**RAM** is temporary/volatile; **ROM** is permanent) and secondary storage (hard disk, SSD, pen drive).\n- **Output devices:** Display or print results (monitor, printer, speakers, projector).",
+      "analogy": {
+        "title": "A Busy School Office",
+        "story": "The counter clerk taking forms is the Input, the Principal making decisions is the CPU, the desk tray is RAM, the steel almirah is the hard disk, and the notice board is the Output!"
+      }
+    },
+    {
+      "heading": "Hardware vs. Software",
+      "explanation": "**Hardware** refers to the physical parts of a computer that you can touch and see—such as the monitor, keyboard, mouse, motherboard, CPU chip, and printer.\n\n**Software** refers to the set of programs and instructions that tell the hardware what to do:\n- **System software:** Manages hardware and runs the computer, such as Operating Systems (Windows, Linux, Android) and device drivers.\n- **Application software:** Helps users perform specific tasks, such as word processors (LibreOffice Writer), spreadsheets, presentation tools (LibreOffice Impress), and web browsers.",
+      "analogy": {
+        "title": "Musical Instrument vs. The Song",
+        "story": "A veena or keyboard is the hardware you can touch; the Carnatic raga and notes played on it are the software. You need both together to hear music!"
+      }
+    }
+  ],
+  "keyPoints": [
+    "A computer follows the Input–Process–Output (IPO) cycle to turn raw data into useful information.",
+    "The CPU is the brain of the computer, containing the ALU and Control Unit (CU).",
+    "Input devices include keyboard, mouse, and scanner; output devices include monitor, printer, and speakers.",
+    "RAM is temporary primary memory; ROM and hard disks/SSDs store data permanently.",
+    "Hardware is the physical equipment you can touch; software is the set of programs that runs on it.",
+    "Software is divided into System software (like OS) and Application software (like Writer or Impress)."
+  ],
+  "checkYourself": [
+    {
+      "question": "What does IPO stand for in computer operations?",
+      "answer": "Input – Process – Output."
+    },
+    {
+      "question": "Name the two main units inside the CPU and their functions.",
+      "answer": "Arithmetic Logic Unit (ALU) performs calculations and comparisons; Control Unit (CU) coordinates all operations."
+    },
+    {
+      "question": "Give two examples each of input devices and output devices.",
+      "answer": "Input: keyboard, mouse (also scanner, microphone). Output: monitor, printer (also speakers)."
+    },
+    {
+      "question": "Differentiate hardware and software with one example each.",
+      "answer": "Hardware is the physical parts of a computer (e.g., keyboard, monitor); software is the programs that run on hardware (e.g., Linux OS, LibreOffice Impress)."
+    }
+  ],
+  "words": [
+    {
+      "term": "Computer",
+      "meaning": "An electronic device that accepts input, processes data using instructions, and produces output."
+    },
+    {
+      "term": "CPU",
+      "meaning": "Central Processing Unit, the brain of the computer containing the ALU and Control Unit."
+    },
+    {
+      "term": "RAM",
+      "meaning": "Random Access Memory, temporary working memory cleared when power is turned off."
+    },
+    {
+      "term": "Hardware",
+      "meaning": "The physical, touchable components of a computer system."
+    },
+    {
+      "term": "Software",
+      "meaning": "Programs and instructions that tell computer hardware how to perform tasks."
+    }
+  ]
+}

@@ -1,0 +1,3572 @@
+[
+ {
+  "chapter_id": "c4-english-ch1",
+  "subject_id": "c4-english",
+  "title_en": "Term 1 - Unit 1: The Trick Robot & A World with Robots",
+  "title_ta": "பருவம் 1 - அலகு 1: தந்திர ரோபோ"
+ },
+ {
+  "chapter_id": "c4-english-ch2",
+  "subject_id": "c4-english",
+  "title_en": "Term 1 - Unit 2: The World of Gadgets & Five Detectives",
+  "title_ta": "பருவம் 1 - அலகு 2: கேஜெட்டுகள் & ஐந்து துப்பறிவாளர்கள்"
+ },
+ {
+  "chapter_id": "c4-english-ch3",
+  "subject_id": "c4-english",
+  "title_en": "Term 2 - Unit 1: Saving Electricity & An Aunt Came Back",
+  "title_ta": "பருவம் 2 - அலகு 1: மின்சாரத்தைச் சேமிப்போம்"
+ },
+ {
+  "chapter_id": "c4-english-ch4",
+  "subject_id": "c4-english",
+  "title_en": "Term 2 - Unit 2: The Appa's Gift & The Power of Teamwork",
+  "title_ta": "பருவம் 2 - அலகு 2: அப்பாவின் பரிசு & குழு ஒற்றுமை"
+ },
+ {
+  "chapter_id": "c4-english-ch5",
+  "subject_id": "c4-english",
+  "title_en": "Term 3 - Unit 1: The Seven Sisters of India (North-Eastern Wonders)",
+  "title_ta": "பருவம் 3 - அலகு 1: இந்தியாவின் ஏழு சகோதரி மாநிலங்கள்"
+ },
+ {
+  "chapter_id": "c4-english-ch6",
+  "subject_id": "c4-english",
+  "title_en": "Term 3 - Unit 2: The Legend of Veerapandiya Kattabomman",
+  "title_ta": "பருவம் 3 - அலகு 2: வீரபாண்டிய கட்டபொம்மன்"
+ },
+ {
+  "chapter_id": "c4-math-ch1",
+  "subject_id": "c4-math",
+  "title_en": "Term 1 - Ch 1: Geometry - Perimeter and Area of Rectangles and Squares",
+  "title_ta": "பருவம் 1 - பாடம் 1: சுற்றளவும் பரப்பளவும் (சதுரம், செவ்வகம்)"
+ },
+ {
+  "chapter_id": "c4-math-ch2",
+  "subject_id": "c4-math",
+  "title_en": "Term 1 - Ch 2: Numbers - Numbers up to 10,000 & Place Values",
+  "title_ta": "பருவம் 1 - பாடம் 2: எண்கள் 10,000 வரை (ஆயிரங்கள், நூறுகள்)"
+ },
+ {
+  "chapter_id": "c4-math-ch3",
+  "subject_id": "c4-math",
+  "title_en": "Term 2 - Ch 1: Multiplication & Long Division of 4-Digit Numbers",
+  "title_ta": "பருவம் 2 - பாடம் 1: பெருக்கல் மற்றும் நீள் வகுத்தல்"
+ },
+ {
+  "chapter_id": "c4-math-ch4",
+  "subject_id": "c4-math",
+  "title_en": "Term 2 - Ch 2: Patterns, Tessellations, and Geometric Symmetry",
+  "title_ta": "பருவம் 2 - பாடம் 2: அமைப்புகள், சமச்சீர் & மொசைக் வடிவங்கள்"
+ },
+ {
+  "chapter_id": "c4-math-ch5",
+  "subject_id": "c4-math",
+  "title_en": "Term 3 - Ch 1: Fractions - Proper, Improper, and Like/Unlike Fractions",
+  "title_ta": "பருவம் 3 - பாடம் 1: பின்னங்கள் (தகு பின்னம், தகா பின்னம்)"
+ },
+ {
+  "chapter_id": "c4-math-ch6",
+  "subject_id": "c4-math",
+  "title_en": "Term 3 - Ch 2: Measurements (m/cm, kg/g, L/mL) & 24-Hour Clock",
+  "title_ta": "பருவம் 3 - பாடம் 2: அளவைகள் (நீளம், எடை, கொள்ளளவு) & 24-மணி நேரம்"
+ },
+ {
+  "chapter_id": "c4-science-ch1",
+  "subject_id": "c4-science",
+  "title_en": "Term 1 - Ch 1: Internal Organs - Brain, Heart, Lungs, Stomach, Kidneys",
+  "title_ta": "பருவம் 1 - பாடம் 1: மனித உடலின் உள் உறுப்புகள்"
+ },
+ {
+  "chapter_id": "c4-science-ch2",
+  "subject_id": "c4-science",
+  "title_en": "Term 1 - Ch 2: Matter and Materials - Conductors and Insulators",
+  "title_ta": "பருவம் 1 - பாடம் 2: மின் கடத்திகளும் மின்கடத்தாப் பொருள்களும்"
+ },
+ {
+  "chapter_id": "c4-science-ch3",
+  "subject_id": "c4-science",
+  "title_en": "Term 2 - Ch 1: Food and Health - Nutrients & Deficiency Diseases",
+  "title_ta": "பருவம் 2 - பாடம் 1: சத்துணவும் குறைபாட்டு நோய்களும்"
+ },
+ {
+  "chapter_id": "c4-science-ch4",
+  "subject_id": "c4-science",
+  "title_en": "Term 2 - Ch 2: Science in Everyday Life - Kitchen Chemistry & Milk into Curd",
+  "title_ta": "பருவம் 2 - பாடம் 2: அன்றாட வாழ்வில் அறிவியல் (பால் தயிராதல்)"
+ },
+ {
+  "chapter_id": "c4-science-ch5",
+  "subject_id": "c4-science",
+  "title_en": "Term 3 - Ch 1: Green World - Flower Parts, Pollination & Photosynthesis",
+  "title_ta": "பருவம் 3 - பாடம் 1: தாவர உலகம் (மலரின் பாகங்கள் & ஒளிச்சேர்க்கை)"
+ },
+ {
+  "chapter_id": "c4-science-ch6",
+  "subject_id": "c4-science",
+  "title_en": "Term 3 - Ch 2: Animals and Their Adaptations (Terrestrial, Aquatic, Amphibians)",
+  "title_ta": "பருவம் 3 - பாடம் 2: விலங்குகளின் தகவமைப்புகள்"
+ },
+ {
+  "chapter_id": "c4-social-ch1",
+  "subject_id": "c4-social",
+  "title_en": "Term 1 - Ch 1: Kingdoms of Rivers (Chera, Chola, Pandya, Pallava Civilizations)",
+  "title_ta": "பருவம் 1 - பாடம் 1: ஆற்றங்கரை அரசுகள் (சேர, சோழ, பாண்டிய, பல்லவர்)"
+ },
+ {
+  "chapter_id": "c4-social-ch2",
+  "subject_id": "c4-social",
+  "title_en": "Term 1 - Ch 2: Physical Features of Tamil Nadu - Mountains, Plateaus, Coast",
+  "title_ta": "பருவம் 1 - பாடம் 2: தமிழ்நாட்டின் இயற்கை அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c4-social-ch3",
+  "subject_id": "c4-social",
+  "title_en": "Term 2 - Ch 1: Philanthropists of Ancient Tamil Nadu (The Seven Great Vallals)",
+  "title_ta": "பருவம் 2 - பாடம் 1: கடையேழு வள்ளல்கள் (பாரி, பேகன், காரி)"
+ },
+ {
+  "chapter_id": "c4-social-ch4",
+  "subject_id": "c4-social",
+  "title_en": "Term 2 - Ch 2: Rights and Duties of Citizens & Local Governance (Panchayat)",
+  "title_ta": "பருவம் 2 - பாடம் 2: குடிமக்களின் உரிமைகளும் கடமைகளும்"
+ },
+ {
+  "chapter_id": "c4-social-ch5",
+  "subject_id": "c4-social",
+  "title_en": "Term 3 - Ch 1: Temple Architecture of Tamil Nadu (Dravidian Gopurams, Mandapams)",
+  "title_ta": "பருவம் 3 - பாடம் 1: தமிழ்நாட்டின் கோவில் கட்டடக்கலை"
+ },
+ {
+  "chapter_id": "c4-social-ch6",
+  "subject_id": "c4-social",
+  "title_en": "Term 3 - Ch 2: Transport and Road Safety Rules (Road Signs, Zebra Crossings)",
+  "title_ta": "பருவம் 3 - பாடம் 2: போக்குவரத்து வழிகாட்டுதல் & சாலை விதிகள்"
+ },
+ {
+  "chapter_id": "c4-tamil-ch1",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 1: அன்னைத் தமிழே (காமராசன்) & பனைமரச் சிறப்பு",
+  "title_ta": "பருவம் 1: அன்னைத் தமிழே & பனைமரச் சிறப்பு"
+ },
+ {
+  "chapter_id": "c4-tamil-ch2",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 1: ஏழாவது சுவை & முயல் காட்டிய வழி (பஞ்சதந்திரம்)",
+  "title_ta": "பருவம் 1: ஏழாவது சுவை & முயல் காட்டிய வழி"
+ },
+ {
+  "chapter_id": "c4-tamil-ch3",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 1: பண்படுத்தும் பழமொழிகள் & விடுகதைகள்",
+  "title_ta": "பருவம் 1: பண்படுத்தும் பழமொழிகள் & விடுகதைகள்"
+ },
+ {
+  "chapter_id": "c4-tamil-ch4",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 2: காவல்காரர் (அழ. வள்ளியப்பா) & உண்மைப் பரிசு",
+  "title_ta": "பருவம் 2: காவல்காரர் & உண்மைப் பரிசு"
+ },
+ {
+  "chapter_id": "c4-tamil-ch5",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 2: திருக்குறள் கதைகள் & நன்னெறி (சிவப்பிரகாசர்)",
+  "title_ta": "பருவம் 2: திருக்குறள் கதைகள் & நன்னெறி"
+ },
+ {
+  "chapter_id": "c4-tamil-ch6",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 2: வேலைக்கேற்ற கூலி & தலைமைப் பண்பு",
+  "title_ta": "பருவம் 2: வேலைக்கேற்ற கூலி & தலைமைப் பண்பு"
+ },
+ {
+  "chapter_id": "c4-tamil-ch7",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 3: நீதிநெறி விளக்கம் (குமரகுருபரர்) & மாசிளாண்மை",
+  "title_ta": "பருவம் 3: நீதிநெறி விளக்கம் (குமரகுருபரர்)"
+ },
+ {
+  "chapter_id": "c4-tamil-ch8",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 3: மலையும் அருவியும் & தமிழரின் வீரக் கலைகள் (சிலம்பம், ஜல்லிக்கட்டு)",
+  "title_ta": "பருவம் 3: தமிழரின் வீரக் கலைகள்"
+ },
+ {
+  "chapter_id": "c4-tamil-ch9",
+  "subject_id": "c4-tamil",
+  "title_en": "பருவம் 3: ஆத்திசூடி & உலக அமைதி காப்போம்",
+  "title_ta": "பருவம் 3: ஆத்திசூடி & உலக அமைதி"
+ },
+ {
+  "chapter_id": "c5-english-ch1",
+  "subject_id": "c5-english",
+  "title_en": "Term 1 - Unit 1: Explore Space (Amudha and Nilavan on Mars) & Beyond the Universe",
+  "title_ta": "பருவம் 1 - அலகு 1: விண்வெளிப் பயணம்"
+ },
+ {
+  "chapter_id": "c5-english-ch2",
+  "subject_id": "c5-english",
+  "title_en": "Term 1 - Unit 2: The Gift & The Farmer and his Daughters",
+  "title_ta": "பருவம் 1 - அலகு 2: உன்னதப் பரிசு & விவசாயியும் மகள்களும்"
+ },
+ {
+  "chapter_id": "c5-english-ch3",
+  "subject_id": "c5-english",
+  "title_en": "Term 2 - Unit 1: The Hospitality of Tamils & The Great Cook of Chennai",
+  "title_ta": "பருவம் 2 - அலகு 1: தமிழர் விருந்தோம்பல் & சென்னையின் தலைசிறந்த சமையல்"
+ },
+ {
+  "chapter_id": "c5-english-ch4",
+  "subject_id": "c5-english",
+  "title_en": "Term 2 - Unit 2: The Mystery of the Cyber Friend & Digital Safety",
+  "title_ta": "பருவம் 2 - அலகு 2: இணைய நண்பனின் மர்மம் & பாதுகாப்பு"
+ },
+ {
+  "chapter_id": "c5-english-ch5",
+  "subject_id": "c5-english",
+  "title_en": "Term 3 - Unit 1: Learning from Nature (Ants, Honeybees, Rivers) & River Song",
+  "title_ta": "பருவம் 3 - அலகு 1: இயற்கையிடம் கற்போம்"
+ },
+ {
+  "chapter_id": "c5-english-ch6",
+  "subject_id": "c5-english",
+  "title_en": "Term 3 - Unit 2: The Monster Tree & The Spirit of Teamwork",
+  "title_ta": "பருவம் 3 - அலகு 2: அசுர மரம் & கூட்டு முயற்சி"
+ },
+ {
+  "chapter_id": "c5-math-ch1",
+  "subject_id": "c5-math",
+  "title_en": "Term 1 - Ch 1: Geometry - Angles (Acute, Right, Obtuse, Straight) & Protractor",
+  "title_ta": "பருவம் 1 - பாடம் 1: கோணங்கள் (குறுங்கோணம், செங்கோணம், விரிகோணம்)"
+ },
+ {
+  "chapter_id": "c5-math-ch2",
+  "subject_id": "c5-math",
+  "title_en": "Term 1 - Ch 2: Numbers - Large Numbers (Lakhs & Crores), Place Value, Estimation",
+  "title_ta": "பருவம் 1 - பாடம் 2: பெரிய எண்கள் (இலட்சம், கோடி)"
+ },
+ {
+  "chapter_id": "c5-math-ch3",
+  "subject_id": "c5-math",
+  "title_en": "Term 2 - Ch 1: Factors and Multiples - Prime, Composite, HCF and LCM",
+  "title_ta": "பருவம் 2 - பாடம் 1: காரணிகளும் மடங்குகளும் (பகா எண்கள், மீ.பொ.வ, மீ.சி.ம)"
+ },
+ {
+  "chapter_id": "c5-math-ch4",
+  "subject_id": "c5-math",
+  "title_en": "Term 2 - Ch 2: Fractions and Decimals - Addition, Subtraction & Conversions",
+  "title_ta": "பருவம் 2 - பாடம் 2: பின்னங்களும் தசம எண்களும்"
+ },
+ {
+  "chapter_id": "c5-math-ch5",
+  "subject_id": "c5-math",
+  "title_en": "Term 3 - Ch 1: Measurements - Perimeter, Area & Volume of Solids",
+  "title_ta": "பருவம் 3 - பாடம் 1: அளவைகள் (சுற்றளவு, பரப்பளவு மற்றும் கனஅளவு)"
+ },
+ {
+  "chapter_id": "c5-math-ch6",
+  "subject_id": "c5-math",
+  "title_en": "Term 3 - Ch 2: Geometry & Data Handling (Parallel Lines & Bar Graphs)",
+  "title_ta": "பருவம் 3 - பாடம் 2: தகவல் செயலாக்கம் (பட்டை வரைபடம் & நேர்கோடுகள்)"
+ },
+ {
+  "chapter_id": "c5-science-ch1",
+  "subject_id": "c5-science",
+  "title_en": "Term 1 - Ch 1: Organ Systems - Digestive, Respiratory, Circulatory, Excretory",
+  "title_ta": "பருவம் 1 - பாடம் 1: உறுப்பு மண்டலங்கள்"
+ },
+ {
+  "chapter_id": "c5-science-ch2",
+  "subject_id": "c5-science",
+  "title_en": "Term 1 - Ch 2: Matter and Materials - Physical and Chemical Changes",
+  "title_ta": "பருவம் 1 - பாடம் 2: பருப்பொருள்கள் மற்றும் மாற்றங்கள்"
+ },
+ {
+  "chapter_id": "c5-science-ch3",
+  "subject_id": "c5-science",
+  "title_en": "Term 2 - Ch 1: Water - Sources, Water Cycle and Rainwater Harvesting",
+  "title_ta": "பருவம் 2 - பாடம் 1: நீர் மேலாண்மை மற்றும் மழைநீர் சேகரிப்பு"
+ },
+ {
+  "chapter_id": "c5-science-ch4",
+  "subject_id": "c5-science",
+  "title_en": "Term 2 - Ch 2: Food - Food Preservation Methods (Drying, Salting, Freezing)",
+  "title_ta": "பருவம் 2 - பாடம் 2: உணவுப் பாதுகாப்பு முறைகள்"
+ },
+ {
+  "chapter_id": "c5-science-ch5",
+  "subject_id": "c5-science",
+  "title_en": "Term 3 - Ch 1: Plants - Seed Dispersal and Germination",
+  "title_ta": "பருவம் 3 - பாடம் 1: தாவரங்களின் விதை பரவுதல் மற்றும் முளைத்தல்"
+ },
+ {
+  "chapter_id": "c5-science-ch6",
+  "subject_id": "c5-science",
+  "title_en": "Term 3 - Ch 2: Environment and Energy - Food Chains & Renewable Power",
+  "title_ta": "பருவம் 3 - பாடம் 2: சூழலியல் மற்றும் புதுப்பிக்கத்தக்க ஆற்றல்"
+ },
+ {
+  "chapter_id": "c5-social-ch1",
+  "subject_id": "c5-social",
+  "title_en": "Term 1 - Ch 1: Our Earth - Solar System, Continents, Oceans & Movements",
+  "title_ta": "பருவம் 1 - பாடம் 1: நமது பூமி (சூரியக் குடும்பம் & கண்டங்கள்)"
+ },
+ {
+  "chapter_id": "c5-social-ch2",
+  "subject_id": "c5-social",
+  "title_en": "Term 1 - Ch 2: Towards History - Stone Age, Paleolithic, Neolithic, Iron Age",
+  "title_ta": "பருவம் 1 - பாடம் 2: வரலாற்றை நோக்கி (கற்காலம் & உலோக காலம்)"
+ },
+ {
+  "chapter_id": "c5-social-ch3",
+  "subject_id": "c5-social",
+  "title_en": "Term 2 - Ch 1: Ancient Excavations in Tamil Nadu (Adichanallur, Arikamedu, Keeladi)",
+  "title_ta": "பருவம் 2 - பாடம் 1: தமிழ்நாட்டின் தொல்பொருள் அகழாய்வுகள்"
+ },
+ {
+  "chapter_id": "c5-social-ch4",
+  "subject_id": "c5-social",
+  "title_en": "Term 2 - Ch 2: Good Citizen - Civic Sense, Respecting Elders, Protecting Property",
+  "title_ta": "பருவம் 2 - பாடம் 2: நற்குடிமகன் (சமூகப் பொறுப்பு & ஒழுக்கம்)"
+ },
+ {
+  "chapter_id": "c5-social-ch5",
+  "subject_id": "c5-social",
+  "title_en": "Term 3 - Ch 1: Historic Forts and Palaces of Tamil Nadu (Vellore, Gingee, Nayakkar)",
+  "title_ta": "பருவம் 3 - பாடம் 1: தமிழ்நாட்டின் கோட்டைகளும் அரண்மனைகளும்"
+ },
+ {
+  "chapter_id": "c5-social-ch6",
+  "subject_id": "c5-social",
+  "title_en": "Term 3 - Ch 2: Natural Resources and Sustainable Living in Tamil Nadu",
+  "title_ta": "பருவம் 3 - பாடம் 2: இயற்கை வளங்களும் வளங்குன்றா வாழ்க்கையும்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch1",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 1: தமிழின் இனிமை (பாரதிதாசன்) & தமிழர்களின் வீரவிளையாட்டுகள்",
+  "title_ta": "பருவம் 1: தமிழின் இனிமை & வீரவிளையாட்டுகள்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch2",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 1: கவிதை எழுதுவேன் & கல்வியே தெய்வம் (பாரதிதாசன்)",
+  "title_ta": "பருவம் 1: கல்வியே தெய்வம்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch3",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 1: விடியும் வேளை & திருக்குறள் அறத்துப்பால்",
+  "title_ta": "பருவம் 1: விடியும் வேளை & திருக்குறள்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch4",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 2: எதனாலே? எதனாலே? (அறிவியல் வினாக்கள் பாடல்)",
+  "title_ta": "பருவம் 2: எதனாலே? எதனாலே? (அறிவியல் சிந்தனை)"
+ },
+ {
+  "chapter_id": "c5-tamil-ch5",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 2: கல்விச் செல்வமும் பொருட்செல்வமும் (பட்டிமன்றம்)",
+  "title_ta": "பருவம் 2: கல்விச் செல்வமும் பொருட்செல்வமும்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch6",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 2: மூதுரை (ஔவையார் - அடக்கம் உடையார் அறிவிலர் என்றெண்ணி)",
+  "title_ta": "பருவம் 2: மூதுரை (ஔவையார்)"
+ },
+ {
+  "chapter_id": "c5-tamil-ch7",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 3: சிறுபஞ்சமூலம் & நட்புக்கு எல்லை இல்லை",
+  "title_ta": "பருவம் 3: சிறுபஞ்சமூலம் & நட்புக்கு எல்லை இல்லை"
+ },
+ {
+  "chapter_id": "c5-tamil-ch8",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 3: நன்னெறி (சிவப்பிரகாசர்) & விழிப்புணர்வு கதைகள்",
+  "title_ta": "பருவம் 3: நன்னெறி & விழிப்புணர்வு கதைகள்"
+ },
+ {
+  "chapter_id": "c5-tamil-ch9",
+  "subject_id": "c5-tamil",
+  "title_en": "பருவம் 3: அறநெறிச்சாரம் (முனைப்பாடியார்) & திருக்குறள்",
+  "title_ta": "பருவம் 3: அறநெறிச்சாரம் & திருக்குறள்"
+ },
+ {
+  "chapter_id": "c6-english-ch1",
+  "subject_id": "c6-english",
+  "title_en": "Term 1 - Unit 1: Sea Turtles & The Crocodile",
+  "title_ta": "பருவம் 1 - அலகு 1: கடலாமைகள் & முதலை"
+ },
+ {
+  "chapter_id": "c6-english-ch2",
+  "subject_id": "c6-english",
+  "title_en": "Term 1 - Unit 2: When the Trees Walked & Trees",
+  "title_ta": "பருவம் 1 - அலகு 2: மரங்கள் நடந்தபோது & மரங்கள்"
+ },
+ {
+  "chapter_id": "c6-english-ch3",
+  "subject_id": "c6-english",
+  "title_en": "Term 1 - Unit 3: A Visitor from Distant Lands & I Dream of Spices",
+  "title_ta": "பருவம் 1 - அலகு 3: தொலைதூர விருந்தினர் & வாசனைத் திரவியங்கள்"
+ },
+ {
+  "chapter_id": "c6-english-ch4",
+  "subject_id": "c6-english",
+  "title_en": "Term 2 - Unit 1: Sports Stars & Team Work",
+  "title_ta": "பருவம் 2 - அலகு 1: விளையாட்டு நட்சத்திரங்கள் & கூட்டு உழைப்பு"
+ },
+ {
+  "chapter_id": "c6-english-ch5",
+  "subject_id": "c6-english",
+  "title_en": "Term 2 - Unit 2: Trip to Ooty & From a Railway Carriage",
+  "title_ta": "பருவம் 2 - அலகு 2: ஊட்டிப் பயணம் & ரயில் பெட்டியிலிருந்து"
+ },
+ {
+  "chapter_id": "c6-english-ch6",
+  "subject_id": "c6-english",
+  "title_en": "Term 3 - Unit 1: Who Owns the Water? & Indian Seasons",
+  "title_ta": "பருவம் 3 - அலகு 1: நீரின் உரிமையாளர் யார்? & இந்தியப் பருவங்கள்"
+ },
+ {
+  "chapter_id": "c6-english-ch7",
+  "subject_id": "c6-english",
+  "title_en": "Term 3 - Unit 2: That Sunday Morning & The Jungle Book",
+  "title_ta": "பருவம் 3 - அலகு 2: அந்த ஞாயிற்றுக்கிழமை காலை & ஜங்கிள் புக்"
+ },
+ {
+  "chapter_id": "c6-math-ch1",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 1: Numbers (பெரிய எண்கள்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: எண்கள்"
+ },
+ {
+  "chapter_id": "c6-math-ch2",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 2: Introduction to Algebra (இயற்கணிதம்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: இயற்கணிதம் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c6-math-ch3",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 3: Ratio and Proportion (விகிதம் மற்றும் விகித சமம்)",
+  "title_ta": "பருவம் 1 - பாடம் 3: விகிதம் மற்றும் விகித சமம்"
+ },
+ {
+  "chapter_id": "c6-math-ch4",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 4: Geometry (வடிவியல்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: வடிவியல்"
+ },
+ {
+  "chapter_id": "c6-math-ch5",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 5: Statistics (புள்ளியியல்)",
+  "title_ta": "பருவம் 1 - பாடம் 5: புள்ளியியல்"
+ },
+ {
+  "chapter_id": "c6-math-ch6",
+  "subject_id": "c6-math",
+  "title_en": "Term 1 - Ch 6: Information Processing (தகவல் செயலாக்கம்)",
+  "title_ta": "பருவம் 1 - பாடம் 6: தகவல் செயலாக்கம்"
+ },
+ {
+  "chapter_id": "c6-math-ch7",
+  "subject_id": "c6-math",
+  "title_en": "Term 2 - Ch 1: Numbers II - Factors & Multiples (எண்கள் - பகா எண்கள்)",
+  "title_ta": "பருவம் 2 - பாடம் 1: எண்கள் (பகா மற்றும் பகு எண்கள்)"
+ },
+ {
+  "chapter_id": "c6-math-ch8",
+  "subject_id": "c6-math",
+  "title_en": "Term 2 - Ch 2: Measurements (அளவைகள்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: அளவைகள்"
+ },
+ {
+  "chapter_id": "c6-math-ch9",
+  "subject_id": "c6-math",
+  "title_en": "Term 2 - Ch 3: Bills, Profit and Loss (பட்டியல், இலாபம் மற்றும் நட்டம்)",
+  "title_ta": "பருவம் 2 - பாடம் 3: பட்டியல், இலாபம் மற்றும் நட்டம்"
+ },
+ {
+  "chapter_id": "c6-math-ch10",
+  "subject_id": "c6-math",
+  "title_en": "Term 2 - Ch 4: Geometry II - Triangles (முக்கோணங்கள்)",
+  "title_ta": "பருவம் 2 - பாடம் 4: வடிவியல் (முக்கோணங்கள்)"
+ },
+ {
+  "chapter_id": "c6-math-ch11",
+  "subject_id": "c6-math",
+  "title_en": "Term 3 - Ch 1: Fractions (பின்னங்கள்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: பின்னங்கள்"
+ },
+ {
+  "chapter_id": "c6-math-ch12",
+  "subject_id": "c6-math",
+  "title_en": "Term 3 - Ch 2: Integers (முழுக்கள்)",
+  "title_ta": "பருவம் 3 - பாடம் 2: முழுக்கள்"
+ },
+ {
+  "chapter_id": "c6-math-ch13",
+  "subject_id": "c6-math",
+  "title_en": "Term 3 - Ch 3: Perimeter and Area (சுற்றளவு மற்றும் பரப்பளவு)",
+  "title_ta": "பருவம் 3 - பாடம் 3: சுற்றளவு மற்றும் பரப்பளவு"
+ },
+ {
+  "chapter_id": "c6-math-ch14",
+  "subject_id": "c6-math",
+  "title_en": "Term 3 - Ch 4: Symmetry (சமச்சீர்த் தன்மை)",
+  "title_ta": "பருவம் 3 - பாடம் 4: சமச்சீர்த் தன்மை"
+ },
+ {
+  "chapter_id": "c6-science-ch1",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 1: Measurements (அளவீடுகள்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: அளவீடுகள்"
+ },
+ {
+  "chapter_id": "c6-science-ch2",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 2: Force and Motion (விசையும் இயக்கமும்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: விசையும் இயக்கமும்"
+ },
+ {
+  "chapter_id": "c6-science-ch3",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 3: Matter Around Us (பருப்பொருள்கள்)",
+  "title_ta": "பருவம் 1 - பாடம் 3: நம்மைச் சுற்றியுள்ள பருப்பொருள்கள்"
+ },
+ {
+  "chapter_id": "c6-science-ch4",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 4: The Living World of Plants (தாவரங்கள் உலகம்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: தாவரங்கள் வாழும் உலகம்"
+ },
+ {
+  "chapter_id": "c6-science-ch5",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 5: Living World of Animals (விலங்குகள் உலகம்)",
+  "title_ta": "பருவம் 1 - பாடம் 5: விலங்குகள் வாழும் உலகம்"
+ },
+ {
+  "chapter_id": "c6-science-ch6",
+  "subject_id": "c6-science",
+  "title_en": "Term 1 - Ch 6: Health and Hygiene (உடல் நலம் மற்றும் சுகாதாரம்)",
+  "title_ta": "பருவம் 1 - பாடம் 6: உடல் நலமும் சுகாதாரமும்"
+ },
+ {
+  "chapter_id": "c6-science-ch7",
+  "subject_id": "c6-science",
+  "title_en": "Term 2 - Ch 1: Heat (வெப்பம்)",
+  "title_ta": "பருவம் 2 - பாடம் 1: வெப்பம்"
+ },
+ {
+  "chapter_id": "c6-science-ch8",
+  "subject_id": "c6-science",
+  "title_en": "Term 2 - Ch 2: Electricity (மின்னியல்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: மின்னியல்"
+ },
+ {
+  "chapter_id": "c6-science-ch9",
+  "subject_id": "c6-science",
+  "title_en": "Term 2 - Ch 3: Air (காற்று)",
+  "title_ta": "பருவம் 2 - பாடம் 3: காற்று"
+ },
+ {
+  "chapter_id": "c6-science-ch10",
+  "subject_id": "c6-science",
+  "title_en": "Term 2 - Ch 4: The Cell (செல்)",
+  "title_ta": "பருவம் 2 - பாடம் 4: செல் அமைப்பு"
+ },
+ {
+  "chapter_id": "c6-science-ch11",
+  "subject_id": "c6-science",
+  "title_en": "Term 2 - Ch 5: Human Organ Systems (மனித உறுப்பு மண்டலங்கள்)",
+  "title_ta": "பருவம் 2 - பாடம் 5: மனித உறுப்பு மண்டலங்கள்"
+ },
+ {
+  "chapter_id": "c6-science-ch12",
+  "subject_id": "c6-science",
+  "title_en": "Term 3 - Ch 1: Magnetism (காந்தவியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: காந்தவியல்"
+ },
+ {
+  "chapter_id": "c6-science-ch13",
+  "subject_id": "c6-science",
+  "title_en": "Term 3 - Ch 2: Water (நீர்)",
+  "title_ta": "பருவம் 3 - பாடம் 2: நீர்"
+ },
+ {
+  "chapter_id": "c6-science-ch14",
+  "subject_id": "c6-science",
+  "title_en": "Term 3 - Ch 3: Chemistry in Everyday Life (அன்றாட வாழ்வில் வேதியியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 3: அன்றாட வாழ்வில் வேதியியல்"
+ },
+ {
+  "chapter_id": "c6-science-ch15",
+  "subject_id": "c6-science",
+  "title_en": "Term 3 - Ch 4: Our Environment (நமது சுற்றுச்சூழல்)",
+  "title_ta": "பருவம் 3 - பாடம் 4: நமது சுற்றுச்சூழல்"
+ },
+ {
+  "chapter_id": "c6-social-ch1",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - History Ch 1: What is History? (வரலாறு என்றால் என்ன?)",
+  "title_ta": "பருவம் 1 - வரலாறு 1: வரலாறு என்றால் என்ன?"
+ },
+ {
+  "chapter_id": "c6-social-ch2",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - History Ch 2: Human Evolution (மனிதர்களின் பரிணாம வளர்ச்சி)",
+  "title_ta": "பருவம் 1 - வரலாறு 2: மனிதர்களின் பரிணாம வளர்ச்சி"
+ },
+ {
+  "chapter_id": "c6-social-ch3",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - History Ch 3: Indus Civilisation (சிந்து வெளி நாகரிகம்)",
+  "title_ta": "பருவம் 1 - வரலாறு 3: சிந்து வெளி நாகரிகம்"
+ },
+ {
+  "chapter_id": "c6-social-ch4",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - History Ch 4: Ancient Cities of Tamilagam (பண்டைய தமிழக நகரங்கள்)",
+  "title_ta": "பருவம் 1 - வரலாறு 4: தமிழ்நாட்டின் பண்டைய நகரங்கள்"
+ },
+ {
+  "chapter_id": "c6-social-ch5",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - Geography Ch 1: The Universe and Solar System (சூரியக் குடும்பம்)",
+  "title_ta": "பருவம் 1 - புவியியல் 1: பேரண்டம் மற்றும் சூரியக் குடும்பம்"
+ },
+ {
+  "chapter_id": "c6-social-ch6",
+  "subject_id": "c6-social",
+  "title_en": "Term 1 - Civics Ch 1: Understanding Diversity (பன்முகத்தன்மை)",
+  "title_ta": "பருவம் 1 - குடிமையியல் 1: பன்முகத்தன்மையை அறிவோம்"
+ },
+ {
+  "chapter_id": "c6-social-ch7",
+  "subject_id": "c6-social",
+  "title_en": "Term 2 - History Ch 1: Great Thinkers and New Faiths (புத்தம் & சமணம்)",
+  "title_ta": "பருவம் 2 - வரலாறு 1: மாபெரும் சிந்தனையாளர்களும் புதிய நம்பிக்கைகளும்"
+ },
+ {
+  "chapter_id": "c6-social-ch8",
+  "subject_id": "c6-social",
+  "title_en": "Term 2 - Civics Ch 1: National Symbols (தேசியச் சின்னங்கள்)",
+  "title_ta": "பருவம் 2 - குடிமையியல் 1: தேசியச் சின்னங்கள்"
+ },
+ {
+  "chapter_id": "c6-social-ch9",
+  "subject_id": "c6-social",
+  "title_en": "Term 2 - Civics Ch 2: The Constitution of India (இந்திய அரசமைப்புச் சட்டம்)",
+  "title_ta": "பருவம் 2 - குடிமையியல் 2: இந்திய அரசமைப்புச் சட்டம்"
+ },
+ {
+  "chapter_id": "c6-social-ch10",
+  "subject_id": "c6-social",
+  "title_en": "Term 3 - History Ch 1: Society and Culture in Ancient Tamizhagam: The Sangam Age",
+  "title_ta": "பருவம் 3 - வரலாறு 1: பண்டைய தமிழகத்தில் சங்க காலம்"
+ },
+ {
+  "chapter_id": "c6-social-ch11",
+  "subject_id": "c6-social",
+  "title_en": "Term 3 - History Ch 2: South Indian Kingdoms (தென்னிந்திய அரசுகள்)",
+  "title_ta": "பருவம் 3 - வரலாறு 2: தென்னிந்திய அரசுகள் (பல்லவர், சாளுக்கியர்)"
+ },
+ {
+  "chapter_id": "c6-social-ch12",
+  "subject_id": "c6-social",
+  "title_en": "Term 3 - Civics Ch 1: Democracy (மக்களாட்சி)",
+  "title_ta": "பருவம் 3 - குடிமையியல் 1: மக்களாட்சி"
+ },
+ {
+  "chapter_id": "c6-tamil-ch1",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 1 - இயல் 1: இன்பத்தமிழ் & தமிழ்க்கும்மி",
+  "title_ta": "பருவம் 1 - இயல் 1: இன்பத்தமிழ் & தமிழ்க்கும்மி"
+ },
+ {
+  "chapter_id": "c6-tamil-ch2",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 1 - இயல் 2: சிலப்பதிகாரம் & காணி நிலம்",
+  "title_ta": "பருவம் 1 - இயல் 2: சிலப்பதிகாரம் & காணி நிலம்"
+ },
+ {
+  "chapter_id": "c6-tamil-ch3",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 1 - இயல் 3: அறிவியல் ஆத்திசூடி & கணியனின் நண்பன்",
+  "title_ta": "பருவம் 1 - இயல் 3: அறிவியல் ஆத்திசூடி & கணியனின் நண்பன்"
+ },
+ {
+  "chapter_id": "c6-tamil-ch4",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 2 - இயல் 1: மூதுரை & கல்விக்கண் திறந்தவர்",
+  "title_ta": "பருவம் 2 - இயல் 1: மூதுரை & கல்விக்கண் திறந்தவர்"
+ },
+ {
+  "chapter_id": "c6-tamil-ch5",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 2 - இயல் 2: ஆசாரக்கோவை & தமிழர் பெருவிழா",
+  "title_ta": "பருவம் 2 - இயல் 2: ஆசாரக்கோவை & தமிழர் பெருவிழா"
+ },
+ {
+  "chapter_id": "c6-tamil-ch6",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 2 - இயல் 3: நானிலம் படைத்தவன் & வளரும் வணிகம்",
+  "title_ta": "பருவம் 2 - இயல் 3: நானிலம் படைத்தவன் & வளரும் வணிகம்"
+ },
+ {
+  "chapter_id": "c6-tamil-ch7",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 3 - இயல் 1: பாரதம் அன்றைய நாற்றங்கால் & தமிழ்நாட்டில் காந்தி",
+  "title_ta": "பருவம் 3 - இயல் 1: பாரதம் அன்றைய நாற்றங்கால் & தமிழ்நாட்டில் காந்தி"
+ },
+ {
+  "chapter_id": "c6-tamil-ch8",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 3 - இயல் 2: பராபரக் கண்ணி & நீங்கள் நல்லவர்",
+  "title_ta": "பருவம் 3 - இயல் 2: பராபரக் கண்ணி & நீங்கள் நல்லவர்"
+ },
+ {
+  "chapter_id": "c6-tamil-ch9",
+  "subject_id": "c6-tamil",
+  "title_en": "Term 3 - இயல் 3: ஆசிய ஜோதி & திருக்குறள்",
+  "title_ta": "பருவம் 3 - இயல் 3: ஆசிய ஜோதி & திருக்குறள்"
+ },
+ {
+  "chapter_id": "c7-english-ch1",
+  "subject_id": "c7-english",
+  "title_en": "Term 1 - Unit 1: Eidgah & The Computer Swallowed Grandma",
+  "title_ta": "பருவம் 1 - அலகு 1: ஈத்கா & பாட்டியை விழுங்கிய கணினி"
+ },
+ {
+  "chapter_id": "c7-english-ch2",
+  "subject_id": "c7-english",
+  "title_en": "Term 1 - Unit 2: The Wind on Haunted Hill & The Listeners",
+  "title_ta": "பருவம் 1 - அலகு 2: பேய் மலையில் காற்று & கேட்பவர்கள்"
+ },
+ {
+  "chapter_id": "c7-english-ch3",
+  "subject_id": "c7-english",
+  "title_en": "Term 1 - Unit 3: A Prayer to the Teacher & Your Space",
+  "title_ta": "பருவம் 1 - அலகு 3: ஆசிரியருக்கு ஒரு பிரார்த்தனை & உங்கள் இடம்"
+ },
+ {
+  "chapter_id": "c7-english-ch4",
+  "subject_id": "c7-english",
+  "title_en": "Term 2 - Unit 1: Adventures of Don Quixote & The Poem of Adventure",
+  "title_ta": "பருவம் 2 - அலகு 1: டான் குவிக்சோட்டின் சாகசங்கள்"
+ },
+ {
+  "chapter_id": "c7-english-ch5",
+  "subject_id": "c7-english",
+  "title_en": "Term 2 - Unit 2: The Last Stone Carver & Wandering Singers",
+  "title_ta": "பருவம் 2 - அலகு 2: கடைசிச் சிற்பி & நாடோடிப் பாடகர்கள்"
+ },
+ {
+  "chapter_id": "c7-english-ch6",
+  "subject_id": "c7-english",
+  "title_en": "Term 3 - Unit 1: Journey by Train & Sea Fever",
+  "title_ta": "பருவம் 3 - அலகு 1: ரயில் பயணம் & கடல் காய்ச்சல்"
+ },
+ {
+  "chapter_id": "c7-english-ch7",
+  "subject_id": "c7-english",
+  "title_en": "Term 3 - Unit 2: Neerja Bhanot: A Story of Self-Sacrifice & Courage",
+  "title_ta": "பருவம் 3 - அலகு 2: நீரஜா பனோத் & துணிவு"
+ },
+ {
+  "chapter_id": "c7-math-ch1",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 1: Number System (முழுக்கள்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: எண்முறை (முழுக்களின் செயல்பாடுகள்)"
+ },
+ {
+  "chapter_id": "c7-math-ch2",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 2: Measurements (இணைகரம், சாய்சதுரம்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: அளவைகள் (இணைகரம் & சாய்சதுரம்)"
+ },
+ {
+  "chapter_id": "c7-math-ch3",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 3: Algebra (இயற்கணிதம்)",
+  "title_ta": "பருவம் 1 - பாடம் 3: இயற்கணிதக் கோவைகள்"
+ },
+ {
+  "chapter_id": "c7-math-ch4",
+  "subject_id": "c7-math",
+  "title_en": "Term 1 - Ch 4: Direct and Inverse Proportion (நேர் மற்றும் எதிர் விகிதங்கள்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: நேர் மற்றும் எதிர் விகிதங்கள்"
+ },
+ {
+  "chapter_id": "c7-math-ch5",
+  "subject_id": "c7-math",
+  "title_en": "Term 2 - Ch 1: Number System II - Decimal Numbers (தசம எண்கள்)",
+  "title_ta": "பருவம் 2 - பாடம் 1: தசம எண்கள்"
+ },
+ {
+  "chapter_id": "c7-math-ch6",
+  "subject_id": "c7-math",
+  "title_en": "Term 2 - Ch 2: Measurements II - Circle (வட்டம்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: வட்டத்தின் சுற்றளவு & பரப்பளவு"
+ },
+ {
+  "chapter_id": "c7-math-ch7",
+  "subject_id": "c7-math",
+  "title_en": "Term 2 - Ch 3: Algebra II - Exponents and Powers (அடுக்குகள்)",
+  "title_ta": "பருவம் 2 - பாடம் 3: அடுக்குகள் மற்றும் அடுக்கு விதிகள்"
+ },
+ {
+  "chapter_id": "c7-math-ch8",
+  "subject_id": "c7-math",
+  "title_en": "Term 3 - Ch 1: Number System III - Fractions & Decimals (பின்னங்கள்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: பின்னங்கள் மற்றும் தசமங்கள்"
+ },
+ {
+  "chapter_id": "c7-math-ch9",
+  "subject_id": "c7-math",
+  "title_en": "Term 3 - Ch 2: Percentage and Simple Interest (சதவீதம் மற்றும் தனிவட்டி)",
+  "title_ta": "பருவம் 3 - பாடம் 2: சதவீதம் மற்றும் தனிவட்டி"
+ },
+ {
+  "chapter_id": "c7-math-ch10",
+  "subject_id": "c7-math",
+  "title_en": "Term 3 - Ch 3: Statistics (புள்ளியியல் - சராசரி, இடைநிலை)",
+  "title_ta": "பருவம் 3 - பாடம் 3: புள்ளியியல் (சராசரி, இடைநிலை, முகடு)"
+ },
+ {
+  "chapter_id": "c7-science-ch1",
+  "subject_id": "c7-science",
+  "title_en": "Term 1 - Ch 1: Measurement (அளவீட்டியல்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: அளவீட்டியல்"
+ },
+ {
+  "chapter_id": "c7-science-ch2",
+  "subject_id": "c7-science",
+  "title_en": "Term 1 - Ch 2: Force and Motion (விசையும் இயக்கமும்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: விசையும் இயக்கமும்"
+ },
+ {
+  "chapter_id": "c7-science-ch3",
+  "subject_id": "c7-science",
+  "title_en": "Term 1 - Ch 3: Atomic Structure (அணு அமைப்பு)",
+  "title_ta": "பருவம் 1 - பாடம் 3: அணு அமைப்பு"
+ },
+ {
+  "chapter_id": "c7-science-ch4",
+  "subject_id": "c7-science",
+  "title_en": "Term 1 - Ch 4: Reproduction in Plants (தாவர இனப்பெருக்கம்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: தாவரங்களின் இனப்பெருக்கம் மற்றும் மாற்றுருக்கள்"
+ },
+ {
+  "chapter_id": "c7-science-ch5",
+  "subject_id": "c7-science",
+  "title_en": "Term 2 - Ch 1: Heat and Temperature (வெப்பம் மற்றும் வெப்பநிலை)",
+  "title_ta": "பருவம் 2 - பாடம் 1: வெப்பம் மற்றும் வெப்பநிலை"
+ },
+ {
+  "chapter_id": "c7-science-ch6",
+  "subject_id": "c7-science",
+  "title_en": "Term 2 - Ch 2: Electricity (மின்னியல்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: மின்னியல் (தொடர் & பக்க இணைப்பு)"
+ },
+ {
+  "chapter_id": "c7-science-ch7",
+  "subject_id": "c7-science",
+  "title_en": "Term 2 - Ch 3: Cell Biology (செல் உயிரியல்)",
+  "title_ta": "பருவம் 2 - பாடம் 3: செல் உயிரியல்"
+ },
+ {
+  "chapter_id": "c7-science-ch8",
+  "subject_id": "c7-science",
+  "title_en": "Term 3 - Ch 1: Light (ஒளியியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: ஒளியியல் (ஆடிகள்)"
+ },
+ {
+  "chapter_id": "c7-science-ch9",
+  "subject_id": "c7-science",
+  "title_en": "Term 3 - Ch 2: Polymer Chemistry (பாலிமர் வேதியியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 2: பாலிமர் வேதியியல்"
+ },
+ {
+  "chapter_id": "c7-science-ch10",
+  "subject_id": "c7-science",
+  "title_en": "Term 3 - Ch 3: Animals in Daily Life (அன்றாட வாழ்வில் விலங்குகள்)",
+  "title_ta": "பருவம் 3 - பாடம் 3: அன்றாட வாழ்வில் விலங்குகள்"
+ },
+ {
+  "chapter_id": "c7-social-ch1",
+  "subject_id": "c7-social",
+  "title_en": "Term 1 - History 1: Sources of Medieval India (வரலாற்று ஆதாரங்கள்)",
+  "title_ta": "பருவம் 1 - வரலாறு 1: இடைக்கால இந்திய வரலாற்று ஆதாரங்கள்"
+ },
+ {
+  "chapter_id": "c7-social-ch2",
+  "subject_id": "c7-social",
+  "title_en": "Term 1 - History 2: Emergence of Kingdoms in South India: Later Cholas and Pandyas",
+  "title_ta": "பருவம் 1 - வரலாறு 2: பிற்காலச் சோழர்களும் பாண்டியர்களும்"
+ },
+ {
+  "chapter_id": "c7-social-ch3",
+  "subject_id": "c7-social",
+  "title_en": "Term 1 - History 3: The Delhi Sultanate (தில்லி சுல்தானியம்)",
+  "title_ta": "பருவம் 1 - வரலாறு 3: தில்லி சுல்தானியம்"
+ },
+ {
+  "chapter_id": "c7-social-ch4",
+  "subject_id": "c7-social",
+  "title_en": "Term 1 - Geography 1: Interior of the Earth (புவியின் உள் அமைப்பு)",
+  "title_ta": "பருவம் 1 - புவியியல் 1: புவியின் உள் அமைப்பு"
+ },
+ {
+  "chapter_id": "c7-social-ch5",
+  "subject_id": "c7-social",
+  "title_en": "Term 2 - History 1: The Mughal Empire (முகலாயப் பேரரசு)",
+  "title_ta": "பருவம் 2 - வரலாறு 1: முகலாயப் பேரரசு"
+ },
+ {
+  "chapter_id": "c7-social-ch6",
+  "subject_id": "c7-social",
+  "title_en": "Term 2 - History 2: Vijayanagar and Bahmani Kingdoms (விஜயநகர அரசு)",
+  "title_ta": "பருவம் 2 - வரலாறு 2: விஜயநகர மற்றும் பாமினி அரசுகள்"
+ },
+ {
+  "chapter_id": "c7-social-ch7",
+  "subject_id": "c7-social",
+  "title_en": "Term 2 - Civics 1: State Government (மாநில அரசு)",
+  "title_ta": "பருவம் 2 - குடிமையியல் 1: மாநில அரசு"
+ },
+ {
+  "chapter_id": "c7-social-ch8",
+  "subject_id": "c7-social",
+  "title_en": "Term 3 - History 1: Art and Architecture of Tamil Nadu (தமிழ்நாட்டுக் கலைகள்)",
+  "title_ta": "பருவம் 3 - வரலாறு 1: தமிழ்நாட்டின் கலை மற்றும் கட்டடக் கலை"
+ },
+ {
+  "chapter_id": "c7-social-ch9",
+  "subject_id": "c7-social",
+  "title_en": "Term 3 - Civics 1: Women Empowerment (பெண்கள் மேம்பாடு)",
+  "title_ta": "பருவம் 3 - குடிமையியல் 1: பெண்கள் மேம்பாடு"
+ },
+ {
+  "chapter_id": "c7-tamil-ch1",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 1 - இயல் 1: எங்கள் தமிழ் & ஒன்றல்ல இரண்டல்ல",
+  "title_ta": "பருவம் 1 - இயல் 1: எங்கள் தமிழ் & ஒன்றல்ல இரண்டல்ல"
+ },
+ {
+  "chapter_id": "c7-tamil-ch2",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 1 - இயல் 2: காடு & அப்படியே நிற்கட்டும் அந்த மரம்",
+  "title_ta": "பருவம் 1 - இயல் 2: காடு & அப்படியே நிற்கட்டும் அந்த மரம்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch3",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 1 - இயல் 3: புலி தங்கிய குகை & பாஞ்சை வளம்",
+  "title_ta": "பருவம் 1 - இயல் 3: புலி தங்கிய குகை & பாஞ்சை வளம்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch4",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 2 - இயல் 1: கலங்கரை விளக்கம் & கவின்மிகு கப்பல்",
+  "title_ta": "பருவம் 2 - இயல் 1: கலங்கரை விளக்கம் & கவின்மிகு கப்பல்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch5",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 2 - இயல் 2: இன்பத்தமிழ்க் கல்வி & ஏடென்று கல்வி",
+  "title_ta": "பருவம் 2 - இயல் 2: இன்பத்தமிழ்க் கல்வி & ஏடென்று கல்வி"
+ },
+ {
+  "chapter_id": "c7-tamil-ch6",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 2 - இயல் 3: ஒரு வேண்டுகோள் & இரட்டுற மொழிதல்",
+  "title_ta": "பருவம் 2 - இயல் 3: ஒரு வேண்டுகோள் & இரட்டுற மொழிதல்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch7",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 3 - இயல் 1: விருந்தோம்பல் & வயலும் வாழ்வும்",
+  "title_ta": "பருவம் 3 - இயல் 1: விருந்தோம்பல் & வயலும் வாழ்வும்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch8",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 3 - இயல் 2: புதுமை விளக்கு & அறநெறிச் சாரம்",
+  "title_ta": "பருவம் 3 - இயல் 2: புதுமை விளக்கு & அறநெறிச் சாரம்"
+ },
+ {
+  "chapter_id": "c7-tamil-ch9",
+  "subject_id": "c7-tamil",
+  "title_en": "Term 3 - இயல் 3: மலைப்பொழிவு & திருக்குறள்",
+  "title_ta": "பருவம் 3 - இயல் 3: மலைப்பொழிவு & திருக்குறள்"
+ },
+ {
+  "chapter_id": "c8-english-ch1",
+  "subject_id": "c8-english",
+  "title_en": "Term 1 - Unit 1: The Nose-Jewel & Special Hero",
+  "title_ta": "பருவம் 1 - அலகு 1: மூக்குத்தி & தனித்துவத் தந்தை"
+ },
+ {
+  "chapter_id": "c8-english-ch2",
+  "subject_id": "c8-english",
+  "title_en": "Term 1 - Unit 2: Hobby Turns into a Career & Jim Corbett",
+  "title_ta": "பருவம் 1 - அலகு 2: பொழுதுபோக்கும் தொழிலாகும் & ஜிம் கார்பெட்"
+ },
+ {
+  "chapter_id": "c8-english-ch3",
+  "subject_id": "c8-english",
+  "title_en": "Term 1 - Unit 3: Sir Isaac Newton & The Three Questions",
+  "title_ta": "பருவம் 1 - அலகு 3: ஐசக் நியூட்டன் & மூன்று கேள்விகள்"
+ },
+ {
+  "chapter_id": "c8-english-ch4",
+  "subject_id": "c8-english",
+  "title_en": "Term 2 - Unit 1: My Reminiscence & A Thing of Beauty",
+  "title_ta": "பருவம் 2 - அலகு 1: என் நினைவலைகள் & அழகிய பொருள்"
+ },
+ {
+  "chapter_id": "c8-english-ch5",
+  "subject_id": "c8-english",
+  "title_en": "Term 2 - Unit 2: Being Safe & Fire Work Night",
+  "title_ta": "பருவம் 2 - அலகு 2: பாதுகாப்பாக இருத்தல் & பட்டாசு இரவு"
+ },
+ {
+  "chapter_id": "c8-english-ch6",
+  "subject_id": "c8-english",
+  "title_en": "Term 3 - Unit 1: Friendship & Lessons in Life",
+  "title_ta": "பருவம் 3 - அலகு 1: நட்பு & வாழ்க்கைப் பாடங்கள்"
+ },
+ {
+  "chapter_id": "c8-english-ch7",
+  "subject_id": "c8-english",
+  "title_en": "Term 3 - Unit 2: Cyber Safety & The Mystery of the Cyber Friend",
+  "title_ta": "பருவம் 3 - அலகு 2: இணையப் பாதுகாப்பு"
+ },
+ {
+  "chapter_id": "c8-math-ch1",
+  "subject_id": "c8-math",
+  "title_en": "Term 1 - Ch 1: Rational Numbers (விகிதமுறு எண்கள்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: விகிதமுறு எண்கள்"
+ },
+ {
+  "chapter_id": "c8-math-ch2",
+  "subject_id": "c8-math",
+  "title_en": "Term 1 - Ch 2: Measurements - Circular Sector (அளவைகள்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: வட்டக்கோணப் பகுதி & கூட்டு உருவங்கள்"
+ },
+ {
+  "chapter_id": "c8-math-ch3",
+  "subject_id": "c8-math",
+  "title_en": "Term 1 - Ch 3: Algebra - Identities and Factorisation (இயற்கணிதம்)",
+  "title_ta": "பருவம் 1 - பாடம் 3: இயற்கணித முற்றொருமைகள் & காரணிப்படுத்துதல்"
+ },
+ {
+  "chapter_id": "c8-math-ch4",
+  "subject_id": "c8-math",
+  "title_en": "Term 1 - Ch 4: Geometry - Construction of Quadrilaterals (வடிவியல்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: நாற்கரங்கள் & சரிவகம் வரைதல்"
+ },
+ {
+  "chapter_id": "c8-math-ch5",
+  "subject_id": "c8-math",
+  "title_en": "Term 2 - Ch 1: Life Mathematics - Compound Interest (வாழ்வியல் கணிதம்)",
+  "title_ta": "பருவம் 2 - பாடம் 1: கூட்டுவட்டி & இலாப நட்டம்"
+ },
+ {
+  "chapter_id": "c8-math-ch6",
+  "subject_id": "c8-math",
+  "title_en": "Term 2 - Ch 2: Algebra II - Linear Equations (ஒருபடிச் சமன்பாடுகள்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: ஒரு மாறியில் அமைந்த ஒருபடிச் சமன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c8-math-ch7",
+  "subject_id": "c8-math",
+  "title_en": "Term 2 - Ch 3: Information Processing (தகவல் செயலாக்கம்)",
+  "title_ta": "பருவம் 2 - பாடம் 3: தகவல் செயலாக்கம் & வரைபடக் கோட்பாடு"
+ },
+ {
+  "chapter_id": "c8-math-ch8",
+  "subject_id": "c8-math",
+  "title_en": "Term 3 - Ch 1: Numbers - Square and Cube Numbers (வர்க்கம் & கன எண்கள்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: வர்க்க எண்கள் & கனமூலம்"
+ },
+ {
+  "chapter_id": "c8-math-ch9",
+  "subject_id": "c8-math",
+  "title_en": "Term 3 - Ch 2: Geometry II - Triangles and Concurrency (வடிவியல் II)",
+  "title_ta": "பருவம் 3 - பாடம் 2: நடுக்கோட்டு மையம் & செங்கோட்டு மையம்"
+ },
+ {
+  "chapter_id": "c8-math-ch10",
+  "subject_id": "c8-math",
+  "title_en": "Term 3 - Ch 3: Statistics - Histograms and Pie Charts (புள்ளியியல்)",
+  "title_ta": "பருவம் 3 - பாடம் 3: நிகழ்வெண் செவ்வகப்படம் & வட்ட விளக்கப்படம்"
+ },
+ {
+  "chapter_id": "c8-science-ch1",
+  "subject_id": "c8-science",
+  "title_en": "Term 1 - Ch 1: Measurement (அளவீட்டியல் - SI அடிப்படை அலகுகள்)",
+  "title_ta": "பருவம் 1 - பாடம் 1: அளவீட்டியல் (SI அலகுகள்)"
+ },
+ {
+  "chapter_id": "c8-science-ch2",
+  "subject_id": "c8-science",
+  "title_en": "Term 1 - Ch 2: Forces and Pressure (விசையும் அழுத்தமும்)",
+  "title_ta": "பருவம் 1 - பாடம் 2: விசையும் அழுத்தமும்"
+ },
+ {
+  "chapter_id": "c8-science-ch3",
+  "subject_id": "c8-science",
+  "title_en": "Term 1 - Ch 3: Light (ஒளியியல் - கோள ஆடிகள்)",
+  "title_ta": "பருவம் 1 - பாடம் 3: ஒளியியல் (குழி & குவி ஆடிகள்)"
+ },
+ {
+  "chapter_id": "c8-science-ch4",
+  "subject_id": "c8-science",
+  "title_en": "Term 1 - Ch 4: Matter Around Us (பருப்பொருள்கள் & குறியீடுகள்)",
+  "title_ta": "பருவம் 1 - பாடம் 4: தனிமங்கள், சேர்மங்கள் மற்றும் குறியீடுகள்"
+ },
+ {
+  "chapter_id": "c8-science-ch5",
+  "subject_id": "c8-science",
+  "title_en": "Term 2 - Ch 1: Heat (வெப்பவியல் - தன்வெப்ப ஏற்புத்திறன்)",
+  "title_ta": "பருவம் 2 - பாடம் 1: வெப்பம் மற்றும் வெப்பப் பரிமாற்றம்"
+ },
+ {
+  "chapter_id": "c8-science-ch6",
+  "subject_id": "c8-science",
+  "title_en": "Term 2 - Ch 2: Electricity (மின்னியல் - நிலைமின் & மின்னோட்டம்)",
+  "title_ta": "பருவம் 2 - பாடம் 2: மின்னியல் (மின்னூட்டம் & மின்னோட்டம்)"
+ },
+ {
+  "chapter_id": "c8-science-ch7",
+  "subject_id": "c8-science",
+  "title_en": "Term 2 - Ch 3: Air and Chemical Changes (காற்று & வேதி மாற்றங்கள்)",
+  "title_ta": "பருவம் 2 - பாடம் 3: காற்று மற்றும் நம்மைச்சுற்றி நிகழும் மாற்றங்கள்"
+ },
+ {
+  "chapter_id": "c8-science-ch8",
+  "subject_id": "c8-science",
+  "title_en": "Term 3 - Ch 1: Sound (ஒலியியல் - அலைகள் & அதிர்வெண்)",
+  "title_ta": "பருவம் 3 - பாடம் 1: ஒலியியல் (ஒலி அலைகள் & கேட்பொலி)"
+ },
+ {
+  "chapter_id": "c8-science-ch9",
+  "subject_id": "c8-science",
+  "title_en": "Term 3 - Ch 2: Magnetism and Space Science (காந்தவியல் & அண்டம்)",
+  "title_ta": "பருவம் 3 - பாடம் 2: காந்தவியல் மற்றும் அண்டம்"
+ },
+ {
+  "chapter_id": "c8-science-ch10",
+  "subject_id": "c8-science",
+  "title_en": "Term 3 - Ch 3: Microorganisms and Crop Production (நுண்ணுயிரிகள் & வேளாண்மை)",
+  "title_ta": "பருவம் 3 - பாடம் 3: நுண்ணுயிரிகள் மற்றும் பயிர்ப் பெருக்கம்"
+ },
+ {
+  "chapter_id": "c8-social-ch1",
+  "subject_id": "c8-social",
+  "title_en": "Term 1 - History 1: Advent of the Europeans (ஐரோப்பியர்களின் வருகை)",
+  "title_ta": "பருவம் 1 - வரலாறு 1: ஐரோப்பியர்களின் வருகை"
+ },
+ {
+  "chapter_id": "c8-social-ch2",
+  "subject_id": "c8-social",
+  "title_en": "Term 1 - History 2: From Trade to Territory (வர்த்தகத்திலிருந்து பேரரசு வரை)",
+  "title_ta": "பருவம் 1 - வரலாறு 2: வர்த்தகத்திலிருந்து பேரரசு வரை"
+ },
+ {
+  "chapter_id": "c8-social-ch3",
+  "subject_id": "c8-social",
+  "title_en": "Term 1 - History 3: Rural Life and Society (கிராம சமூகமும் வாழ்க்கை முறையும்)",
+  "title_ta": "பருவம் 1 - வரலாறு 3: கிராம சமூகமும் வாழ்க்கை முறையும்"
+ },
+ {
+  "chapter_id": "c8-social-ch4",
+  "subject_id": "c8-social",
+  "title_en": "Term 1 - Geography 1: Rocks and Soils (பாறைகள் மற்றும் மண்)",
+  "title_ta": "பருவம் 1 - புவியியல் 1: பாறைகள் மற்றும் மண்"
+ },
+ {
+  "chapter_id": "c8-social-ch5",
+  "subject_id": "c8-social",
+  "title_en": "Term 2 - History 1: People's Revolt 1857 & Tamil Nadu Heroes (மக்கள் புரட்சி)",
+  "title_ta": "பருவம் 2 - வரலாறு 1: மக்கள் புரட்சி (1806 வேலூர் & 1857)"
+ },
+ {
+  "chapter_id": "c8-social-ch6",
+  "subject_id": "c8-social",
+  "title_en": "Term 2 - Geography 1: Weather, Climate and Hydrologic Cycle (வானிலை & நீர்ச்சுழற்சி)",
+  "title_ta": "பருவம் 2 - புவியியல் 1: வானிலை, காலநிலை & நீரியல் சுழற்சி"
+ },
+ {
+  "chapter_id": "c8-social-ch7",
+  "subject_id": "c8-social",
+  "title_en": "Term 2 - Civics 1: How the State Government Works (மாநில அரசு)",
+  "title_ta": "பருவம் 2 - குடிமையியல் 1: மாநில அரசு செயல்படும் விதம்"
+ },
+ {
+  "chapter_id": "c8-social-ch8",
+  "subject_id": "c8-social",
+  "title_en": "Term 3 - History 1: Educational and Industrial Development in India (கல்வி & தொழில் வளர்ச்சி)",
+  "title_ta": "பருவம் 3 - வரலாறு 1: இந்தியாவில் கல்வி மற்றும் தொழில் வளர்ச்சி"
+ },
+ {
+  "chapter_id": "c8-social-ch9",
+  "subject_id": "c8-social",
+  "title_en": "Term 3 - Economics 1: Money, Savings and Investments (பணம், சேமிப்பு & முதலீடு)",
+  "title_ta": "பருவம் 3 - பொருளியல் 1: பணம், சேமிப்பு மற்றும் முதலீடுகள்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch1",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 1 - இயல் 1: தமிழ்மொழி வாழ்த்து & தமிழ் வரிவடிவ வளர்ச்சி",
+  "title_ta": "பருவம் 1 - இயல் 1: தமிழ்மொழி வாழ்த்து & தமிழ் வரிவடிவ வளர்ச்சி"
+ },
+ {
+  "chapter_id": "c8-tamil-ch2",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 1 - இயல் 2: ஓடை & நிலம் பொது",
+  "title_ta": "பருவம் 1 - இயல் 2: ஓடை & நிலம் பொது"
+ },
+ {
+  "chapter_id": "c8-tamil-ch3",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 1 - இயல் 3: நோயும் மருந்தும் & தமிழர் மருத்துவம்",
+  "title_ta": "பருவம் 1 - இயல் 3: நோயும் மருந்தும் & தமிழர் மருத்துவம்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch4",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 2 - இயல் 1: கல்வி அழகே அழகு & பல்துறைக்கல்வி",
+  "title_ta": "பருவம் 1 - இயல் 4: கல்வி அழகே அழகு & பல்துறைக்கல்வி"
+ },
+ {
+  "chapter_id": "c8-tamil-ch5",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 2 - இயல் 2: திருக்கேதாரம் & நாட்டுப்புறக் கைவினைக் கலைகள்",
+  "title_ta": "பருவம் 2 - இயல் 2: திருக்கேதாரம் & நாட்டுப்புறக் கைவினைக் கலைகள்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch6",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 2 - இயல் 3: வளம் பெருகுக & கொங்குநாட்டு வணிகம்",
+  "title_ta": "பருவம் 2 - இயல் 3: வளம் பெருகுக & கொங்குநாட்டு வணிகம்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch7",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 3 - இயல் 1: படை வேழம் & பாரத ரத்னா எம்.ஜி.ஆர்",
+  "title_ta": "பருவம் 3 - இயல் 1: படை வேழம் & பாரத ரத்னா எம்.ஜி.ஆர்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch8",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 3 - இயல் 2: ஒன்றே குலம் & அயோத்திதாசர் சிந்தனைகள்",
+  "title_ta": "பருவம் 3 - இயல் 2: ஒன்றே குலம் & அயோத்திதாசர் சிந்தனைகள்"
+ },
+ {
+  "chapter_id": "c8-tamil-ch9",
+  "subject_id": "c8-tamil",
+  "title_en": "Term 3 - இயல் 3: உயிர்க்குணங்கள் & சட்டமேதை அம்பேத்கர்",
+  "title_ta": "பருவம் 3 - இயல் 3: உயிர்க்குணங்கள் & சட்டமேதை அம்பேத்கர்"
+ },
+ {
+  "chapter_id": "c9-english-ch1",
+  "subject_id": "c9-english",
+  "title_en": "Unit 1: Learning the Game & Stopping by Woods",
+  "title_ta": "அலகு 1: விளையாட்டைக் கற்றல் (சச்சின்) & பனிப்பொழிவு காடு"
+ },
+ {
+  "chapter_id": "c9-english-ch2",
+  "subject_id": "c9-english",
+  "title_en": "Unit 2: I Can't Climb Trees Anymore & A Poison Tree",
+  "title_ta": "அலகு 2: இனி என்னால் மரம் ஏற முடியாது & விஷ மரம்"
+ },
+ {
+  "chapter_id": "c9-english-ch3",
+  "subject_id": "c9-english",
+  "title_en": "Unit 3: Old Man River & On Killing a Tree",
+  "title_ta": "அலகு 3: பெருவெள்ள ஆறு & மரத்தை வீழ்த்தல்"
+ },
+ {
+  "chapter_id": "c9-english-ch4",
+  "subject_id": "c9-english",
+  "title_en": "Unit 4: Seventeen Oranges & The Spider and the Fly",
+  "title_ta": "அலகு 4: பதினேழு ஆரஞ்சுகள் & சிலந்தியும் ஈயும்"
+ },
+ {
+  "chapter_id": "c9-english-ch5",
+  "subject_id": "c9-english",
+  "title_en": "Unit 5: Water – The Elixir of Life & A River",
+  "title_ta": "அலகு 5: நீர் - அமுத நீர் (சர் சி. வி. ராமன்) & ஆறு"
+ },
+ {
+  "chapter_id": "c9-english-ch6",
+  "subject_id": "c9-english",
+  "title_en": "Unit 6: From Zero to Infinity (Srinivasa Ramanujan) & The Comet",
+  "title_ta": "அலகு 6: பூஜ்ஜியம் முதல் ஈறிலா வரை (சீனிவாச ராமானுஜன்)"
+ },
+ {
+  "chapter_id": "c9-english-ch7",
+  "subject_id": "c9-english",
+  "title_en": "Unit 7: A Birthday Letter & The Stick-together Families",
+  "title_ta": "அலகு 7: பிறந்தநாள் மடல் (நேரு) & ஒன்றுபட்ட குடும்பங்கள்"
+ },
+ {
+  "chapter_id": "c9-math-ch1",
+  "subject_id": "c9-math",
+  "title_en": "Ch 1: Set Language (கணமொழி)",
+  "title_ta": "பாடம் 1: கணமொழி"
+ },
+ {
+  "chapter_id": "c9-math-ch2",
+  "subject_id": "c9-math",
+  "title_en": "Ch 2: Real Numbers (மெய் எண்கள்)",
+  "title_ta": "பாடம் 2: மெய் எண்கள்"
+ },
+ {
+  "chapter_id": "c9-math-ch3",
+  "subject_id": "c9-math",
+  "title_en": "Ch 3: Algebra - Polynomials & Factorisation (இயற்கணிதம்)",
+  "title_ta": "பாடம் 3: பல்லுறுப்புக் கோவைகள் & காரணித் தேற்றம்"
+ },
+ {
+  "chapter_id": "c9-math-ch4",
+  "subject_id": "c9-math",
+  "title_en": "Ch 4: Geometry - Circles and Quadrilaterals (வடிவியல்)",
+  "title_ta": "பாடம் 4: வடிவியல் (வட்டம் மற்றும் வட்ட நாற்கரம்)"
+ },
+ {
+  "chapter_id": "c9-math-ch5",
+  "subject_id": "c9-math",
+  "title_en": "Ch 5: Coordinate Geometry (ஆயத்தொலை வடிவியல்)",
+  "title_ta": "பாடம் 5: ஆயத்தொலை வடிவியல்"
+ },
+ {
+  "chapter_id": "c9-math-ch6",
+  "subject_id": "c9-math",
+  "title_en": "Ch 6: Trigonometry (முக்கோணவியல்)",
+  "title_ta": "பாடம் 6: முக்கோணவியல் விகிதங்கள்"
+ },
+ {
+  "chapter_id": "c9-math-ch7",
+  "subject_id": "c9-math",
+  "title_en": "Ch 7: Mensuration - Surface Area and Volume (அளவியல்)",
+  "title_ta": "பாடம் 7: அளவியல் (ஹெரான் சூத்திரம் & கனச்செவ்வகம்)"
+ },
+ {
+  "chapter_id": "c9-math-ch8",
+  "subject_id": "c9-math",
+  "title_en": "Ch 8: Statistics - Mean, Median and Mode (புள்ளியியல்)",
+  "title_ta": "பாடம் 8: புள்ளியியல் (மையப்போக்கு அளவைகள்)"
+ },
+ {
+  "chapter_id": "c9-math-ch9",
+  "subject_id": "c9-math",
+  "title_en": "Ch 9: Probability (நிகழ்தகவு)",
+  "title_ta": "பாடம் 9: நிகழ்தகவு"
+ },
+ {
+  "chapter_id": "c9-science-ch1",
+  "subject_id": "c9-science",
+  "title_en": "Ch 1: Measurement (அளவீடு - வெர்னியர் & திருகு அளவி)",
+  "title_ta": "பாடம் 1: அளவீடு"
+ },
+ {
+  "chapter_id": "c9-science-ch2",
+  "subject_id": "c9-science",
+  "title_en": "Ch 2: Motion (இயக்கம் - இயக்கச் சமன்பாடுகள்)",
+  "title_ta": "பாடம் 2: இயக்கம்"
+ },
+ {
+  "chapter_id": "c9-science-ch3",
+  "subject_id": "c9-science",
+  "title_en": "Ch 3: Fluids (பாய்மங்கள் - பாஸ்கல் & ஆர்க்கிமிடிஸ் தத்துவம்)",
+  "title_ta": "பாடம் 3: பாய்மங்கள்"
+ },
+ {
+  "chapter_id": "c9-science-ch4",
+  "subject_id": "c9-science",
+  "title_en": "Ch 4: Electric Charge and Electric Current (மின்னூட்டம் & மின்னோட்டம்)",
+  "title_ta": "பாடம் 4: மின்னூட்டம் மற்றும் மின்னோட்டம்"
+ },
+ {
+  "chapter_id": "c9-science-ch5",
+  "subject_id": "c9-science",
+  "title_en": "Ch 5: Magnetism and Electromagnetism (காந்தவியல் & மின்காந்தவியல்)",
+  "title_ta": "பாடம் 5: காந்தவியல் மற்றும் மின்காந்தவியல்"
+ },
+ {
+  "chapter_id": "c9-science-ch6",
+  "subject_id": "c9-science",
+  "title_en": "Ch 6: Light (ஒளியியல் - ஒளிவிலகல் & ஒளியிழை)",
+  "title_ta": "பாடம் 6: ஒளியியல் (ஒளிவிலகல் & முழு அக எதிரொளிப்பு)"
+ },
+ {
+  "chapter_id": "c9-science-ch7",
+  "subject_id": "c9-science",
+  "title_en": "Ch 7: Periodic Classification & Chemical Bonding (தனிம வரிசை & வேதிப்பிணைப்பு)",
+  "title_ta": "பாடம் 7: தனிமங்களின் ஆவர்த்தன வகைப்பாடு & வேதிப்பிணைப்பு"
+ },
+ {
+  "chapter_id": "c9-science-ch8",
+  "subject_id": "c9-science",
+  "title_en": "Ch 8: Matter Around Us & Solutions (பருப்பொருள்கள் & கரைசல்கள்)",
+  "title_ta": "பாடம் 8: பருப்பொருள்கள் & உண்மைக் கரைசல்கள், கூழ்மங்கள்"
+ },
+ {
+  "chapter_id": "c9-science-ch9",
+  "subject_id": "c9-science",
+  "title_en": "Ch 9: Plant Physiology & Organisation of Tissues (தாவர உடலியல்)",
+  "title_ta": "பாடம் 9: தாவர உடலியல் & திசுக்களின் அமைப்பு"
+ },
+ {
+  "chapter_id": "c9-science-ch10",
+  "subject_id": "c9-science",
+  "title_en": "Ch 10: Environmental Science & Economic Biology (சுற்றுச்சூழல் & பயன்பாட்டு உயிரியல்)",
+  "title_ta": "பாடம் 10: சுற்றுச்சூழல் அறிவியல் & பயன்பாட்டு உயிரியல்"
+ },
+ {
+  "chapter_id": "c9-social-ch1",
+  "subject_id": "c9-social",
+  "title_en": "History 1: Evolution of Humans and Society - Prehistoric Period (தொல்பழங்காலம்)",
+  "title_ta": "வரலாறு 1: மனிதப் பரிணாம வளர்ச்சியும் தொல்பழங்காலமும்"
+ },
+ {
+  "chapter_id": "c9-social-ch2",
+  "subject_id": "c9-social",
+  "title_en": "History 2: Early Civilisations of the World (பண்டைய நாகரிகங்கள்)",
+  "title_ta": "வரலாறு 2: பண்டைய நாகரிகங்கள் (சிந்து சமவெளி & எகிப்து)"
+ },
+ {
+  "chapter_id": "c9-social-ch3",
+  "subject_id": "c9-social",
+  "title_en": "History 3: Early Tamil Society and Culture (சங்க காலத் தமிழ்ச் சமூகம்)",
+  "title_ta": "வரலாறு 3: தொடக்க காலத் தமிழ்ச் சமூகமும் பண்பாடும்"
+ },
+ {
+  "chapter_id": "c9-social-ch4",
+  "subject_id": "c9-social",
+  "title_en": "History 4: Medieval India and Rise of Modern World (மறுமலர்ச்சி & தொழில் புரட்சி)",
+  "title_ta": "வரலாறு 4: இடைக்கால உலகமும் நவீன யுகத்தின் தொடக்கமும்"
+ },
+ {
+  "chapter_id": "c9-social-ch5",
+  "subject_id": "c9-social",
+  "title_en": "Geography 1: Lithosphere - Earth Movements & Plate Tectonics (நிலக்கோளம்)",
+  "title_ta": "புவியியல் 1: நிலக்கோளம் (புவித்தட்டுகள் & நிலநடுக்கம்)"
+ },
+ {
+  "chapter_id": "c9-social-ch6",
+  "subject_id": "c9-social",
+  "title_en": "Geography 2: Hydrosphere and Atmosphere (நீர்க்கோளம் & வளிமண்டலம்)",
+  "title_ta": "புவியியல் 2: நீர்க்கோளம் மற்றும் வளிமண்டல அடுக்குகள்"
+ },
+ {
+  "chapter_id": "c9-social-ch7",
+  "subject_id": "c9-social",
+  "title_en": "Geography 3: Biosphere & Disaster Management (உயிர்க்கோளம் & பேரிடர் மேலாண்மை)",
+  "title_ta": "புவியியல் 3: உயிர்க்கோளம் மற்றும் பேரிடர் மேலாண்மை"
+ },
+ {
+  "chapter_id": "c9-social-ch8",
+  "subject_id": "c9-social",
+  "title_en": "Civics: Forms of Government and Local Self Government (அரசாங்கம் & உள்ளாட்சி)",
+  "title_ta": "குடிமையியல்: அரசாங்க அமைப்புகள் மற்றும் உள்ளாட்சி அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c9-social-ch9",
+  "subject_id": "c9-social",
+  "title_en": "Economics: Understanding Development, Money and Credit (பணம் மற்றும் கடன்)",
+  "title_ta": "பொருளியல்: மேம்பாட்டை அறிவோம், பணம் மற்றும் கடன்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch1",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 1: திராவிட மொழிக் குடும்பம் & தமிழோவியம்",
+  "title_ta": "இயல் 1: திராவிட மொழிக் குடும்பம் & தமிழோவியம்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch2",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 2: நீரின்றி அமையாது உலகு & பெரியபுராணம்",
+  "title_ta": "இயல் 2: நீரின்றி அமையாது உலகு & பெரியபுராணம்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch3",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 3: ஏறு தழுவுதல் & மணிமேகலை",
+  "title_ta": "இயல் 3: ஏறு தழுவுதல் & மணிமேகலை"
+ },
+ {
+  "chapter_id": "c9-tamil-ch4",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 4: விண்ணையும் சாடுவோம் & என் சமகாலத் தோழர்களே",
+  "title_ta": "இயல் 4: விண்ணையும் சாடுவோம் & என் சமகாலத் தோழர்களே"
+ },
+ {
+  "chapter_id": "c9-tamil-ch5",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 5: குடும்ப விளக்கு & சிறுபஞ்சமூலம்",
+  "title_ta": "இயல் 5: குடும்ப விளக்கு & சிறுபஞ்சமூலம்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch6",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 6: சிற்பக்கலை & இராவண காவியம்",
+  "title_ta": "இயல் 6: சிற்பக்கலை & இராவண காவியம்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch7",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 7: இந்திய தேசிய இராணுவத்தில் தமிழர் பங்கு & சீவக சிந்தாமணி",
+  "title_ta": "இயல் 7: இந்திய தேசிய இராணுவத்தில் தமிழர் பங்கு & சீவக சிந்தாமணி"
+ },
+ {
+  "chapter_id": "c9-tamil-ch8",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 8: பெரியாரின் சிந்தனைகள் & தாவோ தே ஜிங்",
+  "title_ta": "இயல் 8: பெரியாரின் சிந்தனைகள் & தாவோ தே ஜிங்"
+ },
+ {
+  "chapter_id": "c9-tamil-ch9",
+  "subject_id": "c9-tamil",
+  "title_en": "இயல் 9: விரிவாகும் ஆளுமை & குறுந்தொகை",
+  "title_ta": "இயல் 9: விரிவாகும் ஆளுமை & குறுந்தொகை"
+ },
+ {
+  "chapter_id": "c10-english-ch1",
+  "subject_id": "c10-english",
+  "title_en": "Unit 1: His First Flight & Life (Henry Van Dyke)",
+  "title_ta": "அலகு 1: அவனது முதல் பறத்தல் & வாழ்க்கை"
+ },
+ {
+  "chapter_id": "c10-english-ch2",
+  "subject_id": "c10-english",
+  "title_en": "Unit 2: The Night the Ghost Got In & The Grumble Family",
+  "title_ta": "அலகு 2: பேய் புகுந்த இரவு & குறைசொல்லும் குடும்பம்"
+ },
+ {
+  "chapter_id": "c10-english-ch3",
+  "subject_id": "c10-english",
+  "title_en": "Unit 3: Empowered Women Navigating The World & I am Every Woman",
+  "title_ta": "அலகு 3: உலகம் சுற்றிய இந்திய வீராங்கனைகள் (INSV தாரிணி)"
+ },
+ {
+  "chapter_id": "c10-english-ch4",
+  "subject_id": "c10-english",
+  "title_en": "Unit 4: The Attic (Satyajit Ray) & The Ant and the Cricket",
+  "title_ta": "அலகு 4: பரண் (சத்யஜித் ரே) & எறும்பும் வெட்டுக்கிளியும்"
+ },
+ {
+  "chapter_id": "c10-english-ch5",
+  "subject_id": "c10-english",
+  "title_en": "Unit 5: Tech Bloomers & The Secret of the Machines",
+  "title_ta": "அலகு 5: தொழில்நுட்ப மலர்ச்சி & இயந்திரங்களின் ரகசியம்"
+ },
+ {
+  "chapter_id": "c10-english-ch6",
+  "subject_id": "c10-english",
+  "title_en": "Unit 6: The Last Lesson (Alphonse Daudet) & No Men Are Foreign",
+  "title_ta": "அலகு 6: கடைசிப் பாடம் & மனிதரில் வேற்றுமை இல்லை"
+ },
+ {
+  "chapter_id": "c10-english-ch7",
+  "subject_id": "c10-english",
+  "title_en": "Unit 7: The Dying Detective (Arthur Conan Doyle) & The House on Elm Street",
+  "title_ta": "அலகு 7: மரணப்படுக்கையில் துப்பறிவாளர் (ஷெர்லாக் ஹோம்ஸ்)"
+ },
+ {
+  "chapter_id": "c10-math-ch1",
+  "subject_id": "c10-math",
+  "title_en": "Ch 1: Relations and Functions (உறவுகளும் சார்புகளும்)",
+  "title_ta": "பாடம் 1: உறவுகளும் சார்புகளும்"
+ },
+ {
+  "chapter_id": "c10-math-ch2",
+  "subject_id": "c10-math",
+  "title_en": "Ch 2: Numbers and Sequences (எண்களும் தொடர்வரிசைகளும்)",
+  "title_ta": "பாடம் 2: எண்களும் தொடர்வரிசைகளும்"
+ },
+ {
+  "chapter_id": "c10-math-ch3",
+  "subject_id": "c10-math",
+  "title_en": "Ch 3: Algebra - Quadratic Equations & Matrices (இயற்கணிதம்)",
+  "title_ta": "பாடம் 3: இயற்கணிதம் (இருபடிச் சமன்பாடுகள் & அணிகள்)"
+ },
+ {
+  "chapter_id": "c10-math-ch4",
+  "subject_id": "c10-math",
+  "title_en": "Ch 4: Geometry - Similarity and Pythagoras Theorem (வடிவியல்)",
+  "title_ta": "பாடம் 4: வடிவியல் (தேல்ஸ் & பிதாகரஸ் தேற்றங்கள்)"
+ },
+ {
+  "chapter_id": "c10-math-ch5",
+  "subject_id": "c10-math",
+  "title_en": "Ch 5: Coordinate Geometry - Straight Lines (ஆயத்தொலை வடிவியல்)",
+  "title_ta": "பாடம் 5: ஆயத்தொலை வடிவியல் (முக்கோணப் பரப்பு & நேர்கோடு)"
+ },
+ {
+  "chapter_id": "c10-math-ch6",
+  "subject_id": "c10-math",
+  "title_en": "Ch 6: Trigonometry - Heights and Distances (முக்கோணவியல்)",
+  "title_ta": "பாடம் 6: முக்கோணவியல் (ஏற்றக் கோணம் & இறக்கக் கோணம்)"
+ },
+ {
+  "chapter_id": "c10-math-ch7",
+  "subject_id": "c10-math",
+  "title_en": "Ch 7: Mensuration - Solids, Surface Area & Volume (அளவியல்)",
+  "title_ta": "பாடம் 7: அளவியல் (உருளை, கூம்பு, கோளம்)"
+ },
+ {
+  "chapter_id": "c10-math-ch8",
+  "subject_id": "c10-math",
+  "title_en": "Ch 8: Statistics and Probability (புள்ளியியல் மற்றும் நிகழ்தகவு)",
+  "title_ta": "பாடம் 8: புள்ளியியல் மற்றும் நிகழ்தகவு"
+ },
+ {
+  "chapter_id": "c10-science-ch1",
+  "subject_id": "c10-science",
+  "title_en": "Unit 1: Laws of Motion (இயக்க விதிகள்)",
+  "title_ta": "அலகு 1: இயக்க விதிகள்"
+ },
+ {
+  "chapter_id": "c10-science-ch2",
+  "subject_id": "c10-science",
+  "title_en": "Unit 2: Optics (ஒளியியல் - லென்சுகள் & மனிதக் கண்)",
+  "title_ta": "அலகு 2: ஒளியியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch3",
+  "subject_id": "c10-science",
+  "title_en": "Unit 3: Thermal Physics (வெப்ப இயற்பியல்)",
+  "title_ta": "அலகு 3: வெப்ப இயற்பியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch4",
+  "subject_id": "c10-science",
+  "title_en": "Unit 4: Electricity (மின்னியல் - ஓம் விதி & ஜூல் வெப்ப விதி)",
+  "title_ta": "அலகு 4: மின்னியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch5",
+  "subject_id": "c10-science",
+  "title_en": "Unit 5: Acoustics (ஒலியியல் - டாப்ளர் விளைவு & எதிரொலி)",
+  "title_ta": "அலகு 5: ஒலியியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch6",
+  "subject_id": "c10-science",
+  "title_en": "Unit 6: Nuclear Physics (அணுக்கரு இயற்பியல்)",
+  "title_ta": "அலகு 6: அணுக்கரு இயற்பியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch7",
+  "subject_id": "c10-science",
+  "title_en": "Unit 7: Atoms and Molecules (அணுக்களும் மூலக்கூறுகளும்)",
+  "title_ta": "அலகு 7: அணுக்களும் மூலக்கூறுகளும்"
+ },
+ {
+  "chapter_id": "c10-science-ch8",
+  "subject_id": "c10-science",
+  "title_en": "Unit 8: Periodic Classification & Chemical Reactions (தனிம வரிசை & வேதிவினைகள்)",
+  "title_ta": "அலகு 8: தனிமங்களின் ஆவர்த்தன வகைப்பாடு & வேதிவினைகள்"
+ },
+ {
+  "chapter_id": "c10-science-ch9",
+  "subject_id": "c10-science",
+  "title_en": "Unit 9: Carbon and its Compounds (கார்பனும் அதன் சேர்மங்களும்)",
+  "title_ta": "அலகு 9: கார்பனும் அதன் சேர்மங்களும்"
+ },
+ {
+  "chapter_id": "c10-science-ch10",
+  "subject_id": "c10-science",
+  "title_en": "Unit 10: Plant Anatomy and Plant Physiology (தாவர உள்ளமைப்பியல் & உடலியல்)",
+  "title_ta": "அலகு 10: தாவர உள்ளமைப்பியல் மற்றும் உடலியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch11",
+  "subject_id": "c10-science",
+  "title_en": "Unit 11: Reproduction and Genetics (இனப்பெருக்கம் & மரபியல்)",
+  "title_ta": "அலகு 11: தாவர/விலங்கு இனப்பெருக்கம் & மெண்டலின் மரபியல்"
+ },
+ {
+  "chapter_id": "c10-science-ch12",
+  "subject_id": "c10-science",
+  "title_en": "Unit 12: Environmental Management and Evolution (சுற்றுச்சூழல் & பரிணாமம்)",
+  "title_ta": "அலகு 12: சுற்றுச்சூழல் மேலாண்மை மற்றும் பரிணாமம்"
+ },
+ {
+  "chapter_id": "c10-social-ch1",
+  "subject_id": "c10-social",
+  "title_en": "History 1: Outbreak of World War I and Its Aftermath (முதல் உலகப்போர்)",
+  "title_ta": "வரலாறு 1: முதல் உலகப்போரின் வெடிப்பும் அதன் பின்விளைவுகளும்"
+ },
+ {
+  "chapter_id": "c10-social-ch2",
+  "subject_id": "c10-social",
+  "title_en": "History 2: The World between Two World Wars & World War II (இரண்டாம் உலகப்போர்)",
+  "title_ta": "வரலாறு 2: இரு உலகப்போர்களுக்கு இடையே உலகம் & இரண்டாம் உலகப்போர்"
+ },
+ {
+  "chapter_id": "c10-social-ch3",
+  "subject_id": "c10-social",
+  "title_en": "History 3: Social and Religious Reform Movements in 19th Century (சமூக சீர்திருத்தங்கள்)",
+  "title_ta": "வரலாறு 3: 19-ஆம் நூற்றாண்டில் சமூக சமய சீர்திருத்த இயக்கங்கள்"
+ },
+ {
+  "chapter_id": "c10-social-ch4",
+  "subject_id": "c10-social",
+  "title_en": "History 4: Early Revolts and Freedom Struggle in Tamil Nadu (தமிழ்நாட்டில் விடுதலைப் போராட்டம்)",
+  "title_ta": "வரலாறு 4: தமிழ்நாட்டில் விடுதலைப் போராட்டம் (கட்டபொம்மன் & வ.உ.சி)"
+ },
+ {
+  "chapter_id": "c10-social-ch5",
+  "subject_id": "c10-social",
+  "title_en": "History 5: Nationalism - Gandhian Phase (காந்தியடிகள் தலைமையிலான தேசிய இயக்கம்)",
+  "title_ta": "வரலாறு 5: காந்தியடிகள் தலைமையிலான தேசிய இயக்கம்"
+ },
+ {
+  "chapter_id": "c10-social-ch6",
+  "subject_id": "c10-social",
+  "title_en": "Geography 1: India - Physical Relief, Mountains and Rivers (இந்திய நிலத்தோற்றம் & நதிகள்)",
+  "title_ta": "புவியியல் 1: இந்தியா - அமைவிடம், நிலத்தோற்றம் & வடிகாலமைப்பு"
+ },
+ {
+  "chapter_id": "c10-social-ch7",
+  "subject_id": "c10-social",
+  "title_en": "Geography 2: Climate and Natural Vegetation of India (இந்தியக் காலநிலை & காடுகள்)",
+  "title_ta": "புவியியல் 2: இந்தியாவின் காலநிலை மற்றும் இயற்கைத் தாவரம்"
+ },
+ {
+  "chapter_id": "c10-social-ch8",
+  "subject_id": "c10-social",
+  "title_en": "Geography 3: Agriculture, Minerals and Industries of India (வேளாண்மை & தொழிலகங்கள்)",
+  "title_ta": "புவியியல் 3: இந்தியா - வேளாண்மை, கனிமங்கள் மற்றும் தொழிலகங்கள்"
+ },
+ {
+  "chapter_id": "c10-social-ch9",
+  "subject_id": "c10-social",
+  "title_en": "Civics: Indian Constitution, Central and State Government (அரசியலமைப்பு & அரசாங்கம்)",
+  "title_ta": "குடிமையியல்: இந்திய அரசியலமைப்பு, நடுவண் மற்றும் மாநில அரசு"
+ },
+ {
+  "chapter_id": "c10-social-ch10",
+  "subject_id": "c10-social",
+  "title_en": "Economics: GDP, Food Security and Tamil Nadu Economy (பொருளாதாரம் & உணவுப் பாதுகாப்பு)",
+  "title_ta": "பொருளியல்: மொத்த உள்நாட்டு உற்பத்தி & தமிழ்நாடு பொருளாதாரம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch1",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 1: அன்னை மொழியே & தமிழ்ச்சொல் வளம்",
+  "title_ta": "இயல் 1: அன்னை மொழியே & தமிழ்ச்சொல் வளம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch2",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 2: காற்றே வா (பாரதியார்) & கேட்கிறதா என் குரல்!",
+  "title_ta": "இயல் 2: காற்றே வா & கேட்கிறதா என் குரல்!"
+ },
+ {
+  "chapter_id": "c10-tamil-ch3",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 3: விருந்து போற்றுதும்! & காசி காண்டம்",
+  "title_ta": "இயல் 3: விருந்து போற்றுதும்! & காசி காண்டம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch4",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 4: செயற்கை நுண்ணறிவு (AI) & பரிபாடல்",
+  "title_ta": "இயல் 4: செயற்கை நுண்ணறிவு & பரிபாடல்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch5",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 5: மொழிபெயர்ப்புக் கல்வி & நீதி வெண்பா",
+  "title_ta": "இயல் 5: மொழிபெயர்ப்புக் கல்வி & நீதி வெண்பா"
+ },
+ {
+  "chapter_id": "c10-tamil-ch6",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 6: நிகழ்கலை & கம்பராமாயணம்",
+  "title_ta": "இயல் 6: நிகழ்கலை & கம்பராமாயணம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch7",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 7: மெய்க்கீர்த்தி & சிலப்பதிகாரம்",
+  "title_ta": "இயல் 7: மெய்க்கீர்த்தி & சிலப்பதிகாரம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch8",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 8: காலக்கணிதம் & இராமானுசர் நாடகம்",
+  "title_ta": "இயல் 8: காலக்கணிதம் & இராமானுசர் நாடகம்"
+ },
+ {
+  "chapter_id": "c10-tamil-ch9",
+  "subject_id": "c10-tamil",
+  "title_en": "இயல் 9: சித்தாள் & தேம்பாவணி & திருக்குறள்",
+  "title_ta": "இயல் 9: சித்தாள் & தேம்பாவணி & திருக்குறள்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch1",
+  "subject_id": "c11-accountancy",
+  "title_en": "Introduction to Accounting",
+  "title_ta": "கணக்கியல் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch2",
+  "subject_id": "c11-accountancy",
+  "title_en": "Conceptual Framework of Accounting",
+  "title_ta": "கணக்கியலின் கருத்துக்கட்டமைப்பு"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch3",
+  "subject_id": "c11-accountancy",
+  "title_en": "Books of Prime Entry",
+  "title_ta": "முதன்மைப் பதிவேடுகள்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch4",
+  "subject_id": "c11-accountancy",
+  "title_en": "Ledger",
+  "title_ta": "பேரேடு"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch5",
+  "subject_id": "c11-accountancy",
+  "title_en": "Trial Balance",
+  "title_ta": "இருப்பாய்வு"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch6",
+  "subject_id": "c11-accountancy",
+  "title_en": "Subsidiary Books I - Cash Book",
+  "title_ta": "துணை ஏடுகள் I - ரொக்க ஏடு"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch7",
+  "subject_id": "c11-accountancy",
+  "title_en": "Subsidiary Books II",
+  "title_ta": "துணை ஏடுகள் II"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch8",
+  "subject_id": "c11-accountancy",
+  "title_en": "Bank Reconciliation Statement",
+  "title_ta": "வங்கிச் சரிகட்டும் பட்டியல்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch9",
+  "subject_id": "c11-accountancy",
+  "title_en": "Rectification of Errors",
+  "title_ta": "பிழைத்திருத்தம்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch10",
+  "subject_id": "c11-accountancy",
+  "title_en": "Depreciation Accounting",
+  "title_ta": "தேய்மானக் கணக்கியல்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch11",
+  "subject_id": "c11-accountancy",
+  "title_en": "Capital and Revenue Transactions",
+  "title_ta": "முதலைன மற்றும் வருவாயின நடவடிக்கைகள்"
+ },
+ {
+  "chapter_id": "c11-accountancy-ch12",
+  "subject_id": "c11-accountancy",
+  "title_en": "Final Accounts of Sole Proprietors",
+  "title_ta": "தனியாள் வணிகரின் இறுதி கணக்குகள்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch1",
+  "subject_id": "c11-business-math",
+  "title_en": "Matrices and Determinants",
+  "title_ta": "அணிகள் மற்றும் அணிக்கோவைகள்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch2",
+  "subject_id": "c11-business-math",
+  "title_en": "Algebra",
+  "title_ta": "இயற்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch3",
+  "subject_id": "c11-business-math",
+  "title_en": "Analytical Geometry",
+  "title_ta": "பகுமுறை வடிவியல்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch4",
+  "subject_id": "c11-business-math",
+  "title_en": "Trigonometry",
+  "title_ta": "திரிகோணமிதி"
+ },
+ {
+  "chapter_id": "c11-business-math-ch5",
+  "subject_id": "c11-business-math",
+  "title_en": "Differential Calculus",
+  "title_ta": "வகை நுண்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch6",
+  "subject_id": "c11-business-math",
+  "title_en": "Integral Calculus",
+  "title_ta": "தொகை நுண்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch7",
+  "subject_id": "c11-business-math",
+  "title_en": "Financial Mathematics",
+  "title_ta": "நிதி கணிதம்"
+ },
+ {
+  "chapter_id": "c11-business-math-ch8",
+  "subject_id": "c11-business-math",
+  "title_en": "Descriptive Statistics and Probability",
+  "title_ta": "விளக்கப் புள்ளியியல் மற்றும் நிகழ்தகவு"
+ },
+ {
+  "chapter_id": "c11-business-math-ch9",
+  "subject_id": "c11-business-math",
+  "title_en": "Correlation and Regression Analysis",
+  "title_ta": "உடன்தொடர்பு மற்றும் பின்னடைவு பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c11-business-math-ch10",
+  "subject_id": "c11-business-math",
+  "title_en": "Operations Research",
+  "title_ta": "செயல்பாட்டு ஆராய்ச்சி"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch1",
+  "subject_id": "c11-chemistry",
+  "title_en": "Basic Concepts of Chemistry and Chemical Calculations",
+  "title_ta": "வேதியியலின் அடிப்படைக் கருத்துகள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch2",
+  "subject_id": "c11-chemistry",
+  "title_en": "Quantum Mechanical Model of Atom",
+  "title_ta": "அணுவின் குவாண்டம் இயக்கவியல் மாதிரி"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch3",
+  "subject_id": "c11-chemistry",
+  "title_en": "Periodic Classification of Elements",
+  "title_ta": "தனிமங்களின் ஆவர்த்தன வகைப்பாடு"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch4",
+  "subject_id": "c11-chemistry",
+  "title_en": "Hydrogen",
+  "title_ta": "ஹைட்ரஜன்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch5",
+  "subject_id": "c11-chemistry",
+  "title_en": "Alkali and Alkaline Earth Metals",
+  "title_ta": "கார மற்றும் காரமண் உலோகங்கள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch6",
+  "subject_id": "c11-chemistry",
+  "title_en": "Gaseous State",
+  "title_ta": "வாயு நிலைமை"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch7",
+  "subject_id": "c11-chemistry",
+  "title_en": "Thermodynamics",
+  "title_ta": "வெப்ப இயக்கவியல்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch8",
+  "subject_id": "c11-chemistry",
+  "title_en": "Physical and Chemical Equilibrium",
+  "title_ta": "இயற்பியல் மற்றும் வேதிச் சமநிலை"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch9",
+  "subject_id": "c11-chemistry",
+  "title_en": "Solutions",
+  "title_ta": "கரைசல்கள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch10",
+  "subject_id": "c11-chemistry",
+  "title_en": "Chemical Bonding",
+  "title_ta": "வேதிப் பிணைப்பு"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch11",
+  "subject_id": "c11-chemistry",
+  "title_en": "Fundamentals of Organic Chemistry",
+  "title_ta": "கரிம வேதியியலின் அடிப்படைக் கொள்கைகள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch12",
+  "subject_id": "c11-chemistry",
+  "title_en": "Basic Organic Reactions",
+  "title_ta": "கரிம வேதிவினைகள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch13",
+  "subject_id": "c11-chemistry",
+  "title_en": "Hydrocarbons",
+  "title_ta": "ஹைட்ரோகார்பன்கள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch14",
+  "subject_id": "c11-chemistry",
+  "title_en": "Haloalkanes and Haloarenes",
+  "title_ta": "ஹாலோ ஆல்கேன்கள் மற்றும் ஹாலோ அரீன்கள்"
+ },
+ {
+  "chapter_id": "c11-chemistry-ch15",
+  "subject_id": "c11-chemistry",
+  "title_en": "Environmental Chemistry",
+  "title_ta": "சுற்றுச்சூழல் வேதியியல்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch1",
+  "subject_id": "c11-commerce",
+  "title_en": "Historical Background of Commerce in Ancient Tamilagam",
+  "title_ta": "பண்டைய தமிழகத்தில் வணிகம்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch2",
+  "subject_id": "c11-commerce",
+  "title_en": "Objectives of Business",
+  "title_ta": "தொழிலின் நோக்கங்கள்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch3",
+  "subject_id": "c11-commerce",
+  "title_en": "Classification of Business Activities",
+  "title_ta": "தொழில் நடவடிக்கைகளின் வகைப்பாடு"
+ },
+ {
+  "chapter_id": "c11-commerce-ch4",
+  "subject_id": "c11-commerce",
+  "title_en": "Sole Proprietorship",
+  "title_ta": "தனியாள் வணிகம்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch5",
+  "subject_id": "c11-commerce",
+  "title_en": "Hindu Undivided Family and Partnership",
+  "title_ta": "இந்து கூட்டுக் குடும்பம் மற்றும் கூட்டாண்மை"
+ },
+ {
+  "chapter_id": "c11-commerce-ch6",
+  "subject_id": "c11-commerce",
+  "title_en": "Joint Stock Company",
+  "title_ta": "கூட்டுப்பங்கு நிறுமம்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch7",
+  "subject_id": "c11-commerce",
+  "title_en": "Cooperative Organisation",
+  "title_ta": "கூட்டுறவு அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch8",
+  "subject_id": "c11-commerce",
+  "title_en": "Multi National Corporations (MNCs)",
+  "title_ta": "பன்னாட்டு நிறுவனங்கள்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch9",
+  "subject_id": "c11-commerce",
+  "title_en": "Government Enterprises",
+  "title_ta": "அரசு நிறுவனங்கள்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch10",
+  "subject_id": "c11-commerce",
+  "title_en": "Reserve Bank of India",
+  "title_ta": "இந்திய ரிசர்வ் வங்கி"
+ },
+ {
+  "chapter_id": "c11-commerce-ch11",
+  "subject_id": "c11-commerce",
+  "title_en": "Types of Banks",
+  "title_ta": "வங்கிகளின் வகைகள்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch12",
+  "subject_id": "c11-commerce",
+  "title_en": "Warehousing",
+  "title_ta": "பண்டகக் காப்பகம்"
+ },
+ {
+  "chapter_id": "c11-commerce-ch13",
+  "subject_id": "c11-commerce",
+  "title_en": "Transportation",
+  "title_ta": "போக்குவரத்து"
+ },
+ {
+  "chapter_id": "c11-commerce-ch14",
+  "subject_id": "c11-commerce",
+  "title_en": "Insurance",
+  "title_ta": "காப்பீடு"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch1",
+  "subject_id": "c11-comp-app",
+  "title_en": "Introduction to Computers",
+  "title_ta": "கணினி ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch2",
+  "subject_id": "c11-comp-app",
+  "title_en": "Number Systems",
+  "title_ta": "எண் முறைகள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch3",
+  "subject_id": "c11-comp-app",
+  "title_en": "Computer Organization",
+  "title_ta": "கணினி அமைப்பு"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch4",
+  "subject_id": "c11-comp-app",
+  "title_en": "Theoretical Concepts of Operating System",
+  "title_ta": "இயக்க அமைப்பின் கோட்பாட்டுக் கருத்துக்கள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch5",
+  "subject_id": "c11-comp-app",
+  "title_en": "Working with Windows Operating System",
+  "title_ta": "விண்டோஸ் இயக்க அமைப்புடன் வேலை செய்தல்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch6",
+  "subject_id": "c11-comp-app",
+  "title_en": "Introduction to Word Processor (OpenOffice Writer)",
+  "title_ta": "சொற்செயலி ஓர் அறிமுகம் (OpenOffice Writer)"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch7",
+  "subject_id": "c11-comp-app",
+  "title_en": "Working with OpenOffice Calc",
+  "title_ta": "OpenOffice கால்க்கில் வேலை செய்தல்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch8",
+  "subject_id": "c11-comp-app",
+  "title_en": "Presentation Basics (OpenOffice Impress)",
+  "title_ta": "நிகழ்த்தல் அடிப்படைகள் (OpenOffice Impress)"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch9",
+  "subject_id": "c11-comp-app",
+  "title_en": "Introduction to Internet and Email",
+  "title_ta": "இணையம் மற்றும் மின்னஞ்சல் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch10",
+  "subject_id": "c11-comp-app",
+  "title_en": "HTML - Structural Tags",
+  "title_ta": "HTML - கட்டமைப்பு குறிச்சொற்கள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch11",
+  "subject_id": "c11-comp-app",
+  "title_en": "HTML - Formatting Text, Creating Tables, Lists and Links",
+  "title_ta": "HTML உரை வடிவூட்டல், அட்டவணைகள் மற்றும் இணைப்புகள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch12",
+  "subject_id": "c11-comp-app",
+  "title_en": "HTML - Adding Multimedia Elements and Forms",
+  "title_ta": "HTML மல்டிமீடியா கூறுகள் மற்றும் படிவங்கள் சேர்த்தல்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch13",
+  "subject_id": "c11-comp-app",
+  "title_en": "CSS - Cascading Style Sheets",
+  "title_ta": "CSS - அடுக்கு பாணித் தாள்கள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch14",
+  "subject_id": "c11-comp-app",
+  "title_en": "Introduction to JavaScript",
+  "title_ta": "ஜாவாஸ்கிரிப்ட் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch15",
+  "subject_id": "c11-comp-app",
+  "title_en": "Control Structures in JavaScript",
+  "title_ta": "ஜாவாஸ்கிரிப்ட் கட்டுப்பாட்டு கட்டமைப்புகள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch16",
+  "subject_id": "c11-comp-app",
+  "title_en": "JavaScript Functions",
+  "title_ta": "ஜாவாஸ்கிரிப்ட் செயற்கூறுகள்"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch17",
+  "subject_id": "c11-comp-app",
+  "title_en": "Computer Ethics and Cyber Security",
+  "title_ta": "கணினி நெறிமுறைகள் மற்றும் இணையப் பாதுகாப்பு"
+ },
+ {
+  "chapter_id": "c11-comp-app-ch18",
+  "subject_id": "c11-comp-app",
+  "title_en": "Tamil Computing",
+  "title_ta": "தமிழ் கணிப்பொறி பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch1",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Introduction to Computers",
+  "title_ta": "கணினி அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch2",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Number Systems",
+  "title_ta": "எண் முறைகள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch3",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Computer Organization",
+  "title_ta": "கணினி அமைப்பு"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch4",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Theoretical Concepts of Operating System",
+  "title_ta": "இயக்க அமைப்பின் கோட்பாட்டு கருத்துக்கள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch5",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Working with Typical Operating System",
+  "title_ta": "விண்டோஸ் இயக்க அமைப்பு"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch6",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Specification and Abstraction",
+  "title_ta": "குறிப்பீடு மற்றும் அருவமாக்கம்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch7",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Composition and Decomposition",
+  "title_ta": "கூட்டு அமைப்பும் பிரித்தலும்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch8",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Iteration and Recursion",
+  "title_ta": "தற்சுழற்சி மற்றும் மடக்கு"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch9",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Introduction to C++",
+  "title_ta": "C++ ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch10",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Flow of Control",
+  "title_ta": "பாய்வுக் கட்டுப்பாடு"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch11",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Functions in C++",
+  "title_ta": "செயற்கூறுகள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch12",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Arrays and Structures",
+  "title_ta": "அணிகள் மற்றும் கட்டமைப்புகள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch13",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Introduction to Object Oriented Programming",
+  "title_ta": "பொருள் நோக்கு நிரலாக்கம்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch14",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Classes and Objects",
+  "title_ta": "இனக்குழுக்கள் மற்றும் பொருள்கள்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch15",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Polymorphism and Inheritance",
+  "title_ta": "பல்லுருவாக்கம் மற்றும் மரபுரிமம்"
+ },
+ {
+  "chapter_id": "c11-comp-sci-ch16",
+  "subject_id": "c11-comp-sci",
+  "title_en": "Computer Ethics and Cyber Security",
+  "title_ta": "கணினி நெறிமுறைகள் மற்றும் இணையப் பாதுகாப்பு"
+ },
+ {
+  "chapter_id": "c11-economics-ch1",
+  "subject_id": "c11-economics",
+  "title_en": "Introduction to Microeconomics",
+  "title_ta": "நுண்ணினப் பொருளியல் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-economics-ch2",
+  "subject_id": "c11-economics",
+  "title_en": "Consumption Analysis",
+  "title_ta": "நுகர்வுப் பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c11-economics-ch3",
+  "subject_id": "c11-economics",
+  "title_en": "Production Analysis",
+  "title_ta": "உற்பத்திப் பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c11-economics-ch4",
+  "subject_id": "c11-economics",
+  "title_en": "Cost and Revenue Analysis",
+  "title_ta": "செலவு மற்றும் வருவாய் பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c11-economics-ch5",
+  "subject_id": "c11-economics",
+  "title_en": "Market Structure and Pricing",
+  "title_ta": "அங்காடி அமைப்பும் விலை நிர்ணயமும்"
+ },
+ {
+  "chapter_id": "c11-economics-ch6",
+  "subject_id": "c11-economics",
+  "title_en": "Distribution Theory",
+  "title_ta": "பகிர்வு பற்றிய கோட்பாடுகள்"
+ },
+ {
+  "chapter_id": "c11-economics-ch7",
+  "subject_id": "c11-economics",
+  "title_en": "Indian Economy",
+  "title_ta": "இந்தியப் பொருளாதாரம்"
+ },
+ {
+  "chapter_id": "c11-economics-ch8",
+  "subject_id": "c11-economics",
+  "title_en": "Indian Economy Before and After Independence",
+  "title_ta": "சுதந்திரத்திற்கு முன்னும் பின்னும் இந்தியப் பொருளாதாரம்"
+ },
+ {
+  "chapter_id": "c11-economics-ch9",
+  "subject_id": "c11-economics",
+  "title_en": "Development Experiences in India",
+  "title_ta": "இந்தியாவின் மேம்பாட்டு அனுபவங்கள்"
+ },
+ {
+  "chapter_id": "c11-economics-ch10",
+  "subject_id": "c11-economics",
+  "title_en": "Rural Economy",
+  "title_ta": "ஊரகப் பொருளாதாரம்"
+ },
+ {
+  "chapter_id": "c11-economics-ch11",
+  "subject_id": "c11-economics",
+  "title_en": "Tamil Nadu Economy",
+  "title_ta": "தமிழ்நாட்டுப் பொருளாதாரம்"
+ },
+ {
+  "chapter_id": "c11-economics-ch12",
+  "subject_id": "c11-economics",
+  "title_en": "Mathematical Methods for Economics",
+  "title_ta": "பொருளியலுக்கான கணித முறைகள்"
+ },
+ {
+  "chapter_id": "c11-english-ch1",
+  "subject_id": "c11-english",
+  "title_en": "Unit 1 Prose: The Portrait of a Lady (Khushwant Singh)",
+  "title_ta": "அலகு 1 உரைநடை: ஒரு மூதாட்டியின் திருவுருவப்படம் (குஷ்வந்த் சிங்)"
+ },
+ {
+  "chapter_id": "c11-english-ch2",
+  "subject_id": "c11-english",
+  "title_en": "Unit 1 Poem: Once Upon a Time (Gabriel Okara)",
+  "title_ta": "அலகு 1 செய்யுள்: முற்காலத்தில் (கேப்ரியல் ஒகாரா)"
+ },
+ {
+  "chapter_id": "c11-english-ch3",
+  "subject_id": "c11-english",
+  "title_en": "Unit 1 Supplementary: After Twenty Years (O. Henry)",
+  "title_ta": "அலகு 1 துணைப்பாடம்: இருபது ஆண்டுகளுக்குப் பிறகு (ஓ. ஹென்றி)"
+ },
+ {
+  "chapter_id": "c11-english-ch4",
+  "subject_id": "c11-english",
+  "title_en": "Unit 2 Prose: The Queen of Boxing (MC Mary Kom)",
+  "title_ta": "அலகு 2 உரைநடை: குத்துச்சண்டையின் அரசி (மேரி கோம்)"
+ },
+ {
+  "chapter_id": "c11-english-ch5",
+  "subject_id": "c11-english",
+  "title_en": "Unit 2 Poem: Confessions of a Born Spectator (Ogden Nash)",
+  "title_ta": "அலகு 2 செய்யுள்: பார்வையாளனின் ஒப்புதல் வாக்குமூலம் (ஆக்டன் நாஷ்)"
+ },
+ {
+  "chapter_id": "c11-english-ch6",
+  "subject_id": "c11-english",
+  "title_en": "Unit 2 Supplementary: A Shot in the Dark (Saki / H.H. Munro)",
+  "title_ta": "அலகு 2 துணைப்பாடம்: இருட்டில் ஒரு துப்பாக்கிச் சூடு (சாக்கி)"
+ },
+ {
+  "chapter_id": "c11-english-ch7",
+  "subject_id": "c11-english",
+  "title_en": "Unit 3 Prose: Forgetting (Robert Lynd)",
+  "title_ta": "அலகு 3 உரைநடை: மறதி (ராபர்ட் லிண்ட்)"
+ },
+ {
+  "chapter_id": "c11-english-ch8",
+  "subject_id": "c11-english",
+  "title_en": "Unit 3 Poem: Lines Written in Early Spring (William Wordsworth)",
+  "title_ta": "அலகு 3 செய்யுள்: வசந்த காலத் தொடக்க வரிகள் (வில்லியம் வேர்ட்ஸ்வர்த்)"
+ },
+ {
+  "chapter_id": "c11-english-ch9",
+  "subject_id": "c11-english",
+  "title_en": "Unit 3 Supplementary: The First Patient (C.V. Burgess)",
+  "title_ta": "அலகு 3 துணைப்பாடம்: முதல் நோயாளி (சி.வி. பர்கஸ்)"
+ },
+ {
+  "chapter_id": "c11-english-ch10",
+  "subject_id": "c11-english",
+  "title_en": "Unit 4 Prose: Tight Corners (E.V. Lucas)",
+  "title_ta": "அலகு 4 உரைநடை: இக்கட்டான சூழல்கள் (இ.வி. லூகாஸ்)"
+ },
+ {
+  "chapter_id": "c11-english-ch11",
+  "subject_id": "c11-english",
+  "title_en": "Unit 4 Poem: Macavity – The Mystery Cat (T.S. Eliot)",
+  "title_ta": "அலகு 4 செய்யுள்: மெக்காவிட்டி - மர்மப் பூனை (டி.எஸ். எலியட்)"
+ },
+ {
+  "chapter_id": "c11-english-ch12",
+  "subject_id": "c11-english",
+  "title_en": "Unit 4 Supplementary: With the Photographer (Stephen Leacock)",
+  "title_ta": "அலகு 4 துணைப்பாடம்: புகைப்படக் கலைஞருடன் (ஸ்டீபன் லீகாக்)"
+ },
+ {
+  "chapter_id": "c11-english-ch13",
+  "subject_id": "c11-english",
+  "title_en": "Unit 5 Prose: The Convocation Address (Dr. Arcot Ramasamy Mudaliar)",
+  "title_ta": "அலகு 5 உரைநடை: பட்டமளிப்பு விழா உரை (டாக்டர் ஆற்காடு ராமசாமி முதலியார்)"
+ },
+ {
+  "chapter_id": "c11-english-ch14",
+  "subject_id": "c11-english",
+  "title_en": "Unit 5 Poem: Everest is Not the Only Peak (Kulothungan)",
+  "title_ta": "அலகு 5 செய்யுள்: எவரெஸ்ட் மட்டுமே சிகரமல்ல (குலோத்துங்கன்)"
+ },
+ {
+  "chapter_id": "c11-english-ch15",
+  "subject_id": "c11-english",
+  "title_en": "Unit 5 Supplementary: The Singing Lesson (Katherine Mansfield)",
+  "title_ta": "அலகு 5 துணைப்பாடம்: பாட்டுப் பாடம் (கேத்தரின் மேன்ஸ்ஃபீல்ட்)"
+ },
+ {
+  "chapter_id": "c11-english-ch16",
+  "subject_id": "c11-english",
+  "title_en": "Unit 6 Prose: The Accidental Tourist (Bill Bryson)",
+  "title_ta": "அலகு 6 உரைநடை: எதிர்பாராத சுற்றுலாப் பயணி (பில் பிரைசன்)"
+ },
+ {
+  "chapter_id": "c11-english-ch17",
+  "subject_id": "c11-english",
+  "title_en": "Unit 6 Poem: The Hollow Crown (William Shakespeare)",
+  "title_ta": "அலகு 6 செய்யுள்: வெற்று மகுடம் (வில்லியம் ஷேக்ஸ்பியர்)"
+ },
+ {
+  "chapter_id": "c11-english-ch18",
+  "subject_id": "c11-english",
+  "title_en": "Unit 6 Supplementary: The Never-Never Nest (Cedric Mount)",
+  "title_ta": "அலகு 6 துணைப்பாடம்: தவணை முறை கூடு (செட்ரிக் மவுண்ட்)"
+ },
+ {
+  "chapter_id": "c11-math-ch1",
+  "subject_id": "c11-math",
+  "title_en": "Sets, Relations and Functions",
+  "title_ta": "கணங்கள், தொடர்புகள் மற்றும் சார்புகள்"
+ },
+ {
+  "chapter_id": "c11-math-ch2",
+  "subject_id": "c11-math",
+  "title_en": "Basic Algebra",
+  "title_ta": "அடிப்படை இயற்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-math-ch3",
+  "subject_id": "c11-math",
+  "title_en": "Trigonometry",
+  "title_ta": "முக்கோணவியல்"
+ },
+ {
+  "chapter_id": "c11-math-ch4",
+  "subject_id": "c11-math",
+  "title_en": "Combinatorics and Mathematical Induction",
+  "title_ta": "சேர்ப்பியல் மற்றும் கணிதத் தொகுத்தறிதல்"
+ },
+ {
+  "chapter_id": "c11-math-ch5",
+  "subject_id": "c11-math",
+  "title_en": "Binomial Theorem, Sequences and Series",
+  "title_ta": "ஈருறுப்புத் தேற்றம் மற்றும் தொடர்கள்"
+ },
+ {
+  "chapter_id": "c11-math-ch6",
+  "subject_id": "c11-math",
+  "title_en": "Two Dimensional Analytical Geometry",
+  "title_ta": "இருபரிமாணப் பகுமுறை வடிவியல்"
+ },
+ {
+  "chapter_id": "c11-math-ch7",
+  "subject_id": "c11-math",
+  "title_en": "Matrices and Determinants",
+  "title_ta": "அணிகளும் அணிக்கோவைகளும்"
+ },
+ {
+  "chapter_id": "c11-math-ch8",
+  "subject_id": "c11-math",
+  "title_en": "Vector Algebra",
+  "title_ta": "வெக்டர் இயற்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-math-ch9",
+  "subject_id": "c11-math",
+  "title_en": "Differential Calculus - Limits and Continuity",
+  "title_ta": "வகை நுண்கணிதம் - எல்லைகள் மற்றும் தொடர்ச்சித்தன்மை"
+ },
+ {
+  "chapter_id": "c11-math-ch10",
+  "subject_id": "c11-math",
+  "title_en": "Differential Calculus - Differentiability",
+  "title_ta": "வகைமை மற்றும் வகையிடல் முறைகள்"
+ },
+ {
+  "chapter_id": "c11-math-ch11",
+  "subject_id": "c11-math",
+  "title_en": "Integral Calculus",
+  "title_ta": "தொகை நுண்கணிதம்"
+ },
+ {
+  "chapter_id": "c11-math-ch12",
+  "subject_id": "c11-math",
+  "title_en": "Introduction to Probability Theory",
+  "title_ta": "நிகழ்தகவுக் கோட்பாடு ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c11-physics-ch1",
+  "subject_id": "c11-physics",
+  "title_en": "Nature of Physical World and Measurement",
+  "title_ta": "இயற்பியல் உலகமும் அளவீட்டியலும்"
+ },
+ {
+  "chapter_id": "c11-physics-ch2",
+  "subject_id": "c11-physics",
+  "title_en": "Kinematics",
+  "title_ta": "இயக்கவியல்"
+ },
+ {
+  "chapter_id": "c11-physics-ch3",
+  "subject_id": "c11-physics",
+  "title_en": "Laws of Motion",
+  "title_ta": "இயக்க விதிகள்"
+ },
+ {
+  "chapter_id": "c11-physics-ch4",
+  "subject_id": "c11-physics",
+  "title_en": "Work, Energy and Power",
+  "title_ta": "வேலை, ஆற்றல் மற்றும் திறன்"
+ },
+ {
+  "chapter_id": "c11-physics-ch5",
+  "subject_id": "c11-physics",
+  "title_en": "Motion of System of Particles and Rigid Bodies",
+  "title_ta": "துகள்களாலான அமைப்பு மற்றும் திண்மப் பொருட்களின் இயக்கம்"
+ },
+ {
+  "chapter_id": "c11-physics-ch6",
+  "subject_id": "c11-physics",
+  "title_en": "Gravitation",
+  "title_ta": "ஈர்ப்பியல்"
+ },
+ {
+  "chapter_id": "c11-physics-ch7",
+  "subject_id": "c11-physics",
+  "title_en": "Properties of Matter",
+  "title_ta": "பருப்பொருளின் பண்புகள்"
+ },
+ {
+  "chapter_id": "c11-physics-ch8",
+  "subject_id": "c11-physics",
+  "title_en": "Heat and Thermodynamics",
+  "title_ta": "வெப்பமும் வெப்ப இயக்கவியலும்"
+ },
+ {
+  "chapter_id": "c11-physics-ch9",
+  "subject_id": "c11-physics",
+  "title_en": "Kinetic Theory of Gases",
+  "title_ta": "வாயுக்களின் இயக்கவியற் கொள்கை"
+ },
+ {
+  "chapter_id": "c11-physics-ch10",
+  "subject_id": "c11-physics",
+  "title_en": "Oscillations",
+  "title_ta": "அலைவுகள்"
+ },
+ {
+  "chapter_id": "c11-physics-ch11",
+  "subject_id": "c11-physics",
+  "title_en": "Waves",
+  "title_ta": "அலைகள்"
+ },
+ {
+  "chapter_id": "c11-tamil-ch1",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 1: Mozhi - Yugathin Paadal",
+  "title_ta": "இயல் 1: மொழி - யுகத்தின் பாடல்"
+ },
+ {
+  "chapter_id": "c11-tamil-ch2",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 2: Iyarkai & Velaanmai",
+  "title_ta": "இயல் 2: இயற்கை & வேளாண்மை - திருமலை முருகன் பள்ளு"
+ },
+ {
+  "chapter_id": "c11-tamil-ch3",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 3: Panpaadu - Kaavadic Chinthu",
+  "title_ta": "இயல் 3: பண்பாடு - காவடிச்சிந்து & குறுந்தொகை"
+ },
+ {
+  "chapter_id": "c11-tamil-ch4",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 4: Kalvi - Pillai Thamizh & Nanool",
+  "title_ta": "இயல் 4: கல்வி - பிள்ளைத் தமிழ் & நன்னூல்"
+ },
+ {
+  "chapter_id": "c11-tamil-ch5",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 5: Naagarigam & Thozhil",
+  "title_ta": "இயல் 5: நாகரிகம் & தொழில் - மதராசபட்டினம்"
+ },
+ {
+  "chapter_id": "c11-tamil-ch6",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 6: Kalai & Azhagiyal",
+  "title_ta": "இயல் 6: கலை & அழகியல் - குற்றாலக் குறவஞ்சி"
+ },
+ {
+  "chapter_id": "c11-tamil-ch7",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 7: Naadu & Samoogam",
+  "title_ta": "இயல் 7: நாடு & சமூகம் - சீவகசிந்தாமணி"
+ },
+ {
+  "chapter_id": "c11-tamil-ch8",
+  "subject_id": "c11-tamil",
+  "title_en": "Iyal 8: Aram & Thathuvam",
+  "title_ta": "இயல் 8: அறம் & தத்துவம் - மனோன்மணீயம்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch1",
+  "subject_id": "c12-accountancy",
+  "title_en": "Accounts from Incomplete Records",
+  "title_ta": "முழுமைபெறாப் பதிவேடுகளிலிருந்து கணக்குகள்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch2",
+  "subject_id": "c12-accountancy",
+  "title_en": "Accounts of Not-for-Profit Organisations",
+  "title_ta": "இலாப நோக்கற்ற அமைப்புகளின் கணக்குகள்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch3",
+  "subject_id": "c12-accountancy",
+  "title_en": "Accounts of Partnership Firms - Fundamentals",
+  "title_ta": "கூட்டாண்மை நிறுவனக் கணக்குகள் - அடிப்படைகள்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch4",
+  "subject_id": "c12-accountancy",
+  "title_en": "Goodwill in Partnership Accounts",
+  "title_ta": "கூட்டாண்மை கணக்குகளில் நற்பெயர்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch5",
+  "subject_id": "c12-accountancy",
+  "title_en": "Admission of a Partner",
+  "title_ta": "கூட்டாளி சேர்ப்பு"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch6",
+  "subject_id": "c12-accountancy",
+  "title_en": "Retirement and Death of a Partner",
+  "title_ta": "கூட்டாளி விலகல் மற்றும் இறப்பு"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch7",
+  "subject_id": "c12-accountancy",
+  "title_en": "Company Accounts",
+  "title_ta": "நிறுமக் கணக்குகள்"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch8",
+  "subject_id": "c12-accountancy",
+  "title_en": "Financial Statement Analysis",
+  "title_ta": "நிதிநிலை அறிக்கை பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch9",
+  "subject_id": "c12-accountancy",
+  "title_en": "Ratio Analysis",
+  "title_ta": "விகிதப் பகுப்பாய்வு"
+ },
+ {
+  "chapter_id": "c12-accountancy-ch10",
+  "subject_id": "c12-accountancy",
+  "title_en": "Computerised Accounting System (Tally)",
+  "title_ta": "கணினிமயக் கணக்கியல் முறை"
+ },
+ {
+  "chapter_id": "c12-business-math-ch1",
+  "subject_id": "c12-business-math",
+  "title_en": "Applications of Matrices and Determinants",
+  "title_ta": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch2",
+  "subject_id": "c12-business-math",
+  "title_en": "Integral Calculus I",
+  "title_ta": "தொகை நுண்கணிதம் I"
+ },
+ {
+  "chapter_id": "c12-business-math-ch3",
+  "subject_id": "c12-business-math",
+  "title_en": "Integral Calculus II",
+  "title_ta": "தொகை நுண்கணிதம் II"
+ },
+ {
+  "chapter_id": "c12-business-math-ch4",
+  "subject_id": "c12-business-math",
+  "title_en": "Differential Equations",
+  "title_ta": "வகைக்கெழுச் சமன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch5",
+  "subject_id": "c12-business-math",
+  "title_en": "Numerical Methods",
+  "title_ta": "எண்முறை முறைகள்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch6",
+  "subject_id": "c12-business-math",
+  "title_en": "Random Variable and Mathematical Expectation",
+  "title_ta": "சமவாய்ப்பு மாறி மற்றும் கணித எதிர்பார்ப்பு"
+ },
+ {
+  "chapter_id": "c12-business-math-ch7",
+  "subject_id": "c12-business-math",
+  "title_en": "Probability Distributions",
+  "title_ta": "நிகழ்தகவு பரவல்கள்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch8",
+  "subject_id": "c12-business-math",
+  "title_en": "Sampling Techniques and Statistical Inference",
+  "title_ta": "மாதிரி எடுப்பு முறைகள் மற்றும் புள்ளியியல் அனுமானம்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch9",
+  "subject_id": "c12-business-math",
+  "title_en": "Applied Statistics",
+  "title_ta": "செயல்முறைப் புள்ளியியல்"
+ },
+ {
+  "chapter_id": "c12-business-math-ch10",
+  "subject_id": "c12-business-math",
+  "title_en": "Operations Research",
+  "title_ta": "செயல்பாட்டு ஆராய்ச்சி"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch1",
+  "subject_id": "c12-chemistry",
+  "title_en": "Metallurgy",
+  "title_ta": "உலோகவியல்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch2",
+  "subject_id": "c12-chemistry",
+  "title_en": "p-Block Elements - I",
+  "title_ta": "p-தொகுதி தனிமங்கள் - I"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch3",
+  "subject_id": "c12-chemistry",
+  "title_en": "p-Block Elements - II",
+  "title_ta": "p-தொகுதி தனிமங்கள் - II"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch4",
+  "subject_id": "c12-chemistry",
+  "title_en": "Transition and Inner Transition Elements",
+  "title_ta": "இடைநிலை மற்றும் உள் இடைநிலைத் தனிமங்கள்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch5",
+  "subject_id": "c12-chemistry",
+  "title_en": "Coordination Chemistry",
+  "title_ta": "அணைவு வேதியியல்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch6",
+  "subject_id": "c12-chemistry",
+  "title_en": "Solid State",
+  "title_ta": "திண்ம நிலைமை"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch7",
+  "subject_id": "c12-chemistry",
+  "title_en": "Chemical Kinetics",
+  "title_ta": "வேதி வினைவேகவியல்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch8",
+  "subject_id": "c12-chemistry",
+  "title_en": "Ionic Equilibrium",
+  "title_ta": "அயனிச் சமநிலை"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch9",
+  "subject_id": "c12-chemistry",
+  "title_en": "Electrochemistry",
+  "title_ta": "மின் வேதியியல்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch10",
+  "subject_id": "c12-chemistry",
+  "title_en": "Surface Chemistry",
+  "title_ta": "புறப்பரப்பு வேதியியல்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch11",
+  "subject_id": "c12-chemistry",
+  "title_en": "Hydroxy Compounds and Ethers",
+  "title_ta": "ஹைட்ராக்ஸி சேர்மங்கள் மற்றும் ஈதர்கள்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch12",
+  "subject_id": "c12-chemistry",
+  "title_en": "Carbonyl Compounds and Carboxylic Acids",
+  "title_ta": "கார்பனைல் சேர்மங்கள் மற்றும் கார்பாக்சிலிக் அமிலங்கள்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch13",
+  "subject_id": "c12-chemistry",
+  "title_en": "Organic Nitrogen Compounds",
+  "title_ta": "கரிம நைட்ரஜன் சேர்மங்கள்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch14",
+  "subject_id": "c12-chemistry",
+  "title_en": "Biomolecules",
+  "title_ta": "உயிர் மூலக்கூறுகள்"
+ },
+ {
+  "chapter_id": "c12-chemistry-ch15",
+  "subject_id": "c12-chemistry",
+  "title_en": "Chemistry in Everyday Life",
+  "title_ta": "அன்றாட வாழ்வில் வேதியியல்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch1",
+  "subject_id": "c12-commerce",
+  "title_en": "Principles of Management",
+  "title_ta": "மேலாண்மைத் தத்துவங்கள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch2",
+  "subject_id": "c12-commerce",
+  "title_en": "Functions of Management",
+  "title_ta": "மேலாண்மைப் பணிகள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch3",
+  "subject_id": "c12-commerce",
+  "title_en": "Management by Objectives (MBO) and MBE",
+  "title_ta": "இலக்குசார் மேலாண்மை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch4",
+  "subject_id": "c12-commerce",
+  "title_en": "Introduction to Financial Markets",
+  "title_ta": "நிதிச்சந்தை ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch5",
+  "subject_id": "c12-commerce",
+  "title_en": "Capital Market",
+  "title_ta": "மூலதனச் சந்தை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch6",
+  "subject_id": "c12-commerce",
+  "title_en": "Money Market",
+  "title_ta": "பணச் சந்தை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch7",
+  "subject_id": "c12-commerce",
+  "title_en": "Stock Exchange",
+  "title_ta": "பங்குச் சந்தை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch8",
+  "subject_id": "c12-commerce",
+  "title_en": "Securities Exchange Board of India (SEBI)",
+  "title_ta": "செபி - இந்திய பங்கு மற்றும் பரிவர்த்தனை வாரியம்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch9",
+  "subject_id": "c12-commerce",
+  "title_en": "Fundamentals of Human Resource Management",
+  "title_ta": "மனிதவள மேலாண்மை அடிப்படைகள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch10",
+  "subject_id": "c12-commerce",
+  "title_en": "Recruitment Methods",
+  "title_ta": "ஆட்சேர்ப்பு முறைகள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch11",
+  "subject_id": "c12-commerce",
+  "title_en": "Employee Selection Process",
+  "title_ta": "பணியாளர் தேர்வு முறை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch12",
+  "subject_id": "c12-commerce",
+  "title_en": "Employee Training Method",
+  "title_ta": "பணியாளர் பயிற்சி முறைகள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch13",
+  "subject_id": "c12-commerce",
+  "title_en": "Concept of Market and Marketer",
+  "title_ta": "சந்தை மற்றும் சந்தையிடுகையாளர்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch14",
+  "subject_id": "c12-commerce",
+  "title_en": "Marketing and Marketing Mix",
+  "title_ta": "சந்தையியல் மற்றும் சந்தைப்படுத்தல் கலவை"
+ },
+ {
+  "chapter_id": "c12-commerce-ch15",
+  "subject_id": "c12-commerce",
+  "title_en": "Recent Trends in Marketing",
+  "title_ta": "சந்தையியலின் அண்மைக்காலப் போக்குகள்"
+ },
+ {
+  "chapter_id": "c12-commerce-ch16",
+  "subject_id": "c12-commerce",
+  "title_en": "Consumerism and Consumer Rights",
+  "title_ta": "நுகர்வோரியல் மற்றும் உரிமைகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch1",
+  "subject_id": "c12-comp-app",
+  "title_en": "Multimedia and Desktop Publishing",
+  "title_ta": "மல்டிமீடியா மற்றும் கணிப்பொறி வெளியீடு"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch2",
+  "subject_id": "c12-comp-app",
+  "title_en": "An Introduction to Adobe PageMaker",
+  "title_ta": "அடோப் பேஜ்மேக்கர் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch3",
+  "subject_id": "c12-comp-app",
+  "title_en": "Introduction to Database Management System",
+  "title_ta": "தரவுத்தள மேலாண்மை அமைப்பு ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch4",
+  "subject_id": "c12-comp-app",
+  "title_en": "Introduction to PHP",
+  "title_ta": "ஹைப்பர்டெக்ஸ்ட் ப்ரீப்ராசஸர் (PHP) ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch5",
+  "subject_id": "c12-comp-app",
+  "title_en": "PHP Function and Array",
+  "title_ta": "PHP செயற்கூறுகள் மற்றும் அணிகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch6",
+  "subject_id": "c12-comp-app",
+  "title_en": "PHP Conditional Statements",
+  "title_ta": "PHP நிபந்தனை கூற்றுகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch7",
+  "subject_id": "c12-comp-app",
+  "title_en": "Loop Structure in PHP",
+  "title_ta": "PHP மடக்கு அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch8",
+  "subject_id": "c12-comp-app",
+  "title_en": "Forms and Files",
+  "title_ta": "படிவங்கள் மற்றும் கோப்புகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch9",
+  "subject_id": "c12-comp-app",
+  "title_en": "Connecting PHP and MySQL",
+  "title_ta": "PHP மற்றும் MySQL இணைப்பு"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch10",
+  "subject_id": "c12-comp-app",
+  "title_en": "Introduction to Computer Networks",
+  "title_ta": "கணினி வலையமைப்புகள் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch11",
+  "subject_id": "c12-comp-app",
+  "title_en": "Network Examples and Protocols",
+  "title_ta": "வலைப்பின்னல் எடுத்துக்காட்டுகள் மற்றும் நெறிமுறைகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch12",
+  "subject_id": "c12-comp-app",
+  "title_en": "DNS (Domain Name System)",
+  "title_ta": "டொமைன் பெயர் அமைப்பு"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch13",
+  "subject_id": "c12-comp-app",
+  "title_en": "Network Cabling",
+  "title_ta": "வலைப்பின்னல் வடங்கள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch14",
+  "subject_id": "c12-comp-app",
+  "title_en": "Open Source Concepts",
+  "title_ta": "திறந்த மூலக் கருத்துக்கள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch15",
+  "subject_id": "c12-comp-app",
+  "title_en": "E-Commerce",
+  "title_ta": "மின்னணு வணிகம்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch16",
+  "subject_id": "c12-comp-app",
+  "title_en": "Electronic Payment Systems",
+  "title_ta": "மின்னணு கட்டண முறைகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch17",
+  "subject_id": "c12-comp-app",
+  "title_en": "E-Commerce Security Systems",
+  "title_ta": "மின்னணு வணிகப் பாதுகாப்பு அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c12-comp-app-ch18",
+  "subject_id": "c12-comp-app",
+  "title_en": "Electronic Data Interchange (EDI)",
+  "title_ta": "மின்னணு தரவுப் பரிமாற்றம் (EDI)"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch1",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Function",
+  "title_ta": "செயற்கூறு"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch2",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Data Abstraction",
+  "title_ta": "தரவு அருவமாக்கம்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch3",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Scoping",
+  "title_ta": "வரையெல்லை"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch4",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Algorithmic Strategies",
+  "title_ta": "நெறிமுறை உத்திகள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch5",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Python - Variables and Operators",
+  "title_ta": "பைத்தான் மாறிகள் மற்றும் செயற்குறிகள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch6",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Control Structures",
+  "title_ta": "கட்டுப்பாட்டுக் கட்டமைப்புகள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch7",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Python Functions",
+  "title_ta": "பைத்தான் செயற்கூறுகள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch8",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Strings and String Manipulation",
+  "title_ta": "சரங்கள் மற்றும் சரங்களைக் கையாளுதல்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch9",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Lists, Tuples, Sets and Dictionary",
+  "title_ta": "பட்டியல், டூப்பிள், செட் மற்றும் அகராதி"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch10",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Python Classes and Objects",
+  "title_ta": "பைத்தான் இனக்குழுக்கள் மற்றும் பொருள்கள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch11",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Database Concepts",
+  "title_ta": "தரவுத்தளக் கருத்துக்கள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch12",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Structured Query Language (SQL)",
+  "title_ta": "கட்டமைக்கப்பட்ட வினவல் மொழி"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch13",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Python and CSV Files",
+  "title_ta": "பைத்தான் மற்றும் CSV கோப்புகள்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch14",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Importing C++ Programs in Python",
+  "title_ta": "C++ நிரல்களை பைத்தானில் இணைத்தல்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch15",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Data Manipulation Through SQL",
+  "title_ta": "SQL மூலம் தரவு கையாளுதல்"
+ },
+ {
+  "chapter_id": "c12-comp-sci-ch16",
+  "subject_id": "c12-comp-sci",
+  "title_en": "Data Visualization using Pyplot",
+  "title_ta": "Pyplot மூலம் தரவுக் காட்சிப்படுத்தல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch1",
+  "subject_id": "c12-economics",
+  "title_en": "Introduction to Macro Economics",
+  "title_ta": "பேரியல் பொருளியல் ஓர் அறிமுகம்"
+ },
+ {
+  "chapter_id": "c12-economics-ch2",
+  "subject_id": "c12-economics",
+  "title_en": "National Income",
+  "title_ta": "தேசிய வருவாய்"
+ },
+ {
+  "chapter_id": "c12-economics-ch3",
+  "subject_id": "c12-economics",
+  "title_en": "Theories of Employment and Income",
+  "title_ta": "வேலைவாய்ப்பு மற்றும் வருமானக் கோட்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-economics-ch4",
+  "subject_id": "c12-economics",
+  "title_en": "Consumption and Investment Functions",
+  "title_ta": "நுகர்வு மற்றும் முதலீட்டுச் சார்புகள்"
+ },
+ {
+  "chapter_id": "c12-economics-ch5",
+  "subject_id": "c12-economics",
+  "title_en": "Monetary Economics",
+  "title_ta": "பணவியல் பொருளியல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch6",
+  "subject_id": "c12-economics",
+  "title_en": "Banking",
+  "title_ta": "வங்கியியல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch7",
+  "subject_id": "c12-economics",
+  "title_en": "International Economics",
+  "title_ta": "பன்னாட்டுப் பொருளியல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch8",
+  "subject_id": "c12-economics",
+  "title_en": "International Economic Organisations",
+  "title_ta": "பன்னாட்டுப் பொருளாதார அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c12-economics-ch9",
+  "subject_id": "c12-economics",
+  "title_en": "Fiscal Economics",
+  "title_ta": "நிதியியல் பொருளியல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch10",
+  "subject_id": "c12-economics",
+  "title_en": "Environmental Economics",
+  "title_ta": "சுற்றுச்சூழல் பொருளியல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch11",
+  "subject_id": "c12-economics",
+  "title_en": "Economics of Development and Planning",
+  "title_ta": "பொருளாதார மேம்பாடு மற்றும் திட்டமிடல்"
+ },
+ {
+  "chapter_id": "c12-economics-ch12",
+  "subject_id": "c12-economics",
+  "title_en": "Introduction to Statistical Methods and Econometrics",
+  "title_ta": "புள்ளியியல் முறைகள்"
+ },
+ {
+  "chapter_id": "c12-english-ch1",
+  "subject_id": "c12-english",
+  "title_en": "Unit 1 Prose: Two Gentlemen of Verona (A.J. Cronin)",
+  "title_ta": "அலகு 1 உரைநடை: வெரோனாவின் இரு பண்பாளர்கள் (ஏ.ஜே. குரோனின்)"
+ },
+ {
+  "chapter_id": "c12-english-ch2",
+  "subject_id": "c12-english",
+  "title_en": "Unit 1 Poem: The Castle (Edwin Muir)",
+  "title_ta": "அலகு 1 செய்யுள்: தி கேஸில் (எட்வின் முயர்)"
+ },
+ {
+  "chapter_id": "c12-english-ch3",
+  "subject_id": "c12-english",
+  "title_en": "Unit 1 Supplementary: God Sees the Truth, but Waits (Leo Tolstoy)",
+  "title_ta": "அலகு 1 துணைப்பாடம்: உண்மைக்குக் காலம் உண்டு (லியோ டால்ஸ்டாய்)"
+ },
+ {
+  "chapter_id": "c12-english-ch4",
+  "subject_id": "c12-english",
+  "title_en": "Unit 2 Prose: A Nice Cup of Tea (George Orwell)",
+  "title_ta": "அலகு 2 உரைநடை: ஒரு நல்ல தேநீர் (ஜார்ஜ் ஆர்வெல்)"
+ },
+ {
+  "chapter_id": "c12-english-ch5",
+  "subject_id": "c12-english",
+  "title_en": "Unit 2 Poem: Our Casuarina Tree (Toru Dutt)",
+  "title_ta": "அலகு 2 செய்யுள்: நமது சவுக்கு மரம் (தோரு தத்)"
+ },
+ {
+  "chapter_id": "c12-english-ch6",
+  "subject_id": "c12-english",
+  "title_en": "Unit 2 Supplementary: Life of Pi (Yann Martel)",
+  "title_ta": "அலகு 2 துணைப்பாடம்: லைஃப் ஆஃப் பை (யான் மார்டெல்)"
+ },
+ {
+  "chapter_id": "c12-english-ch7",
+  "subject_id": "c12-english",
+  "title_en": "Unit 3 Prose: In Celebration of Being Alive (Dr. Christiaan Barnard)",
+  "title_ta": "அலகு 3 உரைநடை: வாழ்வின் கொண்டாட்டம் (டாக்டர் கிறிஸ்டியன் பர்னார்ட்)"
+ },
+ {
+  "chapter_id": "c12-english-ch8",
+  "subject_id": "c12-english",
+  "title_en": "Unit 3 Poem: All the World's a Stage (William Shakespeare)",
+  "title_ta": "அலகு 3 செய்யுள்: உலகமே ஒரு நாடக மேடை (வில்லியம் ஷேக்ஸ்பியர்)"
+ },
+ {
+  "chapter_id": "c12-english-ch9",
+  "subject_id": "c12-english",
+  "title_en": "Unit 3 Supplementary: The Hour of Truth (Percival Wilde)",
+  "title_ta": "அலகு 3 துணைப்பாடம்: உண்மையின் நேரம் (பெர்சிவல் வைல்ட்)"
+ },
+ {
+  "chapter_id": "c12-english-ch10",
+  "subject_id": "c12-english",
+  "title_en": "Unit 4 Prose: The Summit (Sir Edmund Hillary)",
+  "title_ta": "அலகு 4 உரைநடை: உச்சி மாநாடு (சர் எட்மண்ட் ஹிலாரி)"
+ },
+ {
+  "chapter_id": "c12-english-ch11",
+  "subject_id": "c12-english",
+  "title_en": "Unit 4 Poem: Ulysses (Alfred Lord Tennyson)",
+  "title_ta": "அலகு 4 செய்யுள்: யுலிசஸ் (ஆல்ஃபிரட் லார்ட் டென்னிசன்)"
+ },
+ {
+  "chapter_id": "c12-english-ch12",
+  "subject_id": "c12-english",
+  "title_en": "Unit 4 Supplementary: The Midnight Visitor (Robert Arthur)",
+  "title_ta": "அலகு 4 துணைப்பாடம்: நள்ளிரவு விருந்தினர் (ராபர்ட் ஆர்தர்)"
+ },
+ {
+  "chapter_id": "c12-english-ch13",
+  "subject_id": "c12-english",
+  "title_en": "Unit 5 Prose: The Chair (Ki. Rajanarayanan)",
+  "title_ta": "அலகு 5 உரைநடை: நாற்காலி (கி. ராஜநாராயணன்)"
+ },
+ {
+  "chapter_id": "c12-english-ch14",
+  "subject_id": "c12-english",
+  "title_en": "Unit 5 Poem: A Father to his Son (Carl August Sandburg)",
+  "title_ta": "அலகு 5 செய்யுள்: மகனுக்கு ஒரு தந்தையின் அறிவுரை (கார்ல் சாண்ட்பர்க்)"
+ },
+ {
+  "chapter_id": "c12-english-ch15",
+  "subject_id": "c12-english",
+  "title_en": "Unit 5 Supplementary: All Summer in a Day (Ray Bradbury)",
+  "title_ta": "அலகு 5 துணைப்பாடம்: ஒரு நாளில் கோடைக்காலம் (ரே பிராட்பரி)"
+ },
+ {
+  "chapter_id": "c12-english-ch16",
+  "subject_id": "c12-english",
+  "title_en": "Unit 6 Prose: On the Rule of the Road (A.G. Gardiner)",
+  "title_ta": "அலகு 6 உரைநடை: சாலையின் விதி (ஏ.ஜி. கார்டினர்)"
+ },
+ {
+  "chapter_id": "c12-english-ch17",
+  "subject_id": "c12-english",
+  "title_en": "Unit 6 Poem: Incident of the French Camp (Robert Browning)",
+  "title_ta": "அலகு 6 செய்யுள்: பிரெஞ்சு முகாம் நிகழ்வு (ராபர்ட் பிரவுனிங்)"
+ },
+ {
+  "chapter_id": "c12-english-ch18",
+  "subject_id": "c12-english",
+  "title_en": "Unit 6 Supplementary: Remember Caesar (Gordon Daviot)",
+  "title_ta": "அலகு 6 துணைப்பாடம்: சீசரை நினைவில் கொள் (கார்டன் டேவியட்)"
+ },
+ {
+  "chapter_id": "c12-math-ch1",
+  "subject_id": "c12-math",
+  "title_en": "Applications of Matrices and Determinants",
+  "title_ta": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch2",
+  "subject_id": "c12-math",
+  "title_en": "Complex Numbers",
+  "title_ta": "கலப்பு எண்கள்"
+ },
+ {
+  "chapter_id": "c12-math-ch3",
+  "subject_id": "c12-math",
+  "title_en": "Theory of Equations",
+  "title_ta": "சமன்பாட்டியல்"
+ },
+ {
+  "chapter_id": "c12-math-ch4",
+  "subject_id": "c12-math",
+  "title_en": "Inverse Trigonometric Functions",
+  "title_ta": "நேர்மாறு முக்கோணவியல் சார்புகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch5",
+  "subject_id": "c12-math",
+  "title_en": "Two Dimensional Analytical Geometry-II",
+  "title_ta": "இருபரிமாணப் பகுமுறை வடிவியல்-II"
+ },
+ {
+  "chapter_id": "c12-math-ch6",
+  "subject_id": "c12-math",
+  "title_en": "Applications of Vector Algebra",
+  "title_ta": "வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch7",
+  "subject_id": "c12-math",
+  "title_en": "Applications of Differential Calculus",
+  "title_ta": "வகை நுண்கணிதத்தின் பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch8",
+  "subject_id": "c12-math",
+  "title_en": "Differentials and Partial Derivatives",
+  "title_ta": "வகைநுண்கணிதம் மற்றும் பகுதி வகைக்கெழுக்கள்"
+ },
+ {
+  "chapter_id": "c12-math-ch9",
+  "subject_id": "c12-math",
+  "title_en": "Applications of Integration",
+  "title_ta": "தொகை நுண்கணிதத்தின் பயன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch10",
+  "subject_id": "c12-math",
+  "title_en": "Ordinary Differential Equations",
+  "title_ta": "சாதாரண வகைக்கெழுச் சமன்பாடுகள்"
+ },
+ {
+  "chapter_id": "c12-math-ch11",
+  "subject_id": "c12-math",
+  "title_en": "Probability Distributions",
+  "title_ta": "நிகழ்தகவு பரவல்கள்"
+ },
+ {
+  "chapter_id": "c12-math-ch12",
+  "subject_id": "c12-math",
+  "title_en": "Discrete Mathematics",
+  "title_ta": "தனிநிலைக் கணிதம்"
+ },
+ {
+  "chapter_id": "c12-physics-ch1",
+  "subject_id": "c12-physics",
+  "title_en": "Electrostatics",
+  "title_ta": "நிலை மின்னியல்"
+ },
+ {
+  "chapter_id": "c12-physics-ch2",
+  "subject_id": "c12-physics",
+  "title_en": "Current Electricity",
+  "title_ta": "மின்னோட்டவியல்"
+ },
+ {
+  "chapter_id": "c12-physics-ch3",
+  "subject_id": "c12-physics",
+  "title_en": "Magnetism and Magnetic Effects of Electric Current",
+  "title_ta": "காந்தவியல் மற்றும் மின்னோட்டத்தின் காந்த விளைவுகள்"
+ },
+ {
+  "chapter_id": "c12-physics-ch4",
+  "subject_id": "c12-physics",
+  "title_en": "Electromagnetic Induction and Alternating Current",
+  "title_ta": "மின்காந்தத் தூண்டலும் மாறுதிசை மின்னோட்டமும்"
+ },
+ {
+  "chapter_id": "c12-physics-ch5",
+  "subject_id": "c12-physics",
+  "title_en": "Electromagnetic Waves",
+  "title_ta": "மின்காந்த அலைகள்"
+ },
+ {
+  "chapter_id": "c12-physics-ch6",
+  "subject_id": "c12-physics",
+  "title_en": "Optics - Ray and Wave Optics",
+  "title_ta": "ஒளியியல் - கதிர் மற்றும் அலை ஒளியியல்"
+ },
+ {
+  "chapter_id": "c12-physics-ch7",
+  "subject_id": "c12-physics",
+  "title_en": "Dual Nature of Radiation and Matter",
+  "title_ta": "கதிர்வீச்சு மற்றும் பருப்பொருளின் இருமைப் பண்பு"
+ },
+ {
+  "chapter_id": "c12-physics-ch8",
+  "subject_id": "c12-physics",
+  "title_en": "Atomic and Nuclear Physics",
+  "title_ta": "அணு மற்றும் அணுக்கரு இயற்பியல்"
+ },
+ {
+  "chapter_id": "c12-physics-ch9",
+  "subject_id": "c12-physics",
+  "title_en": "Semiconductor Electronics",
+  "title_ta": "குறைக்கடத்தி எலக்ட்ரானியல்"
+ },
+ {
+  "chapter_id": "c12-physics-ch10",
+  "subject_id": "c12-physics",
+  "title_en": "Communication Systems",
+  "title_ta": "தகவல் தொடர்பு அமைப்புகள்"
+ },
+ {
+  "chapter_id": "c12-physics-ch11",
+  "subject_id": "c12-physics",
+  "title_en": "Recent Developments in Physics",
+  "title_ta": "இயற்பியலின் அண்மைக்கால வளர்ச்சிகள்"
+ },
+ {
+  "chapter_id": "c12-tamil-ch1",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 1: Mozhi - Ilanthamizhe",
+  "title_ta": "இயல் 1: மொழி - இளந்தமிழே"
+ },
+ {
+  "chapter_id": "c12-tamil-ch2",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 2: Iyarkai & Soozhal - Nedunalvaadai",
+  "title_ta": "இயல் 2: இயற்கை & சூழல் - நெடுநல்வாடை"
+ },
+ {
+  "chapter_id": "c12-tamil-ch3",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 3: Panpaadu - Kambaramayanam",
+  "title_ta": "இயல் 3: பண்பாடு - கம்பராமாயணம்"
+ },
+ {
+  "chapter_id": "c12-tamil-ch4",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 4: Kalvi - Ithil Vetri Pera",
+  "title_ta": "இயல் 4: கல்வி - இதில் வெற்றி பெற"
+ },
+ {
+  "chapter_id": "c12-tamil-ch5",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 5: Naagarigam & Thozhilnutpam",
+  "title_ta": "இயல் 5: நாகரிகம் & தொழில்நுட்பம் - தெய்வமணிமாலை"
+ },
+ {
+  "chapter_id": "c12-tamil-ch6",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 6: Kalai & Azhagiyal - Silappathikaram",
+  "title_ta": "இயல் 6: கலை & அழகியல் - சிலப்பதிகாரம்"
+ },
+ {
+  "chapter_id": "c12-tamil-ch7",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 7: Naadu & Samoogam",
+  "title_ta": "இயல் 7: நாடு & சமூகம் - பாரதிதாசன்"
+ },
+ {
+  "chapter_id": "c12-tamil-ch8",
+  "subject_id": "c12-tamil",
+  "title_en": "Iyal 8: Aram & Thathuvam - Ratchaniya Yaathrigam",
+  "title_ta": "இயல் 8: அறம் & தத்துவம் - ரட்சணிய யாத்ரிகம்"
+ }
+]

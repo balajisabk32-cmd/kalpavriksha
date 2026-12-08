@@ -1,0 +1,86 @@
+{
+  "summary": "This chapter covers three vital organ systems in humans: the digestive system, the excretory system (skin and kidneys), and the male and female reproductive systems. You will learn how food is broken down and absorbed, how nephrons filter blood to form urine, and the roles of reproductive organs.",
+  "sections": [
+    {
+      "heading": "Human Digestive System and Enzymes",
+      "explanation": "The **alimentary canal** runs from the mouth to the anus ($9\\text{ m}$ long) and works with digestive glands (salivary glands, liver, pancreas) to break complex food into absorbable nutrients.\n\n- **Mouth:** Teeth chew food; salivary amylase breaks starch into maltose.\n- **Stomach:** Gastric juice contains $\\text{HCl}$ (kills germs, activates pepsin) and **pepsin** (digests proteins).\n- **Small intestine:** Longest part (duodenum, jejunum, ileum). Bile from the **liver** emulsifies fats; **pancreatic juice** (trypsin, amylase, lipase) and intestinal enzymes complete digestion; finger-like **villi** absorb nutrients into the blood.\n- **Large intestine:** Absorbs water and minerals and eliminates undigested waste.",
+      "analogy": {
+        "title": "A Kitchen Disassembly Line",
+        "story": "Just as whole vegetables are chopped, cooked with spices, and strained into smooth soup so your body can use them, the digestive tract chops food in the mouth, churns it with acid in the stomach, and absorbs nutrients through tiny villi in the small intestine."
+      }
+    },
+    {
+      "heading": "Human Excretory System: Skin and Kidneys",
+      "explanation": "**Excretion** removes metabolic wastes like urea, excess water, and salts. The skin excretes sweat (water, salts, small amounts of urea) via sweat glands.\n\nThe **kidneys** are two bean-shaped organs that filter blood and maintain water-salt balance. Urine flows from kidneys $\\to$ ureters $\\to$ urinary bladder $\\to$ urethra.",
+      "analogy": {
+        "title": "A Reverse-Osmosis Water Purifier",
+        "story": "Like a home water purifier that separates clean drinking water from dissolved impurities, your kidneys filter blood continuously and send unwanted wastes out as urine."
+      }
+    },
+    {
+      "heading": "Structure of Nephron and Urine Formation",
+      "explanation": "Each kidney contains about one million functional filtration units called **nephrons**. A nephron consists of a **Malpighian corpuscle** (Bowman's capsule + glomerulus capillary tuft) and a **renal tubule** (PCT, Loop of Henle, DCT, collecting duct).\n\nUrine formation happens in three steps:\n1. **Glomerular filtration:** Blood pressure filters water, glucose, salts, and urea into Bowman's capsule.\n2. **Tubular reabsorption:** Useful substances (glucose, amino acids, most water) are reabsorbed back into blood.\n3. **Tubular secretion:** Extra wastes (like $\\text{K}^+$, $\\text{H}^+$, creatinine) are secreted into the tubule to form urine.",
+      "analogy": {
+        "title": "Sorting Coins and Returning What You Need",
+        "story": "Imagine emptying your whole pencil box onto a desk (filtration), putting your good pens and eraser back in (reabsorption), and tossing only broken pencil shavings into the bin (secretion and excretion)."
+      }
+    },
+    {
+      "heading": "Human Reproductive System",
+      "explanation": "Reproduction produces new individuals to continue the species.\n- **Male reproductive system:** A pair of **testes** (inside the scrotum) produce sperm and testosterone; sperm travel through the epididymis, vas deferens, and urethra, nourished by seminal vesicles and prostate gland.\n- **Female reproductive system:** A pair of **ovaries** produce ova (eggs) and hormones (oestrogen, progesterone); **fallopian tubes** (oviducts) carry the egg and are the site of fertilisation; the **uterus** nurtures the developing embryo; and the vagina serves as the birth canal.",
+      "analogy": {
+        "title": "Specialised Roles for Creating New Life",
+        "story": "Both male and female systems have dedicated organs to produce gametes (sperm and ovum), transport them safely, and—in the uterus—protect and nourish the growing baby."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Salivary amylase in the mouth starts starch digestion; pepsin and $\\text{HCl}$ act in the stomach.",
+    "Bile from the liver emulsifies fats; most digestion and absorption occur in the small intestine via villi.",
+    "Excretion removes metabolic wastes; kidneys, skin, and lungs help in excretion.",
+    "The nephron is the structural and functional unit of the kidney.",
+    "Urine formation involves glomerular filtration, tubular reabsorption, and tubular secretion.",
+    "Testes produce sperm and testosterone; ovaries produce ova, oestrogen, and progesterone.",
+    "Fertilisation normally occurs in the fallopian tube, and the embryo develops in the uterus."
+  ],
+  "checkYourself": [
+    {
+      "question": "What is the role of hydrochloric acid ($\\text{HCl}$) and pepsin in the stomach?",
+      "answer": "$\\text{HCl}$ kills bacteria in food and creates an acidic medium so the enzyme pepsin can digest proteins."
+    },
+    {
+      "question": "Name the structural and functional unit of the kidney and list the three steps of urine formation.",
+      "answer": "The nephron; the three steps are glomerular filtration, tubular reabsorption, and tubular secretion."
+    },
+    {
+      "question": "Where does absorption of digested food mainly take place, and what structures increase its surface area?",
+      "answer": "In the small intestine, where finger-like projections called villi greatly increase the absorptive surface area."
+    },
+    {
+      "question": "Name the male and female gametes and the organs that produce them.",
+      "answer": "Sperm (produced by testes) and ovum/egg (produced by ovaries)."
+    }
+  ],
+  "words": [
+    {
+      "term": "Villi",
+      "meaning": "Tiny finger-like projections on the inner wall of the small intestine that absorb nutrients."
+    },
+    {
+      "term": "Emulsification",
+      "meaning": "Breaking large fat globules into tiny droplets by bile for easier digestion."
+    },
+    {
+      "term": "Nephron",
+      "meaning": "The microscopic structural and functional filtration unit of the kidney."
+    },
+    {
+      "term": "Glomerular filtration",
+      "meaning": "The first step of urine formation where blood plasma is filtered in Bowman's capsule."
+    },
+    {
+      "term": "Fertilisation",
+      "meaning": "The fusion of a male sperm cell with a female ovum to form a zygote."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "summary": "This chapter explains symmetry through three geometric transformations: translation, reflection, and rotation (plus glide reflection). You will also learn how to construct circles and concentric circles using a compass and calculate the width of a circular ring.",
+  "sections": [
+    {
+      "heading": "Translation",
+      "explanation": "A translation is a transformation that moves (slides) every point of a figure by the same distance in the same direction without turning or flipping it.\n\nThe shape, size, and orientation of the figure remain unchanged. We can describe a translation using arrows or grid steps (for example, $3\\text{ units right}$ and $2\\text{ units up}$).",
+      "analogy": {
+        "title": "Sliding a Carrom Striker Straight",
+        "story": "When you push a carrom coin straight across the board without spinning it, every corner of the sticker on it moves the exact same distance in the same direction—that is a translation."
+      },
+      "example": "Moving a triangle $4$ units to the right and $1$ unit down on a square grid produces a congruent triangle in a new position."
+    },
+    {
+      "heading": "Reflection",
+      "explanation": "A reflection is a transformation that flips a figure across a line called the line of reflection (mirror line). The reflected image is congruent to the original, faces the opposite direction, and every point and its image are at the same perpendicular distance from the line of reflection.\n\nIn other words, the line of reflection is the perpendicular bisector of the segment joining any point and its reflected image.",
+      "analogy": {
+        "title": "Looking in a Mirror or Calm Temple Tank",
+        "story": "When you stand in front of a mirror or look at a temple gopuram reflected in a calm pond, the image has the exact same size but is flipped across the mirror line."
+      },
+      "example": "The reflection of the letter 'b' across a vertical mirror line looks like 'd'."
+    },
+    {
+      "heading": "Rotation and Glide Reflection",
+      "explanation": "A rotation is a transformation that turns every point of a figure through a specified angle and direction (clockwise or anticlockwise) about a fixed point called the centre of rotation.\n\n- A rotation of $90^\\circ$ is a quarter turn.\n- A rotation of $180^\\circ$ is a half turn.\n- A rotation of $360^\\circ$ is a full turn.\n\nA glide reflection is a combination of two transformations: a reflection across a line followed by a translation parallel to that line.",
+      "analogy": {
+        "title": "Ceiling Fan Blades and Footprints",
+        "story": "The blades of a ceiling fan turn around the central hub (rotation), while your left and right footprints along a wet beach sand trail show a flip plus a forward step (glide reflection)."
+      },
+      "example": "Rotating a point $(2, 0)$ by $90^\\circ$ anticlockwise about the origin $(0,0)$ moves it to $(0, 2)$."
+    },
+    {
+      "heading": "Construction of Circles and Concentric Circles",
+      "explanation": "A circle is the set of all points in a plane at a fixed distance (radius $r$) from a fixed point (centre $O$). To construct a circle of radius $r$, mark centre $O$, open the compass to length $r$ using a ruler, and draw a full turn.\n\nCircles drawn in a plane with a common centre and different radii ($r_1 < r_2$) are called concentric circles. The shaded region between two concentric circles is a circular ring (annulus), and its width is $r_2 - r_1$.",
+      "analogy": {
+        "title": "Ripples in a Pond and Target Rings",
+        "story": "Drop a pebble into calm water and watch the circular ripples spread outward from the exact same centre—those are concentric circles!"
+      },
+      "example": "If two concentric circles have radii $4\\text{ cm}$ and $6\\text{ cm}$, the width of the circular ring between them is $6\\text{ cm} - 4\\text{ cm} = 2\\text{ cm}$."
+    }
+  ],
+  "keyPoints": [
+    "Translation slides a figure without turning or flipping it.",
+    "Reflection flips a figure across a line of reflection; every point and its image are equidistant from the line.",
+    "Rotation turns a figure around a centre of rotation by a given angle ($90^\\circ$ quarter turn, $180^\\circ$ half turn, $360^\\circ$ full turn).",
+    "Glide reflection combines a reflection and a translation along the mirror line.",
+    "Concentric circles share the same centre but have different radii.",
+    "The width of the circular ring between concentric circles of radii $R$ and $r$ ($R > r$) is $R - r$."
+  ],
+  "checkYourself": [
+    {
+      "question": "Which transformation slides a shape without rotating or flipping it?",
+      "answer": "Translation."
+    },
+    {
+      "question": "What fraction of a full turn is a rotation of $180^\\circ$?",
+      "answer": "A half turn ($\\frac{1}{2}$ of a full $360^\\circ$ turn)."
+    },
+    {
+      "question": "What are concentric circles?",
+      "answer": "Circles drawn in the same plane with a common centre and different radii."
+    },
+    {
+      "question": "Two concentric circles have radii $3.5\\text{ cm}$ and $6.2\\text{ cm}$. Find the width of the circular ring.",
+      "answer": "$6.2\\text{ cm} - 3.5\\text{ cm} = 2.7\\text{ cm}$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Translation",
+      "meaning": "A transformation that moves every point of a figure the same distance in the same direction."
+    },
+    {
+      "term": "Reflection",
+      "meaning": "A transformation that flips a figure across a line of reflection."
+    },
+    {
+      "term": "Rotation",
+      "meaning": "A transformation that turns a figure around a fixed centre through a given angle."
+    },
+    {
+      "term": "Glide reflection",
+      "meaning": "A reflection across a line combined with a translation parallel to that line."
+    },
+    {
+      "term": "Concentric circles",
+      "meaning": "Circles in a plane that share the same centre but have different radii."
+    }
+  ]
+}

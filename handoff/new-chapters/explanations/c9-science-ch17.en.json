@@ -1,0 +1,85 @@
+{
+  "summary": "This chapter explores how chemistry is applied in everyday life and modern technology: nanochemistry, pharmaceutical chemistry (drugs), electrochemistry, radiochemistry, dye chemistry, agricultural and food chemistry, and forensic chemistry.",
+  "sections": [
+    {
+      "heading": "Nanochemistry",
+      "explanation": "Nanochemistry deals with designing and studying materials at the **nanoscale** ($1\\text{ nm} = 10^{-9}\\text{ m}$). Because nanoparticles have a huge surface-area-to-volume ratio, they show special optical, magnetic, and catalytic properties.\n\nNanomaterials are used in targeted drug delivery, stain-resistant fabrics, scratch-proof coatings, and faster electronics, though potential health and environmental toxicity remain drawbacks.",
+      "analogy": {
+        "title": "Crushing a Sugar Cube into Fine Powder",
+        "story": "One solid sugar cube dissolves slowly in tea, but crushing it into tiny powder exposes far more surface area so it dissolves instantly—nanoparticles work on that same surface-area boost at a billionth of a metre!"
+      }
+    },
+    {
+      "heading": "Pharmaceutical Chemistry (Drugs)",
+      "explanation": "Drugs are chemical substances used to diagnose, prevent, or cure diseases. Key classes include:\n- **Anaesthetics:** Cause loss of sensation (local like procaine, general like ether).\n- **Analgesics:** Relieve pain without causing loss of consciousness (e.g., aspirin, paracetamol).\n- **Antipyretics:** Reduce fever.\n- **Antiseptics & Disinfectants:** Kill microbes; antiseptics are safe for living skin (e.g., $0.2\\%$ phenol, dettol, iodine), whereas disinfectants ($1\\%$ phenol) are used on non-living floors.\n- **Antibiotics:** Kill or inhibit bacteria (e.g., penicillin, amoxicillin).\n- **Antacids:** Neutralise excess stomach acid.",
+      "analogy": {
+        "title": "Different Tools in a First-Aid Box",
+        "story": "Just as a first-aid kit has antiseptic lotion for cuts, paracetamol for fever, and bandages for wounds, pharmaceutical chemistry designs each drug for a specific job in the body."
+      }
+    },
+    {
+      "heading": "Electrochemistry and Radiochemistry",
+      "explanation": "**Electrochemistry** studies the conversion between chemical energy and electrical energy. In an **electrochemical cell** (like a Daniel cell or battery), spontaneous redox reactions at the **anode** (oxidation) and **cathode** (reduction) produce electric current; in an **electrolytic cell**, electricity drives chemical reactions like electroplating.\n\n**Radiochemistry** studies radioactive isotopes and their applications: Cobalt-60 in cancer radiotherapy, Iodine-131 for thyroid disorders, Carbon-14 for archaeological dating, and Uranium-235 in nuclear power.",
+      "analogy": {
+        "title": "Torch Battery vs. Charging a Phone",
+        "story": "When your torch runs, stored chemical energy turns into electricity (galvanic cell). When you plug in your phone to charge, electricity drives a chemical reaction backward (electrolytic cell)."
+      }
+    },
+    {
+      "heading": "Dye, Agricultural, Food, and Forensic Chemistry",
+      "explanation": "- **Dye chemistry:** Dyes are coloured organic compounds that bind firmly to fibres (natural dyes like indigo, synthetic dyes like azo dyes) and resist fading in light and washing.\n- **Agricultural chemistry:** Develops fertilizers (supplying N, P, K), pesticides, and fungicides to boost crop yield.\n- **Food chemistry:** Uses safe preservatives, antioxidants, and flavourings to keep food fresh and nutritious.\n- **Forensic chemistry:** Analyses fingerprints, blood stains, alcohol levels, and fibres at crime scenes using chemical tests and chromatography.",
+      "analogy": {
+        "title": "Turmeric Stain vs. True Fabric Dye",
+        "story": "A sambar stain washes out with soap eventually, but a true dye chemically locks onto cotton fibres in Kanchipuram sarees so the colour stays bright through years of washing."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Nanochemistry studies materials at $1$–$100\\text{ nm}$ ($1\\text{ nm} = 10^{-9}\\text{ m}$).",
+    "Analgesics relieve pain, antipyretics reduce fever, and antibiotics fight bacterial infections.",
+    "$0.2\\%$ phenol acts as an antiseptic on skin, while $1\\%$ phenol acts as a disinfectant.",
+    "Electrochemical cells convert chemical energy into electrical energy via redox reactions.",
+    "Radioisotopes like $\\text{Co-60}$ (cancer therapy), $\\text{I-131}$ (thyroid), and $\\text{C-14}$ (carbon dating) are key tools in radiochemistry.",
+    "Forensic chemistry applies chemical analysis to investigate crime-scene evidence."
+  ],
+  "checkYourself": [
+    {
+      "question": "What is the size of a nanometre in metres?",
+      "answer": "$1\\text{ nm} = 10^{-9}\\text{ m}$ (one billionth of a metre)."
+    },
+    {
+      "question": "Differentiate an antiseptic and a disinfectant using phenol as an example.",
+      "answer": "An antiseptic is applied safely to living tissue ($0.2\\%$ phenol), whereas a disinfectant is applied to non-living surfaces ($1\\%$ phenol)."
+    },
+    {
+      "question": "Name two radioisotopes and their medical or scientific uses.",
+      "answer": "Cobalt-60 is used in cancer treatment; Carbon-14 is used for radiocarbon dating of fossils."
+    },
+    {
+      "question": "Which three primary nutrients do chemical fertilizers supply to crops?",
+      "answer": "Nitrogen ($\\text{N}$), Phosphorus ($\\text{P}$), and Potassium ($\\text{K}$)."
+    }
+  ],
+  "words": [
+    {
+      "term": "Nanochemistry",
+      "meaning": "The branch of chemistry dealing with materials at the nanoscale ($1$–$100\\text{ nm}$)."
+    },
+    {
+      "term": "Analgesic",
+      "meaning": "A drug that relieves pain without causing loss of consciousness."
+    },
+    {
+      "term": "Antiseptic",
+      "meaning": "A chemical applied to living skin or wounds to prevent infection."
+    },
+    {
+      "term": "Electrochemical cell",
+      "meaning": "A device that converts chemical energy into electrical energy using redox reactions."
+    },
+    {
+      "term": "Forensic chemistry",
+      "meaning": "The application of chemical analysis to examine evidence in legal and crime investigations."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "summary": "This chapter traces the discovery of subatomic particles—protons, neutrons, and electrons—and explains Rutherford's and Bohr's atomic models. You will learn how to write electronic configurations, find valency, distinguish isotopes, isobars, and isotones, and understand the laws of chemical combination and quantum numbers.",
+  "sections": [
+    {
+      "heading": "Rutherford's and Bohr's Atomic Models",
+      "explanation": "Rutherford's gold-foil alpha-particle scattering experiment showed that most of an atom is empty space and that positive charge and mass are concentrated in a tiny central **nucleus**. However, his model could not explain why orbiting electrons do not spiral into the nucleus.\n\nNiels Bohr proposed that electrons revolve only in fixed discrete circular orbits called **shells** ($K, L, M, N$, corresponding to $n = 1, 2, 3, 4$) without radiating energy. Each shell holds at most $2n^2$ electrons ($2, 8, 18, 32$).",
+      "analogy": {
+        "title": "Steps on a Staircase vs. A Smooth Ramp",
+        "story": "An electron in Bohr's atom is like a person standing on a staircase—you can stand on step 1 or step 2, not in mid-air between them. Jumping down a step releases a fixed packet of energy."
+      }
+    },
+    {
+      "heading": "Discovery of Neutrons and Subatomic Particles",
+      "explanation": "In 1932, James Chadwick discovered uncharged particles in the nucleus called **neutrons** ($_{0}n^{1}$). Thus an atom has three fundamental particles:\n- **Proton ($p^+$):** charge $+1$, mass $\\approx 1.67 \\times 10^{-24}\\text{ g}$, inside the nucleus.\n- **Neutron ($n^0$):** charge $0$, mass $\\approx 1.67 \\times 10^{-24}\\text{ g}$, inside the nucleus.\n- **Electron ($e^-$):** charge $-1$, negligible mass ($9.1 \\times 10^{-28}\\text{ g}$), orbiting outside.\n\nProtons and neutrons together are called **nucleons**.",
+      "analogy": {
+        "title": "Seed Inside a Large Watermelon",
+        "story": "If an atom were the size of a cricket stadium, the nucleus containing all the heavy protons and neutrons would be like a tiny marble at the centre, while light electrons move around the stands."
+      }
+    },
+    {
+      "heading": "Atomic Number, Mass Number, Electronic Configuration, and Valency",
+      "explanation": "**Atomic number ($Z$)** is the number of protons (which equals the number of electrons in a neutral atom). **Mass number ($A$)** is the total number of protons and neutrons ($A = Z + N$).\n\nElectrons fill shells in order ($2, 8, 8, \\dots$). The electrons in the outermost shell are **valence electrons**, and **valency** is the combining capacity of an atom (number of electrons lost, gained, or shared to reach a stable octet).",
+      "analogy": {
+        "title": "Seats in a School Bus",
+        "story": "Just as students fill the front rows of a bus before sitting in the back, electrons fill the inner $K$ shell ($2$) and $L$ shell ($8$) before entering the $M$ shell. The outermost partially filled row decides how the atom bonds."
+      },
+      "example": "Potassium ($Z = 19$) has electronic configuration $2, 8, 8, 1$. It has $1$ valence electron and a valency of $1$. For $_{17}^{35}\\text{Cl}$, protons $= 17$, electrons $= 17$, neutrons $= 35 - 17 = 18$."
+    },
+    {
+      "heading": "Isotopes, Isobars, and Isotones",
+      "explanation": "- **Isotopes:** Atoms of the same element with the same atomic number ($Z$) but different mass numbers ($A$) due to different neutron counts (e.g., $_{17}^{35}\\text{Cl}$ and $_{17}^{37}\\text{Cl}$). They have identical chemical properties.\n- **Isobars:** Atoms of different elements with the same mass number ($A$) but different atomic numbers ($Z$) (e.g., $_{18}^{40}\\text{Ar}$ and $_{20}^{40}\\text{Ca}$).\n- **Isotones:** Atoms of different elements with the same number of neutrons ($N = A - Z$) (e.g., $_{5}^{11}\\text{B}$ and $_{6}^{12}\\text{C}$, each having $6$ neutrons).",
+      "analogy": {
+        "title": "Identical Twins with Different Backpacks",
+        "story": "Isotopes are like twin brothers with the same face and name (same atomic number, same chemistry) carrying slightly different weights in their school bags (different neutron counts)."
+      }
+    },
+    {
+      "heading": "Laws of Chemical Combination and Quantum Numbers",
+      "explanation": "Chemical combinations obey **Law of Multiple Proportions** (Dalton), **Law of Reciprocal Proportions** (Richter), and **Gay-Lussac's Law of Combining Volumes** (gases react in simple whole-number volume ratios).\n\nModern atomic theory uses four **quantum numbers** ($n, l, m, s$) to specify an electron's energy, subshell shape ($s, p, d, f$), spatial orientation, and spin.",
+      "analogy": {
+        "title": "Full Seat Address in a Theatre",
+        "story": "Four quantum numbers act like a movie ticket address: floor ($n$), section ($l$), row ($m$), and left/right seat ($s$)—no two electrons in an atom can share the exact same four numbers."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Rutherford's alpha-particle scattering experiment discovered the atomic nucleus.",
+    "Bohr proposed fixed energy shells ($K, L, M, N$) holding up to $2n^2$ electrons.",
+    "J. Chadwick discovered neutrons; protons and neutrons together are called nucleons.",
+    "Atomic number $Z$ = number of protons; Mass number $A$ = protons + neutrons.",
+    "Valency is the combining capacity of an atom determined by its valence electrons.",
+    "Isotopes have the same $Z$ but different $A$; Isobars have the same $A$ but different $Z$; Isotones have the same number of neutrons."
+  ],
+  "checkYourself": [
+    {
+      "question": "What does the term 'nucleons' refer to?",
+      "answer": "Protons and neutrons present inside the atomic nucleus."
+    },
+    {
+      "question": "Find the number of protons, electrons, and neutrons in $_{35}^{80}\\text{Br}$.",
+      "answer": "Protons $= 35$, electrons $= 35$, and neutrons $= 80 - 35 = 45$."
+    },
+    {
+      "question": "Write the electronic configuration of Potassium ($Z = 19$) and Chlorine ($Z = 17$).",
+      "answer": "Potassium: $2, 8, 8, 1$; Chlorine: $2, 8, 7$."
+    },
+    {
+      "question": "Why do $_{17}^{35}\\text{Cl}$ and $_{17}^{37}\\text{Cl}$ have the same chemical properties?",
+      "answer": "Because they have the same atomic number ($17$) and therefore the same electronic configuration ($2, 8, 7$) and valence electrons."
+    }
+  ],
+  "words": [
+    {
+      "term": "Nucleons",
+      "meaning": "Protons and neutrons located inside the nucleus of an atom."
+    },
+    {
+      "term": "Atomic number ($Z$)",
+      "meaning": "The number of protons in the nucleus of an atom."
+    },
+    {
+      "term": "Mass number ($A$)",
+      "meaning": "The total number of protons and neutrons in an atom's nucleus."
+    },
+    {
+      "term": "Valency",
+      "meaning": "The combining capacity of an atom."
+    },
+    {
+      "term": "Isotopes",
+      "meaning": "Atoms of the same element having the same atomic number but different mass numbers."
+    },
+    {
+      "term": "Isobars",
+      "meaning": "Atoms of different elements having the same mass number but different atomic numbers."
+    },
+    {
+      "term": "Isotones",
+      "meaning": "Atoms of different elements having the same number of neutrons."
+    }
+  ]
+}

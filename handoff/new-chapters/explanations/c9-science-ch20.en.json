@@ -1,0 +1,85 @@
+{
+  "summary": "This chapter explains the six classes of nutrients—carbohydrates, proteins, fats, vitamins, minerals, and water—and why a balanced diet is essential for health. You will also learn about deficiency diseases (such as Kwashiorkor, Marasmus, scurvy, and goitre), food preservation, food adulteration, and food quality control agencies.",
+  "sections": [
+    {
+      "heading": "Classes of Nutrients and Balanced Diet",
+      "explanation": "Food supplies **nutrients** for energy, growth, and protection against disease:\n- **Carbohydrates:** Primary energy source (rice, wheat, millets, sugar).\n- **Proteins:** Body-building nutrients made of amino acids (pulses, milk, eggs, fish).\n- **Fats:** Concentrated energy store and thermal insulation (ghee, oils, nuts).\n- **Vitamins:** Protective micronutrients—fat-soluble ($\\text{A, D, E, K}$) and water-soluble ($\\text{B-complex, C}$).\n- **Minerals:** Calcium and phosphorus (bones/teeth), iron (haemoglobin), iodine (thyroid), sodium/potassium.\n- **Water:** Essential for digestion, transport, and temperature control.\n\nA **balanced diet** contains all nutrients in the right proportions for a person's age and activity.",
+      "analogy": {
+        "title": "A Complete South Indian Meal Plate",
+        "story": "A balanced meal—rice or millet for carbohydrates, sambar/dal for proteins, a drop of ghee for fats, keerai and vegetables for vitamins and minerals, and buttermilk/water—gives your body every building block it needs."
+      }
+    },
+    {
+      "heading": "Deficiency Diseases and Protein Energy Malnutrition (PEM)",
+      "explanation": "Lack of specific nutrients causes **deficiency diseases**:\n- **Protein Energy Malnutrition (PEM):** *Kwashiorkor* (protein deficiency in children aged 1–5 causing swollen belly and limbs) and *Marasmus* (severe protein + calorie deficiency causing extreme wasting).\n- **Vitamin deficiencies:** Vitamin A $\\to$ night blindness; Vitamin $\\text{B}_1$ $\\to$ beriberi; Vitamin C $\\to$ scurvy; Vitamin D $\\to$ rickets; Vitamin K $\\to$ delayed blood clotting.\n- **Mineral deficiencies:** Iron $\\to$ anaemia; Iodine $\\to$ goitre; Calcium $\\to$ weak bones.",
+      "analogy": {
+        "title": "Missing a Key Brick in a House",
+        "story": "Even if you have plenty of sand and cement, missing iron rods weakens the whole building. Similarly, missing even one vitamin or mineral—like iron or iodine—leads to clear deficiency symptoms."
+      }
+    },
+    {
+      "heading": "Food Hygiene and Food Preservation",
+      "explanation": "**Food hygiene** prevents food spoilage by microorganisms and enzymes. **Food preservation** extends shelf life while retaining nutrition:\n- **Drying (dehydration):** Removing moisture (grains, fish, papads).\n- **Smoking & Salting:** Used for fish and pickles.\n- **Refrigeration & Freezing:** Slows microbial growth.\n- **Pasteurisation:** Heating milk to $63^\\circ\\text{C}$ for $30\\text{ min}$ (or $72^\\circ\\text{C}$ for $15\\text{ s}$) and cooling quickly to kill pathogens.\n- **Canning & Chemical preservatives:** Sodium benzoate, potassium metabisulphite, vinegar.",
+      "analogy": {
+        "title": "Sun-Drying Vadagam and Pickling Mangoes",
+        "story": "In Tamil Nadu homes, sun-drying vadagam removes water so microbes cannot grow, and adding salt and oil to mango pickle preserves it safely for months."
+      }
+    },
+    {
+      "heading": "Food Adulteration and Food Quality Control",
+      "explanation": "**Food adulteration** is adding inferior or harmful substances (adulterants) to food to increase profit—such as mixing water or starch in milk, papaya seeds in black pepper, brick powder in chilli powder, or metanil yellow in turmeric.\n\nTo protect consumers, quality agencies enforce standards: **FSSAI** (Food Safety and Standards Authority of India), **ISI** (industrial/processed products), **AGMARK** (agricultural products like honey, oils, spices), and **FPO** (Fruit Products Order for jams, juices, pickles).",
+      "analogy": {
+        "title": "Checking the Hallmark Before Buying",
+        "story": "Just as people check for a gold hallmark before buying jewellery, checking the FSSAI, AGMARK, or FPO mark on food packets ensures the food is pure and safe."
+      }
+    }
+  ],
+  "keyPoints": [
+    "The six classes of nutrients are carbohydrates, proteins, fats, vitamins, minerals, and water.",
+    "Fat-soluble vitamins are A, D, E, and K; water-soluble vitamins are B-complex and C.",
+    "Kwashiorkor and Marasmus are caused by Protein Energy Malnutrition (PEM).",
+    "Vitamin C deficiency causes scurvy; Vitamin D deficiency causes rickets; iodine deficiency causes goitre.",
+    "Pasteurisation kills harmful microbes in milk by controlled heating followed by rapid cooling.",
+    "FSSAI, AGMARK, FPO, and ISI certify food safety and quality in India."
+  ],
+  "checkYourself": [
+    {
+      "question": "Name the fat-soluble and water-soluble vitamins.",
+      "answer": "Fat-soluble: Vitamins A, D, E, and K. Water-soluble: Vitamin B-complex and Vitamin C."
+    },
+    {
+      "question": "Which deficiency causes (a) Goitre, (b) Scurvy, and (c) Rickets?",
+      "answer": "(a) Iodine deficiency, (b) Vitamin C deficiency, (c) Vitamin D deficiency."
+    },
+    {
+      "question": "What is food adulteration? Give one example.",
+      "answer": "Adding inferior or harmful substances to food; for example, mixing papaya seeds with black pepper or brick powder with chilli powder."
+    },
+    {
+      "question": "Expand FSSAI and state its role.",
+      "answer": "Food Safety and Standards Authority of India; it regulates and ensures the safety and quality of food products."
+    }
+  ],
+  "words": [
+    {
+      "term": "Balanced diet",
+      "meaning": "A diet containing all essential nutrients in the right proportions for good health."
+    },
+    {
+      "term": "Kwashiorkor",
+      "meaning": "A protein deficiency disease in young children marked by oedema (swelling) and stunted growth."
+    },
+    {
+      "term": "Pasteurisation",
+      "meaning": "Heating milk to a specific temperature and cooling it rapidly to kill harmful microbes."
+    },
+    {
+      "term": "Food adulteration",
+      "meaning": "The practice of adding inferior or harmful substances to food items."
+    },
+    {
+      "term": "AGMARK",
+      "meaning": "A certification mark assuring the quality of agricultural food products in India."
+    }
+  ]
+}

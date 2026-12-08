@@ -1,0 +1,92 @@
+{
+  "summary": "This chapter explores the origin of the universe (Big Bang), galaxies like the Milky Way, constellations, and our Solar System. You will also learn how satellites stay in orbit (orbital velocity and time period), Kepler's three laws of planetary motion, and the International Space Station (ISS).",
+  "sections": [
+    {
+      "heading": "Building Blocks of the Universe: Big Bang, Galaxies, and Stars",
+      "explanation": "The universe contains everything in space—galaxies, stars, planets, and matter. Scientists estimate it began about $13.7\\text{ billion years ago}$ with a massive explosion called the **Big Bang**.\n\nA **galaxy** is a huge collection of billions of stars, nebulae, and gas held together by gravity (classified as spiral, elliptical, or irregular). Our Solar System lies in the **Milky Way** galaxy; our nearest large spiral neighbour is Andromeda ($2.5\\text{ million light-years}$ away). A **constellation** is a group of stars forming a recognizable pattern in the night sky.",
+      "analogy": {
+        "title": "Your Cosmic Address",
+        "story": "Just as your postal address goes from street $\\to$ town $\\to$ Tamil Nadu $\\to$ India, your cosmic address goes from Earth $\\to$ Solar System $\\to$ Milky Way Galaxy $\\to$ Universe!"
+      }
+    },
+    {
+      "heading": "The Solar System and Its Members",
+      "explanation": "The Solar System consists of the Sun and all celestial bodies revolving around it: eight planets, dwarf planets (like Ceres and Pluto), moons, asteroids, comets, and meteoroids.\n\n- **Inner (terrestrial) planets:** Mercury, Venus, Earth, Mars.\n- **Outer (gas/ice giant) planets:** Jupiter, Saturn, Uranus, Neptune.\nEarth supports life because of its right distance from the Sun, liquid water, suitable atmosphere, and protective ozone layer. **Asteroids** are rocky leftovers orbiting mainly between Mars and Jupiter, while **comets** are icy bodies with glowing tails when near the Sun.",
+      "analogy": {
+        "title": "A Giant Merry-Go-Round Around the Sun",
+        "story": "Like children sitting on horses at different distances from the centre of a merry-go-round, planets orbit the Sun at different speeds and distances—closer ones finish a lap faster!"
+      }
+    },
+    {
+      "heading": "Orbital Velocity and Time Period of a Satellite",
+      "explanation": "A **satellite** is any body orbiting a planet. For a satellite at height $h$ above Earth's surface (Earth mass $M$, radius $R$), gravitational pull provides the centripetal force needed to stay in circular orbit:\n$$v = \\sqrt{\\frac{GM}{R + h}}$$\n\nThe **time period** ($T$) for one complete revolution is:\n$$T = \\frac{2\\pi (R + h)}{v}$$",
+      "analogy": {
+        "title": "Whirling a Stone on a String",
+        "story": "If you whirl a stone tied to a string, the string's pull keeps it going in a circle instead of flying straight off. For a satellite, Earth's gravity is that invisible string, and orbital speed keeps it from falling down."
+      },
+      "example": "A satellite orbiting at a higher altitude $h$ has a slightly smaller orbital speed $v$ and a longer time period $T$."
+    },
+    {
+      "heading": "Kepler's Laws and the International Space Station (ISS)",
+      "explanation": "Johannes Kepler discovered three laws of planetary motion:\n1. **Law of Orbits:** Every planet revolves around the Sun in an elliptical orbit with the Sun at one focus.\n2. **Law of Areas:** The line joining the planet and the Sun sweeps out equal areas in equal intervals of time.\n3. **Law of Periods:** The square of a planet's orbital period is directly proportional to the cube of its mean distance from the Sun ($T^2 \\propto r^3$).\n\nThe **International Space Station (ISS)** is a large, crewed spacecraft orbiting Earth that serves as an international microgravity laboratory for space research, supporting international cooperation.",
+      "analogy": {
+        "title": "Speeding Up Near the Bottom of a Swing",
+        "story": "Kepler's Second Law means a planet moves faster when closer to the Sun and slower when farther away—just like a playground swing moves fastest at the lowest point!"
+      }
+    }
+  ],
+  "keyPoints": [
+    "The universe began about 13.7 billion years ago with the Big Bang.",
+    "Our Solar System is located in the Milky Way galaxy (spiral galaxy).",
+    "Asteroids orbit mainly between Mars and Jupiter; comets are made of ice and dust.",
+    "Orbital velocity of a satellite is $v = \\sqrt{\\frac{GM}{R+h}}$ and time period is $T = \\frac{2\\pi(R+h)}{v}$.",
+    "Kepler's First Law: Planetary orbits are ellipses with the Sun at one focus.",
+    "Kepler's Second Law: Equal areas are swept in equal times.",
+    "Kepler's Third Law: $T^2 \\propto r^3$.",
+    "The International Space Station (ISS) is an orbiting scientific laboratory and observatory."
+  ],
+  "checkYourself": [
+    {
+      "question": "Who proposed the heliocentric model of the universe?",
+      "answer": "Nicolaus Copernicus."
+    },
+    {
+      "question": "Name our galaxy and its nearest large spiral neighbour.",
+      "answer": "Our galaxy is the Milky Way, and its nearest large spiral neighbour is the Andromeda galaxy."
+    },
+    {
+      "question": "State Kepler's Third Law (Law of Periods).",
+      "answer": "The square of the period of revolution of a planet around the Sun is directly proportional to the cube of its mean distance from the Sun ($T^2 \\propto r^3$)."
+    },
+    {
+      "question": "What is the main purpose of the International Space Station (ISS)?",
+      "answer": "To serve as an international scientific laboratory and observatory in space for conducting microgravity experiments."
+    }
+  ],
+  "words": [
+    {
+      "term": "Galaxy",
+      "meaning": "A vast system of billions of stars, nebulae, gas, and dust bound by gravity."
+    },
+    {
+      "term": "Constellation",
+      "meaning": "A group of stars forming an imaginary pattern in the night sky."
+    },
+    {
+      "term": "Asteroid",
+      "meaning": "A small rocky object orbiting the Sun, mostly between Mars and Jupiter."
+    },
+    {
+      "term": "Comet",
+      "meaning": "An icy body mixed with dust that orbits the Sun and develops a glowing tail near it."
+    },
+    {
+      "term": "Orbital velocity",
+      "meaning": "The horizontal velocity needed for a satellite to stay in a stable circular orbit."
+    },
+    {
+      "term": "Space station",
+      "meaning": "A large crewed spacecraft orbiting Earth used as a base for research."
+    }
+  ]
+}

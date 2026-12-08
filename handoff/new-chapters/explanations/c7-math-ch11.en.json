@@ -1,0 +1,103 @@
+{
+  "summary": "This chapter explores pairs of angles formed when lines intersect—adjacent angles, linear pairs, and vertically opposite angles—and the special angle relationships formed when a transversal cuts parallel lines. You will also learn compass-and-straightedge constructions for perpendicular bisectors, angle bisectors, and special angles.",
+  "sections": [
+    {
+      "heading": "Adjacent Angles and Linear Pair",
+      "explanation": "Two angles are called adjacent angles if they share a common vertex, share one common arm, and have no common interior points. When two adjacent angles lie on a straight line, their non-common arms form opposite rays, and they are called a linear pair.\n\nThe sum of the angles in a linear pair is always $180^\\circ$ (supplementary). Conversely, if two adjacent angles add up to $180^\\circ$, their outer arms form a straight line.",
+      "analogy": {
+        "title": "Opening a Folding Hand Fan",
+        "story": "When you open a folding fan flat on a table, the straight edge at the bottom is $180^\\circ$. If one stick divides the fan into two parts, those two angles sit side by side sharing that stick (a linear pair) and always add up to $180^\\circ$."
+      },
+      "example": "Two angles in a linear pair are in the ratio $3:2$. Let the angles be $3x$ and $2x$. Then $3x + 2x = 180^\\circ \\Rightarrow 5x = 180^\\circ \\Rightarrow x = 36^\\circ$. So the angles are $108^\\circ$ and $72^\\circ$."
+    },
+    {
+      "heading": "Vertically Opposite Angles",
+      "explanation": "When two straight lines $l$ and $m$ intersect at a point, they form two pairs of opposite angles called vertically opposite angles. Vertically opposite angles are always equal in measure.\n\nAlso, the sum of all angles around a point is $360^\\circ$.",
+      "analogy": {
+        "title": "Open Scissors",
+        "story": "Look at a pair of open scissors: the blades cross at the screw. As you open the handles wider, the gap between the blades on the opposite side opens by the exact same angle."
+      },
+      "example": "If two intersecting lines form an angle of $65^\\circ$, the vertically opposite angle is also $65^\\circ$, and each adjacent angle is $180^\\circ - 65^\\circ = 115^\\circ$."
+    },
+    {
+      "heading": "Transversal and Angles with Parallel Lines",
+      "explanation": "A transversal is a line that intersects two or more lines at distinct points. It creates 8 angles: interior angles (between the two lines), exterior angles (outside), corresponding angles (in matching corners), alternate interior angles, and alternate exterior angles.\n\nWhen a transversal cuts two parallel lines ($l \\parallel m$):\n- Corresponding angles are equal.\n- Alternate interior angles are equal.\n- Alternate exterior angles are equal.\n- Interior angles on the same side of the transversal are supplementary (sum to $180^\\circ$).",
+      "analogy": {
+        "title": "Railway Track and Crossing Road",
+        "story": "Imagine two straight parallel railway tracks crossed by a straight road. Every place where the road meets the first track looks identical in tilt to where it meets the second track—that is why corresponding angles are equal."
+      },
+      "example": "If parallel lines $l \\parallel m$ are cut by a transversal and one interior angle is $y = 2x$ while the co-interior angle on the same side is $4x$, then $2x + 4x = 180^\\circ \\Rightarrow 6x = 180^\\circ \\Rightarrow x = 30^\\circ$ and $y = 60^\\circ$."
+    },
+    {
+      "heading": "Constructions: Perpendicular Bisector and Angle Bisector",
+      "explanation": "A perpendicular bisector of a line segment $AB$ is a line perpendicular to $AB$ that divides it into two equal halves. Using a compass opened to more than half of $AB$, draw arcs above and below from $A$ and $B$ and join their intersections.\n\nAn angle bisector is a ray that divides an angle into two equal angles. Using a compass, draw an arc from the vertex cutting both arms, then draw intersecting arcs from those two points to locate the bisector.",
+      "analogy": {
+        "title": "Folding a Paper Ribbon in Half",
+        "story": "If you fold a paper strip so its two ends meet, the crease cuts it into two equal halves at $90^\\circ$—just like a perpendicular bisector. Folding a triangular paper corner so its two edges meet creates an angle bisector."
+      },
+      "example": "Constructing the angle bisector of $\\angle ABC = 80^\\circ$ divides it into two equal angles of $40^\\circ$ each."
+    },
+    {
+      "heading": "Constructing Special Angles Without a Protractor",
+      "explanation": "Using only a ruler and compass, we can construct special angles:\n- $60^\\circ$: Draw an arc from $A$ on a ray, then with the same radius draw an arc from the intersection point.\n- $120^\\circ$: Step off two $60^\\circ$ arcs.\n- $30^\\circ$: Bisect a $60^\\circ$ angle.\n- $90^\\circ$: Bisect the angle between $60^\\circ$ and $120^\\circ$.\n- $45^\\circ$: Bisect a $90^\\circ$ angle.",
+      "analogy": {
+        "title": "Sharing a $60^\\circ$ Slice Fairly",
+        "story": "Once you have a $60^\\circ$ equilateral-triangle corner with your compass, bisecting it gives $30^\\circ$, and doubling it gives $120^\\circ$—like cutting or doubling standard slices without needing a protractor."
+      }
+    }
+  ],
+  "keyPoints": [
+    "Adjacent angles share a common vertex and a common arm with no common interior points.",
+    "A linear pair of angles is supplementary: their sum is $180^\\circ$.",
+    "Vertically opposite angles formed by two intersecting lines are equal.",
+    "When a transversal cuts parallel lines, corresponding angles and alternate angles are equal.",
+    "Interior angles on the same side of a transversal cutting parallel lines add up to $180^\\circ$.",
+    "A perpendicular bisector divides a line segment into two equal parts at $90^\\circ$.",
+    "An angle bisector divides an angle into two equal angles.",
+    "Angles $60^\\circ$, $30^\\circ$, $120^\\circ$, $90^\\circ$, and $45^\\circ$ can be constructed with ruler and compass alone."
+  ],
+  "checkYourself": [
+    {
+      "question": "If $\\angle POQ = 23^\\circ$ and $\\angle POR = 62^\\circ$ where ray $OQ$ lies inside $\\angle POR$, find $\\angle QOR$.",
+      "answer": "$\\angle QOR = 62^\\circ - 23^\\circ = 39^\\circ$."
+    },
+    {
+      "question": "Two angles forming a linear pair are in the ratio $4:5$. Find the angles.",
+      "answer": "$4x + 5x = 180^\\circ \\Rightarrow 9x = 180^\\circ \\Rightarrow x = 20^\\circ$. The angles are $80^\\circ$ and $100^\\circ$."
+    },
+    {
+      "question": "If two parallel lines are cut by a transversal and one corresponding angle is $75^\\circ$, what is its corresponding angle?",
+      "answer": "$75^\\circ$, because corresponding angles are equal when lines are parallel."
+    },
+    {
+      "question": "If one of two co-interior angles between parallel lines is $110^\\circ$, what is the other?",
+      "answer": "$180^\\circ - 110^\\circ = 70^\\circ$."
+    }
+  ],
+  "words": [
+    {
+      "term": "Adjacent angles",
+      "meaning": "Two angles with a common vertex, a common arm, and no common interior points."
+    },
+    {
+      "term": "Linear pair",
+      "meaning": "Two adjacent angles whose non-common arms form a straight line and whose sum is $180^\\circ$."
+    },
+    {
+      "term": "Vertically opposite angles",
+      "meaning": "Opposite pairs of equal angles formed when two straight lines intersect."
+    },
+    {
+      "term": "Transversal",
+      "meaning": "A line that intersects two or more lines at distinct points."
+    },
+    {
+      "term": "Perpendicular bisector",
+      "meaning": "A line perpendicular to a segment that divides it into two equal halves."
+    },
+    {
+      "term": "Angle bisector",
+      "meaning": "A ray or line that divides an angle into two equal angles."
+    }
+  ]
+}
