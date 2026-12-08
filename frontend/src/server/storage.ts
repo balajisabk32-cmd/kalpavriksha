@@ -136,9 +136,14 @@ async function s3Store(cfg: S3Config): Promise<FileStore> {
       return keys;
     },
     async signedUrl(key, seconds, contentType = "application/pdf") {
-      return getSignedUrl(client, new GetObjectCommand({ Bucket, Key: checkKey(key), ResponseContentType: contentType }), {
-        expiresIn: seconds,
-      });
+      // Same link for a whole `seconds` window (signed at the window's start, valid two windows), so the
+      // browser's HTTP cache can reuse what it already downloaded instead of seeing a new URL each time.
+      const start = Math.floor(Date.now() / 1000 / seconds) * seconds;
+      return getSignedUrl(
+        client,
+        new GetObjectCommand({ Bucket, Key: checkKey(key), ResponseContentType: contentType, ResponseCacheControl: `private, max-age=${seconds}, immutable` }),
+        { expiresIn: 2 * seconds, signingDate: new Date(start * 1000) },
+      );
     },
   };
 }

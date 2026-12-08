@@ -14,10 +14,10 @@ export async function GET(request: Request, ctx: RouteContext<"/api/textbooks/[i
   if (!book) return new Response("Not found", { status: 404 });
 
   const store = await fileStore();
-  // Cloud storage: send the reader straight to a one-hour private link (supports
-  // byte ranges itself), so the book doesn't stream through our server.
+  // Cloud storage: send the reader straight to a private link (supports byte ranges itself), so the book
+  // doesn't stream through our server. One link per day, so the browser caches the pages it has read.
   if (store.signedUrl) {
-    return Response.redirect(await store.signedUrl(book.storageKey, 3600), 302);
+    return Response.redirect(await store.signedUrl(book.storageKey, 86400), 302);
   }
 
   const headers: Record<string, string> = {

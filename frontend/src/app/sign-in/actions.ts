@@ -35,5 +35,5 @@ export async function signOutAction() {
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   if (token) await deleteSession(await getDb(), token);
   await clearSessionCookie();
-  redirect("/sign-in", RedirectType.replace);
+  redirect("/", RedirectType.replace);
 }

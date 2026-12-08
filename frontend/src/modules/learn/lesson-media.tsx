@@ -814,9 +814,8 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
   const last = Math.min(book.endPage, book.pages ?? book.endPage);
   const pages = Array.from({ length: Math.max(0, last - book.startPage + 1) }, (_, i) => book.startPage + i);
 
-  const shown = width > 0;
+  // Starts on lesson open, even while the Textbook tab is hidden, so the book is ready when it's opened.
   useEffect(() => {
-    if (!shown) return;
     let alive = true;
     // The loading task owns the worker and the download; destroying it frees both.
     let task: { promise: Promise<unknown>; destroy(): Promise<void> } | null = null;
@@ -825,7 +824,7 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
       if (!alive) return;
       pdfjs.GlobalWorkerOptions.workerSrc = new URL("pdfjs-dist/build/pdf.worker.min.mjs", import.meta.url).toString();
       // Follow the redirect to the storage link once, so each page chunk skips our server.
-      // shortcut: the link lasts an hour; reopen the chapter after that, or fetch a fresh link on 403.
+      // shortcut: the link lasts at least a day; reopen the chapter after that, or fetch a fresh link on 403.
       const probe = await fetch(book.url, { headers: { Range: "bytes=0-0" } });
       if (!alive) return;
       const loading = pdfjs.getDocument({
@@ -847,7 +846,7 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
       alive = false;
       void task?.destroy().catch(() => {});
     };
-  }, [book.url, book.startPage, shown]);
+  }, [book.url, book.startPage]);
 
   useEffect(() => {
     const el = box.current;

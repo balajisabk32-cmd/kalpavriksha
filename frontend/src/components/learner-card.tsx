@@ -3,7 +3,7 @@
 import { ArrowLeft, ArrowRight, BookOpen, Flame, Lock, SignOut, Star, Target } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useRef, type MouseEvent } from "react";
+import { useEffect, useRef, type MouseEvent, type RefObject } from "react";
 import { signOutAction } from "@/app/sign-in/actions";
 import { LangSelect } from "@/components/landing/lang-select";
 import { useHydrated } from "@/components/learner-setup";
@@ -107,33 +107,57 @@ function Stat({ icon: Icon, label, value, note }: { icon: typeof Star; label: st
 /** Sign out, after a confirm dialog (native <dialog>: Escape and the backdrop close it, focus stays inside). */
 function SignOutButton({ c }: { c: Copy }) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const close = () => dialog.current?.close();
   return (
     <>
       <button type="button" onClick={() => dialog.current?.showModal()} className={`mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl border border-line-strong px-4 text-[15px] font-semibold transition-colors duration-150 hover:bg-surface-2 ${FOCUS}`}>
         <SignOut size={18} aria-hidden /> {c.signOut}
       </button>
-      <dialog
-        ref={dialog}
-        aria-labelledby="signout-title"
-        onClick={(e) => e.target === e.currentTarget && close()}
-        className="fixed inset-0 m-auto h-fit w-[calc(100%_-_2rem)] max-w-md rounded-2xl border border-line bg-surface p-6 text-text shadow-[0_24px_60px_-20px_rgb(24_18_43/0.45)] backdrop:bg-[rgb(24_18_43/0.5)]"
-      >
-        <h2 id="signout-title" className="font-headline text-xl font-semibold">{c.confirmTitle}</h2>
-        <p className="mt-2 text-[15px] leading-relaxed text-muted">{c.confirmBody}</p>
-        <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
-          <button type="button" autoFocus onClick={close} className={`inline-flex min-h-11 items-center justify-center rounded-xl border border-line-strong px-4 text-[15px] font-semibold transition-colors duration-150 hover:bg-surface-2 ${FOCUS}`}>
-            {c.cancel}
-          </button>
-          <form action={signOutAction}>
-            <button type="submit" className={`inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-danger px-4 text-[15px] font-semibold text-white transition-opacity dark:text-[#120e1f] duration-150 hover:opacity-90 ${FOCUS}`}>
-              <SignOut size={18} aria-hidden /> {c.signOut}
-            </button>
-          </form>
-        </div>
-      </dialog>
+      <SignOutDialog c={c} dialog={dialog} />
     </>
   );
+}
+
+function SignOutDialog({ c, dialog }: { c: Copy; dialog: RefObject<HTMLDialogElement | null> }) {
+  return (
+    <dialog
+      ref={dialog}
+      aria-labelledby="signout-title"
+      onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}
+      className="fixed inset-0 m-auto h-fit w-[calc(100%_-_2rem)] max-w-md rounded-2xl border border-line bg-surface p-6 text-text shadow-[0_24px_60px_-20px_rgb(24_18_43/0.45)] backdrop:bg-[rgb(24_18_43/0.5)]"
+    >
+      <h2 id="signout-title" className="font-headline text-xl font-semibold">{c.confirmTitle}</h2>
+      <p className="mt-2 text-[15px] leading-relaxed text-muted">{c.confirmBody}</p>
+      <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end">
+        <button type="button" autoFocus onClick={() => dialog.current?.close()} className={`inline-flex min-h-11 items-center justify-center rounded-xl border border-line-strong px-4 text-[15px] font-semibold transition-colors duration-150 hover:bg-surface-2 ${FOCUS}`}>
+          {c.cancel}
+        </button>
+        <form action={signOutAction}>
+          <button type="submit" className={`inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-danger px-4 text-[15px] font-semibold text-white transition-opacity dark:text-[#120e1f] duration-150 hover:opacity-90 ${FOCUS}`}>
+            <SignOut size={18} aria-hidden /> {c.signOut}
+          </button>
+        </form>
+      </div>
+    </dialog>
+  );
+}
+
+/** Back from the student's home asks "Sign out?" instead of leaving for the landing page. */
+export function SignOutOnBack() {
+  const { locale } = useLocale();
+  const c = COPY[locale];
+  const dialog = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const guard = () => window.history.pushState({ ...window.history.state, kvGuard: true }, "");
+    if (!window.history.state?.kvGuard) guard();
+    const onPop = (e: PopStateEvent) => {
+      if (e.state?.kvGuard || new URLSearchParams(window.location.search).has("chapter")) return;
+      guard(); // stay here; the dialog decides
+      dialog.current?.showModal();
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+  return <SignOutDialog c={c} dialog={dialog} />;
 }
 
 /** Back to the previous page when it was in this app; otherwise to the student's lessons (never the landing page). */

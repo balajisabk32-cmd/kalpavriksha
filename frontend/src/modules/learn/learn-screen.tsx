@@ -138,6 +138,7 @@ import {
 } from "@/lib/curriculum";
 import { useChapterDetail, useStandardOutline } from "@/lib/curriculum-client";
 import { StandardSwitcherModal } from "@/components/standard-switcher-modal";
+import { SignOutOnBack } from "@/components/learner-card";
 import { completeLesson, localDay, setLastAccessed, XP, type Band, type Profile } from "@/lib/progress";
 
 // ----------------------------------------------------------------------------
@@ -1956,6 +1957,7 @@ function PersonalisedLearnDashboard({
 
   return (
     <div className="flex flex-col gap-8">
+      {!isStaff && <SignOutOnBack />}
       {/* Standard Selector Modal */}
       <StandardSwitcherModal
         currentGrade={currentStandard}
