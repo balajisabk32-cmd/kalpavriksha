@@ -13,6 +13,12 @@ export async function GET(request: Request, ctx: RouteContext<"/api/textbooks/[i
   const book = Number.isInteger(id) && id > 0 ? await getTextbook(await getDb(), id) : null;
   if (!book) return new Response("Not found", { status: 404 });
 
+  // Cloudflare Worker (cdn-worker/) in front of B2: keeps a copy near the reader. Book keys are random ids.
+  const cdn = process.env.TEXTBOOK_CDN_URL;
+  if (cdn) {
+    return new Response(null, { status: 302, headers: { Location: `${cdn.replace(/\/$/, "")}/${book.storageKey}`, "Cache-Control": "private, max-age=3000" } });
+  }
+
   const store = await fileStore();
   // Cloud storage: send the reader straight to a private link (supports byte ranges itself), so the book
   // doesn't stream through our server. One link per day, so the browser caches the pages it has read.
