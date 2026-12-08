@@ -1,6 +1,7 @@
 "use client";
 
 import {
+  ArrowsOut,
   ArrowSquareOut,
   BookOpen,
   CheckCircle,
@@ -10,6 +11,8 @@ import {
   Play,
   PlayCircle,
   VideoCamera,
+  X,
+  YoutubeLogo,
 } from "@phosphor-icons/react/ssr";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { useLocale } from "@/components/locale-provider";
@@ -79,6 +82,13 @@ export const COPY = {
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
     openBook: "Open the full book",
+    expand: "Full screen",
+    closeBook: "Close full screen",
+    ytTitle: "More videos from YouTube",
+    ytLead: "Explanation videos for this lesson, with YouTube's strict safe search. Tap one to watch it here.",
+    ytFailed: "Couldn't load YouTube videos right now.",
+    ytNone: "No videos found for this lesson.",
+    ytClose: "Close video",
     bookFailed: "The textbook couldn't be shown here.",
     readingPages: "Loading pages…",
     popTitle: "Quick check",
@@ -112,6 +122,13 @@ export const COPY = {
     zoomIn: "பெரிதாக்கு",
     zoomOut: "சிறிதாக்கு",
     openBook: "முழு நூலைத் திற",
+    expand: "முழுத் திரை",
+    closeBook: "முழுத் திரையை மூடு",
+    ytTitle: "YouTube-இலிருந்து மேலும் காணொளிகள்",
+    ytLead: "இந்தப் பாடத்துக்கான விளக்கக் காணொளிகள், YouTube-இன் கடுமையான பாதுகாப்புத் தேடலுடன். ஒன்றைத் தொட்டு இங்கேயே பாருங்கள்.",
+    ytFailed: "இப்போது YouTube காணொளிகளை ஏற்ற முடியவில்லை.",
+    ytNone: "இந்தப் பாடத்துக்குக் காணொளிகள் கிடைக்கவில்லை.",
+    ytClose: "காணொளியை மூடு",
     bookFailed: "பாடநூலை இங்கே காட்ட முடியவில்லை.",
     readingPages: "பக்கங்கள் ஏற்றப்படுகின்றன…",
     popTitle: "விரைவு வினா",
@@ -220,12 +237,16 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
     />
   );
   if (!hasVideo && !data.textbook) {
-    if (explanation) return explanation;
     return (
-      <section className="flex items-center gap-3 rounded-2xl border border-dashed border-line bg-surface p-4 text-sm text-muted sm:p-5">
-        <VideoCamera size={22} aria-hidden className="shrink-0 text-violet" />
-        <span>{c.noVideo}</span>
-      </section>
+      <>
+        {explanation || (
+          <section className="flex items-center gap-3 rounded-2xl border border-dashed border-line bg-surface p-4 text-sm text-muted sm:p-5">
+            <VideoCamera size={22} aria-hidden className="shrink-0 text-violet" />
+            <span>{c.noVideo}</span>
+          </section>
+        )}
+        <YouTubeSearch chapterId={chapterId} medium={data.medium} />
+      </>
     );
   }
 
@@ -250,6 +271,7 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
           onPick={(v) => setCurrent(v)}
         />
       )}
+      <YouTubeSearch chapterId={chapterId} medium={data.medium} />
     </div>
   );
   const bookPane = data.textbook ? <TextbookReader book={data.textbook} /> : <Empty icon="book" text={c.noBook} />;
@@ -781,7 +803,22 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
   const [zoom, setZoom] = useState(1);
   const [width, setWidth] = useState(0);
   const [ratio, setRatio] = useState(1.414);
+  const [full, setFull] = useState(false);
   const box = useRef<HTMLDivElement>(null);
+
+  // Full screen is a history entry, so the phone's Back button closes it.
+  useEffect(() => {
+    if (!full) return;
+    window.history.pushState({ bookFull: true }, "");
+    const onPop = () => setFull(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && window.history.back();
+    window.addEventListener("popstate", onPop);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [full]);
   const last = Math.min(book.endPage, book.pages ?? book.endPage);
   const pages = Array.from({ length: Math.max(0, last - book.startPage + 1) }, (_, i) => book.startPage + i);
 
@@ -829,7 +866,7 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
   const pageWidth = Math.max(200, Math.round((width - 8) * zoom));
 
   return (
-    <div className="flex h-full flex-col gap-2">
+    <div className={full ? "fixed inset-0 z-[70] flex flex-col gap-2 bg-bg p-2 sm:p-4" : "flex h-full flex-col gap-2"} role={full ? "dialog" : undefined} aria-modal={full || undefined} aria-label={full ? book.title : undefined}>
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
         <p className="min-w-0">
           <span className="font-semibold">{book.title}</span>{" "}
@@ -852,6 +889,13 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
           >
             <MagnifyingGlassPlus size={18} aria-hidden />
           </button>
+          <button
+            type="button"
+            onClick={() => (full ? window.history.back() : setFull(true))}
+            className={`inline-flex min-h-10 items-center gap-1 rounded-lg border border-line px-2.5 text-xs font-semibold hover:bg-violet/[0.08] ${FOCUS}`}
+          >
+            {full ? <X size={14} aria-hidden /> : <ArrowsOut size={14} aria-hidden />} {full ? c.closeBook : c.expand}
+          </button>
           <a
             href={`${book.url}#page=${book.startPage}`}
             target="_blank"
@@ -864,7 +908,7 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
       </div>
       <div
         ref={box}
-        className="h-[70vh] min-h-80 overflow-auto rounded-2xl border border-line bg-white/90 p-1 lg:h-[min(78vh,56rem)]"
+        className={`overflow-auto rounded-2xl border border-line bg-white/90 p-1 ${full ? "min-h-0 flex-1" : "h-[70vh] min-h-80 lg:h-[min(78vh,56rem)]"}`}
       >
         {failed ? (
           <div className="grid h-full place-items-center p-6 text-center text-sm text-slate-700">
@@ -950,4 +994,91 @@ function PdfPageView({
       <span className="absolute bottom-1 right-2 rounded bg-black/50 px-1.5 text-[11px] text-white">{label}</span>
     </div>
   );
+}
+
+type YtResult = { id: string; title: string; channel: string; thumb: string };
+
+/** YouTube's search results for this lesson, played inside the app (privacy-enhanced embed). Hidden until the server has a YouTube key. */
+function YouTubeSearch({ chapterId, medium }: { chapterId: string; medium: Medium }) {
+  const { locale } = useLocale();
+  const c = COPY[locale];
+  const [state, setState] = useState<{ status: "loading" } | { status: "error" } | { status: "off" } | { status: "ready"; results: YtResult[] }>({ status: "loading" });
+  const [playing, setPlaying] = useState<YtResult | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    fetch(`/api/youtube-search?chapter=${encodeURIComponent(chapterId)}&medium=${medium}`)
+      .then(async (res) => {
+        const body = (await res.json()) as { results?: YtResult[]; configured?: boolean };
+        if (!alive) return;
+        if (!res.ok) setState({ status: "error" });
+        else setState(body.configured === false ? { status: "off" } : { status: "ready", results: body.results ?? [] });
+      })
+      .catch(() => alive && setState({ status: "error" }));
+    return () => {
+      alive = false;
+    };
+  }, [chapterId, medium]);
+
+  if (state.status === "off" || state.status === "loading") return null;
+  return (
+    <section aria-label={c.ytTitle} className="flex flex-col gap-3 rounded-2xl border border-line bg-bg/30 p-3 sm:p-4">
+      <div>
+        <h3 className="flex items-center gap-2 font-semibold">
+          <YoutubeLogo size={20} weight="fill" className="text-red-600" aria-hidden /> {c.ytTitle}
+        </h3>
+        <p className="mt-0.5 text-xs text-muted">{c.ytLead}</p>
+      </div>
+      {playing && (
+        <div className="flex flex-col gap-2">
+          <div className="aspect-video overflow-hidden rounded-xl bg-black">
+            <iframe
+              key={playing.id}
+              src={`https://www.youtube-nocookie.com/embed/${playing.id}?autoplay=1&rel=0&modestbranding=1`}
+              title={playing.title}
+              allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+              className="size-full"
+            />
+          </div>
+          <div className="flex items-start justify-between gap-2">
+            <p className="text-sm font-medium">{decodeEntities(playing.title)}</p>
+            <button type="button" onClick={() => setPlaying(null)} className={`inline-flex min-h-10 shrink-0 items-center gap-1 rounded-lg border border-line px-2.5 text-xs hover:bg-violet/[0.08] ${FOCUS}`}>
+              <X size={14} aria-hidden /> {c.ytClose}
+            </button>
+          </div>
+        </div>
+      )}
+      {state.status === "error" ? (
+        <p className="text-sm text-muted">{c.ytFailed}</p>
+      ) : state.results.length === 0 ? (
+        <p className="text-sm text-muted">{c.ytNone}</p>
+      ) : (
+        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          {state.results.map((r) => (
+            <li key={r.id}>
+              <button
+                type="button"
+                onClick={() => setPlaying(r)}
+                aria-current={playing?.id === r.id || undefined}
+                className={`flex w-full gap-3 rounded-xl p-1.5 text-left hover:bg-violet/[0.08] aria-[current]:bg-violet/[0.12] ${FOCUS}`}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element -- YouTube's own thumbnail URL */}
+                <img src={r.thumb} alt="" loading="lazy" className="aspect-video w-32 shrink-0 rounded-lg object-cover" />
+                <span className="min-w-0">
+                  <span className="line-clamp-2 text-sm font-medium">{decodeEntities(r.title)}</span>
+                  <span className="mt-0.5 block truncate text-xs text-muted">{decodeEntities(r.channel)}</span>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
+/** YouTube's API returns titles HTML-escaped ("Tom &amp; Jerry"). */
+function decodeEntities(s: string): string {
+  return s.replace(/&(amp|quot|#39|lt|gt);/g, (_, e: string) => ({ amp: "&", quot: '"', "#39": "'", lt: "<", gt: ">" })[e]!);
 }
