@@ -804,6 +804,7 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
   const [width, setWidth] = useState(0);
   const [ratio, setRatio] = useState(1.414);
   const [full, setFull] = useState(false);
+  const [loadedMb, setLoadedMb] = useState(0);
   const box = useRef<HTMLDivElement>(null);
 
   // Full screen is a history entry, so the phone's Back button closes it.
@@ -836,13 +837,15 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
       // shortcut: the link lasts an hour; reopen the chapter after that, or fetch a fresh link on 403.
       const probe = await fetch(book.url, { headers: { Range: "bytes=0-0" } });
       if (!alive) return;
-      task = pdfjs.getDocument({
+      const loading = pdfjs.getDocument({
         url: probe.ok ? probe.url : book.url,
         disableAutoFetch: true,
         disableStream: true,
         rangeChunkSize: 128 * 1024,
       });
-      const loaded = (await task.promise) as PdfDoc;
+      task = loading;
+      loading.onProgress = (p: { loaded: number }) => alive && setLoadedMb(p.loaded / 1e6);
+      const loaded = (await loading.promise) as unknown as PdfDoc;
       if (!alive) return;
       const first = await loaded.getPage(book.startPage);
       const vp = first.getViewport({ scale: 1 });
@@ -925,9 +928,13 @@ function TextbookReader({ book }: { book: NonNullable<LessonData["textbook"]> })
             </div>
           </div>
         ) : !doc || !width ? (
-          <p role="status" className="p-6 text-center text-sm text-slate-600">
-            {c.readingPages}
-          </p>
+          <div role="status" className="mx-auto flex max-w-xs flex-col items-center gap-2 p-6 text-center text-sm text-slate-600">
+            <p>{c.readingPages}</p>
+            <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-200" aria-hidden>
+              <div className="h-full w-1/3 animate-[kv-slide_1.2s_ease-in-out_infinite] rounded-full bg-purple-600 motion-reduce:animate-none" />
+            </div>
+            {loadedMb > 0.05 && <p className="text-xs tabular-nums">{loadedMb.toFixed(1)} MB</p>}
+          </div>
         ) : (
           <div className="flex flex-col items-center gap-2">
             {pages.map((n) => (
