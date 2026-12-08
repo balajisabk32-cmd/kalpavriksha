@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { SITE_URL } from "@/lib/site";
 import { Anek_Devanagari, Anek_Tamil, DM_Serif_Display, Fraunces, Geist, IBM_Plex_Mono } from "next/font/google";
 import { LocaleProvider } from "@/components/locale-provider";
 import { FeedbackLayer } from "@/components/feedback-layer";
@@ -16,11 +17,28 @@ const titleSerif = DM_Serif_Display({ variable: "--font-title-serif", subsets: [
 const anekTamil = Anek_Tamil({ variable: "--font-anek-tamil", subsets: ["tamil"], preload: false });
 const anekDeva = Anek_Devanagari({ variable: "--font-anek-deva", subsets: ["devanagari"], preload: false });
 
+const TITLE = "Kalpavriksha — Free Samacheer Kalvi lessons, Class 4–12";
+const DESCRIPTION = "Free Tamil Nadu State Board lessons for Classes 4–12: videos, textbook pages, exercises with answers and quizzes, in Tamil and English medium.";
+
 export const metadata: Metadata = {
-  title: "Kalpavriksha — One app for every learner",
-  description:
-    "Digital learning, holistic growth, GK and patriotic songs in one app for Kalpavriksha Seva Trust students. Tamil and English.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
   applicationName: "Kalpavriksha",
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", siteName: "Kalpavriksha", title: TITLE, description: DESCRIPTION, url: "/", locale: "en_IN", alternateLocale: ["ta_IN"] },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+};
+
+/** Who runs the site, for search engines (schema.org). */
+const ORGANIZATION = {
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  name: "Kalpavriksha Seva Trust",
+  url: SITE_URL,
+  description: DESCRIPTION,
+  areaServed: "Tamil Nadu, India",
+  availableLanguage: ["Tamil", "English"],
 };
 
 export const viewport: Viewport = {
@@ -44,6 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               "try{var c=JSON.parse(localStorage.getItem('kalpavriksha.comfort')||'{}');var th=localStorage.getItem('kalpavriksha.theme')||'light';var e=document.documentElement;if(c.calm===true)e.dataset.calm='true';if(c.projector===true)e.dataset.projector='true';e.dataset.theme=th;if(th==='light'){e.classList.remove('dark');e.classList.add('light');}else{e.classList.remove('light');e.classList.add('dark');}}catch(e){}",
           }}
         />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION) }} />
         <LocaleProvider>{children}</LocaleProvider>
         <FeedbackLayer />
         <ComfortBoot />
