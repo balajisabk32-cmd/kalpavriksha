@@ -11,7 +11,9 @@ import remarkMath from "remark-math";
  * Question and solution text: line breaks as written, tables, images from our
  * own storage, and maths ($…$). Raw HTML in the source is not rendered.
  */
-export function PracticeMarkdown({ text, className = "", inline = false }: { text: string; className?: string; inline?: boolean }) {
+export function PracticeMarkdown({ text: raw, className = "", inline = false }: { text: string; className?: string; inline?: boolean }) {
+  // KaTeX can't put a superscript on a space (`0.004 \,^\circ` fails and shows the source): give it an empty base.
+  const text = raw.replace(/(\\[,;:! ])\^/g, "$1{}^");
   // inline: inside a heading, list item or paragraph — no wrapping <div> or <p>.
   if (inline)
     return (

@@ -5,7 +5,9 @@ import {
   ArrowSquareOut,
   BookOpen,
   CheckCircle,
+  Lightbulb,
   ListBullets,
+  ListChecks,
   MagnifyingGlassMinus,
   MagnifyingGlassPlus,
   Play,
@@ -60,8 +62,9 @@ type LessonData = {
 
 export const COPY = {
   en: {
-    title: "Watch & read",
-    lead: "Watch the explanation, then read the same pages in your textbook.",
+    title: "Lesson",
+    explain: "Explain",
+    practice: "Exercises",
     video: "Video",
     textbook: "Textbook",
     loading: "Loading the lesson…",
@@ -100,8 +103,9 @@ export const COPY = {
     popError: "Couldn't check your answer. Try again or continue.",
   },
   ta: {
-    title: "பார்த்துப் படி",
-    lead: "விளக்கக் காணொளியைப் பாருங்கள்; பிறகு அதே பக்கங்களைப் பாடநூலில் படியுங்கள்.",
+    title: "பாடம்",
+    explain: "விளக்கம்",
+    practice: "பயிற்சிகள்",
     video: "காணொளி",
     textbook: "பாடநூல்",
     loading: "பாடம் ஏற்றப்படுகிறது…",
@@ -144,7 +148,10 @@ export const COPY = {
 const FOCUS =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet focus-visible:ring-offset-2 focus-visible:ring-offset-bg";
 
-export function LessonMedia({ chapterId }: { chapterId: string }) {
+type Tab = "explain" | "video" | "book" | "practice";
+
+/** The lesson in tabs: explanation, video, textbook, exercises (`exercises` is rendered by the caller). */
+export function LessonMedia({ chapterId, exercises }: { chapterId: string; exercises: React.ReactNode }) {
   const { locale } = useLocale();
   const isStaff = useIsStaff();
   const c = COPY[locale];
@@ -153,7 +160,8 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
     { status: "loading" } | { status: "error" } | { status: "ready"; data: LessonData }
   >({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
-  const [tab, setTab] = useState<"video" | "book">("video");
+  const [tab, setTab] = useState<Tab>("explain");
+  const panels = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState<LessonVideo | null>(null);
   const tabsId = useId();
 
@@ -229,66 +237,57 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
 
   const { data } = state;
   const hasVideo = data.videos.length + data.subjectVideos.length > 0;
-  const explanation = data.explanation && (
-    <ExplanationView
-      data={data.explanation.data}
-      lang={data.explanation.medium}
-      fallbackFrom={data.explanation.medium !== data.medium ? data.medium : undefined}
-    />
-  );
-  if (!hasVideo && !data.textbook) {
-    return (
-      <>
-        {explanation || (
-          <section className="flex items-center gap-3 rounded-2xl border border-dashed border-line bg-surface p-4 text-sm text-muted sm:p-5">
-            <VideoCamera size={22} aria-hidden className="shrink-0 text-violet" />
-            <span>{c.noVideo}</span>
-          </section>
-        )}
-        <YouTubeSearch chapterId={chapterId} medium={data.medium} />
-      </>
-    );
-  }
-
-  const videoPane = (
-    <div className="flex min-w-0 flex-col gap-3">
-      {current ? (
-        <VideoPlayer
-          key={current.id}
-          video={current}
-          popQuestions={(data.popQuestions ?? []).filter((q) => q.videoId === current.id)}
-          onProgress={markWatched}
-        />
-      ) : (
-        <Empty icon="video" text={c.noVideo} />
-      )}
-      {hasVideo && (
-        <VideoList
-          videos={data.videos}
-          subjectVideos={data.subjectVideos}
-          current={current}
-          watched={data.watched}
-          onPick={(v) => setCurrent(v)}
-        />
-      )}
-      <YouTubeSearch chapterId={chapterId} medium={data.medium} />
+  const tabs = [
+    ...(data.explanation ? ([["explain", c.explain, Lightbulb]] as const) : []),
+    ["video", c.video, PlayCircle],
+    ["book", c.textbook, BookOpen],
+    ["practice", c.practice, ListChecks],
+  ] as const;
+  const active = tabs.some(([id]) => id === tab) ? tab : tabs[0][0];
+  const pick = (id: Tab) => {
+    setTab(id);
+    // Long panel scrolled away: bring the new panel's top back under the tabs.
+    if (panels.current && panels.current.getBoundingClientRect().top < 0) panels.current.scrollIntoView({ block: "start" });
+  };
+  const onTabKey = (e: React.KeyboardEvent, i: number) => {
+    const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    const id = tabs[(to + tabs.length) % tabs.length]![0];
+    pick(id);
+    document.getElementById(`${tabsId}-${id}`)?.focus();
+  };
+  const panel = (id: Tab, children: React.ReactNode) => (
+    <div role="tabpanel" id={`${tabsId}-${id}-panel`} aria-labelledby={`${tabsId}-${id}`} hidden={active !== id} className="min-w-0">
+      {children}
     </div>
   );
-  const bookPane = data.textbook ? <TextbookReader book={data.textbook} /> : <Empty icon="book" text={c.noBook} />;
 
   return (
     <>
-      {explanation}
-      <section
-        aria-labelledby={`${tabsId}-title`}
-        className="flex flex-col gap-4 rounded-2xl border border-line bg-surface p-4 sm:p-6"
-      >
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h2 id={`${tabsId}-title`} className="font-display text-xl font-bold tracking-tight">
-              {c.title}
-            </h2>
-            <p className="mt-1 text-sm text-muted">{c.lead}</p>
+      <section aria-label={c.title} className="flex flex-col gap-4">
+        {/* One part of the lesson at a time; the bar stays under the header while scrolling. */}
+        <div className="sticky top-16 z-[5] -mx-1 flex flex-wrap items-center gap-2 bg-bg/95 px-1 py-2 backdrop-blur supports-[backdrop-filter]:bg-bg/85">
+          <div role="tablist" aria-label={c.title} className="grid min-w-0 flex-1 auto-cols-fr grid-flow-col gap-1 rounded-2xl border border-line bg-surface p-1">
+            {tabs.map(([id, label, Icon], i) => (
+              <button
+                key={id}
+                role="tab"
+                type="button"
+                id={`${tabsId}-${id}`}
+                aria-selected={active === id}
+                aria-controls={`${tabsId}-${id}-panel`}
+                tabIndex={active === id ? 0 : -1}
+                onClick={() => pick(id)}
+                onKeyDown={(e) => onTabKey(e, i)}
+                className={`flex min-h-11 min-w-0 flex-col items-center justify-center gap-0.5 rounded-xl px-1 text-xs font-semibold transition-colors sm:flex-row sm:gap-2 sm:text-sm ${FOCUS} ${
+                  active === id ? "bg-purple-600 text-white" : "text-muted hover:text-text"
+                }`}
+              >
+                <Icon size={18} aria-hidden className="shrink-0" />
+                <span className="max-w-full truncate">{label}</span>
+              </button>
+            ))}
           </div>
           {data.otherMedium && (
             <button
@@ -297,59 +296,48 @@ export function LessonMedia({ chapterId }: { chapterId: string }) {
                 setState({ status: "loading" });
                 setMedium(data.otherMedium);
               }}
-              className={`min-h-10 rounded-xl border border-line-strong px-3 text-sm font-medium hover:bg-violet/[0.08] ${FOCUS}`}
+              className={`min-h-11 rounded-xl border border-line-strong px-3 text-sm font-medium hover:bg-violet/[0.08] ${FOCUS}`}
             >
               {c.switchTo(c.medium[data.otherMedium])}
             </button>
           )}
         </div>
-
-        {/* Phones and tablets: Video / Textbook tabs. Wide screens: side by side. */}
-        <div
-          role="tablist"
-          aria-label={c.title}
-          className="grid grid-cols-2 gap-1 rounded-2xl border border-line bg-bg/40 p-1 lg:hidden"
-        >
-          {(
-            [
-              ["video", c.video, PlayCircle],
-              ["book", c.textbook, BookOpen],
-            ] as const
-          ).map(([id, label, Icon]) => (
-            <button
-              key={id}
-              role="tab"
-              type="button"
-              id={`${tabsId}-${id}`}
-              aria-selected={tab === id}
-              aria-controls={`${tabsId}-${id}-panel`}
-              onClick={() => setTab(id)}
-              className={`flex min-h-11 items-center justify-center gap-2 rounded-xl text-sm font-semibold transition-colors ${FOCUS} ${
-                tab === id ? "bg-purple-600 text-white" : "text-muted hover:text-text"
-              }`}
-            >
-              <Icon size={18} aria-hidden />
-              {label}
-            </button>
-          ))}
-        </div>
-        <div className="grid gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-          <div
-            role="tabpanel"
-            id={`${tabsId}-video-panel`}
-            aria-labelledby={`${tabsId}-video`}
-            className={`min-w-0 lg:block ${tab === "video" ? "" : "hidden"}`}
-          >
-            {videoPane}
-          </div>
-          <div
-            role="tabpanel"
-            id={`${tabsId}-book-panel`}
-            aria-labelledby={`${tabsId}-book`}
-            className={`min-w-0 lg:block ${tab === "book" ? "" : "hidden"}`}
-          >
-            {bookPane}
-          </div>
+        <div ref={panels} className="scroll-mt-36">
+          {data.explanation &&
+            panel(
+              "explain",
+              <ExplanationView
+                data={data.explanation.data}
+                lang={data.explanation.medium}
+                fallbackFrom={data.explanation.medium !== data.medium ? data.medium : undefined}
+              />,
+            )}
+          {panel(
+            "video",
+            <div className="flex flex-col gap-3 rounded-2xl border border-line bg-surface p-4 sm:p-6">
+              {current ? (
+                <VideoPlayer
+                  key={current.id}
+                  video={current}
+                  popQuestions={(data.popQuestions ?? []).filter((q) => q.videoId === current.id)}
+                  onProgress={markWatched}
+                />
+              ) : (
+                <Empty icon="video" text={c.noVideo} />
+              )}
+              {hasVideo && (
+                <VideoList videos={data.videos} subjectVideos={data.subjectVideos} current={current} watched={data.watched} onPick={(v) => setCurrent(v)} />
+              )}
+              <YouTubeSearch chapterId={chapterId} medium={data.medium} />
+            </div>,
+          )}
+          {panel(
+            "book",
+            <div className="rounded-2xl border border-line bg-surface p-4 sm:p-6">
+              {data.textbook ? <TextbookReader book={data.textbook} /> : <Empty icon="book" text={c.noBook} />}
+            </div>,
+          )}
+          {panel("practice", exercises)}
         </div>
       </section>
       {isStaff && (

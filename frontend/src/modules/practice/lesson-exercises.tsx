@@ -30,7 +30,8 @@ export function LessonExercises({ chapterId }: { chapterId: string }) {
     };
   }, [chapterId, subjectId]);
 
-  if (!chapters?.length) return null;
+  if (!chapters) return <div aria-busy="true" className="h-32 animate-pulse rounded-2xl bg-line/40 motion-reduce:animate-none" />;
+  if (!chapters.length) return <p className="rounded-2xl border border-dashed border-line bg-surface p-6 text-center text-sm text-muted">{c.noneSubject}</p>;
   const label = (s: SetSummary) => (s.kind === "exercise" ? `${c.kinds.exercise} ${s.number}` : s.kind === "unit" ? `${c.kinds.unit} ${s.number}` : s.kind === "bookback" && s.title !== "Book-back questions" ? s.title : (c.kinds[s.kind] ?? s.title));
 
   return (

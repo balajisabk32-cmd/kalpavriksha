@@ -199,8 +199,7 @@ export function InteractiveChapterClassroom({
           </p>
         </div>
 
-        <LessonMedia key={chapter.id} chapterId={chapter.id} />
-        <LessonExercises key={`ex-${chapter.id}`} chapterId={chapter.id} />
+        <LessonMedia key={chapter.id} chapterId={chapter.id} exercises={<LessonExercises key={`ex-${chapter.id}`} chapterId={chapter.id} />} />
 
         {lifeLinks.length > 0 && (
           <section aria-labelledby="life-title" className="flex flex-col gap-4">
