@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { classTodos, createAssignment, gradebook, markSubmission, scoreOf, studentAssignments, submitAssignment } from "./assignments";
+import { classTodos, createAssignment, gradebook, isFor, markSubmission, scoreOf, studentAssignments, submitAssignment } from "./assignments";
 import { createDatabase, type Database } from "./db/connect";
 import { createStaff, createStudent } from "./people";
 import { placeItem, savePracticeSet, setSubjectPublished, type StoredSet } from "./practice";
@@ -87,5 +87,16 @@ describe("assignments", () => {
     expect(await classTodos(db)).toEqual({ 10: { open: 1, toMark: 1 } });
     await markSubmission(db, sub!.id, [null, null, null, 3], "");
     expect(await classTodos(db, new Date(Date.now() + 2 * 86_400_000))).toEqual({}); // marked, and past due
+  });
+
+  it("gives a Class 11–12 assignment only to students of a stream that has the subject", () => {
+    const bio = { standard: 12, medium: "en" as const, chapterId: "c12-biology-ch1" };
+    const english = { ...bio, chapterId: "c12-english-ch1" };
+    const student = (groupId: string | null) => ({ standard: 12, medium: "en" as const, groupId });
+    expect(isFor(bio, student("cs"))).toBe(false);
+    expect(isFor(bio, student("biology"))).toBe(true);
+    expect(isFor(bio, student(null))).toBe(true); // no stream set yet: everything
+    expect(isFor(english, student("cs"))).toBe(true); // languages are in every stream
+    expect(isFor({ ...bio, medium: "ta" }, student("biology"))).toBe(false);
   });
 });

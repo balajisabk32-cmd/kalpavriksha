@@ -121,10 +121,8 @@ import { authService } from "@/lib/auth-service";
 import { BAND_INFO } from "@/lib/bands";
 import {
   filterSubjectsByGroup,
-  getSeniorGroup,
   isSupportedStandard,
   SENIOR_GROUPS,
-  type SeniorGroupId,
   TN_CLASS_1_2_3_NEW_TEXTBOOKS_URL,
   TN_NEW_SYLLABUS_2026_27_URL,
   TN_TEXTBOOK_PORTAL_URL,
@@ -1868,20 +1866,8 @@ function PersonalisedLearnDashboard({
   const isJunior = currentStandard <= 3; // Class 1 to 3 gets Super Learning Adventure!
   const isSenior = currentStandard >= 11;
 
-  // Selected Group Filter for Class 11 and 12 (strictly cs, commerce, or business_maths)
-  const [seniorGroupFilter, setSeniorGroupFilter] = useState<SeniorGroupId>(() => {
-    if (profile.seniorGroup && getSeniorGroup(profile.seniorGroup)) {
-      return profile.seniorGroup as SeniorGroupId;
-    }
-    return "cs";
-  });
-
-  // Keep group filter state synchronized with profile
-  useEffect(() => {
-    if (profile.seniorGroup && getSeniorGroup(profile.seniorGroup)) {
-      setSeniorGroupFilter(profile.seniorGroup as SeniorGroupId);
-    }
-  }, [profile.seniorGroup]);
+  // Class 11–12: a student sees their stream (everything until the admin sets one, as the server does); staff see every subject.
+  const stream = isStaff ? undefined : profile.seniorGroup;
 
   // All subjects for this standard
   // Fetched per class from /api/curriculum/outline/[standard] (not bundled).
@@ -1891,11 +1877,10 @@ function PersonalisedLearnDashboard({
     [outline],
   );
 
-  // Displayed subjects (strictly filtered by group for Class 11/12)
-  const subjects = useMemo(() => {
-    if (!isSenior) return allStandardSubjects;
-    return filterSubjectsByGroup(allStandardSubjects, seniorGroupFilter || "cs", true);
-  }, [isSenior, seniorGroupFilter, allStandardSubjects]);
+  const subjects = useMemo(
+    () => (isSenior ? filterSubjectsByGroup(allStandardSubjects, stream, true) : allStandardSubjects),
+    [isSenior, stream, allStandardSubjects],
+  );
 
   // Flattened chapters across displayed subjects
   const allFlatChapters = useMemo(() => {
@@ -1945,13 +1930,10 @@ function PersonalisedLearnDashboard({
     return null;
   }, [profile.lastAccessed, currentStandard, allFlatChapters]);
 
-  const handleStandardChange = (newStd: number, newGroup?: string) => {
+  const handleStandardChange = (newStd: number) => {
     if (!isStaff) return;
     setOverrideStandard(newStd);
-    authService.updateStandard(newStd, newGroup);
-    if (newGroup && getSeniorGroup(newGroup)) {
-      setSeniorGroupFilter(newGroup as SeniorGroupId);
-    }
+    authService.updateStandard(newStd);
     setFilter("subjects");
   };
 
@@ -1961,7 +1943,6 @@ function PersonalisedLearnDashboard({
       {/* Standard Selector Modal */}
       <StandardSwitcherModal
         currentGrade={currentStandard}
-        currentSeniorGroup={seniorGroupFilter}
         isOpen={switcherOpen}
         onClose={() => setSwitcherOpen(false)}
         onSelectStandard={handleStandardChange}
@@ -1980,15 +1961,8 @@ function PersonalisedLearnDashboard({
         continueRecord={continueRecord}
         totalChapters={totalChapters}
         completedChaptersCount={completedChaptersCount}
-        seniorGroupFilter={seniorGroupFilter}
+        seniorGroupFilter={stream}
         profile={profile}
-        onSelectSeniorGroup={(grp) => {
-          if (getSeniorGroup(grp)) {
-            setSeniorGroupFilter(grp as SeniorGroupId);
-            // A student's stream is set by the admin; staff remember the stream they browse.
-            if (isStaff) authService.updateStandard(currentStandard, grp);
-          }
-        }}
       />
 
       {/* Interactive Lesson Dialog (Reader & Quiz) */}

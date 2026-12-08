@@ -40,7 +40,6 @@ interface SeniorDigitalLearningProps {
   totalChapters: number;
   completedChaptersCount: number;
   seniorGroupFilter?: string;
-  onSelectSeniorGroup?: (group: string) => void;
   profile?: Profile;
 }
 

@@ -5,6 +5,7 @@
  */
 import { and, asc, desc, eq, gte, inArray, isNull, or, sql } from "drizzle-orm";
 import ExcelJS from "exceljs";
+import { filterSubjectsByGroup } from "@/lib/curriculum";
 import { subjectLanguage } from "@/lib/subject-language";
 import { findChapter } from "./content";
 import type { Database } from "./db/connect";
@@ -157,11 +158,15 @@ export async function assignmentSubmissionsList(db: Database, assignmentId: numb
     .orderBy(asc(assignmentSubmissions.markedAt), asc(users.displayName));
 }
 
-type Student = { id: string; student: { standard: number; medium: Medium } | null };
+type StudentInfo = { standard: number; medium: Medium; groupId?: string | null };
+type Student = { id: string; student: StudentInfo | null };
 
-/** Whether this student is meant to do this assignment. */
-export const isFor = (a: Pick<Assignment, "standard" | "medium">, s: { standard: number; medium: Medium }) =>
-  a.standard === s.standard && (a.medium === null || a.medium === s.medium);
+/** Whether this student is meant to do this assignment: their class, medium and (Class 11–12) stream. No stream yet → every subject. */
+export const isFor = (a: Pick<Assignment, "standard" | "medium" | "chapterId">, s: StudentInfo) => {
+  if (a.standard !== s.standard || (a.medium !== null && a.medium !== s.medium)) return false;
+  const subject = findChapter(a.chapterId)?.subject;
+  return !subject || filterSubjectsByGroup([subject], s.groupId).length > 0;
+};
 
 /** The student's assignments (their class and medium) with their submission, if any. */
 export async function studentAssignments(db: Database, user: Student) {
@@ -190,7 +195,9 @@ export async function studentAssignments(db: Database, user: Student) {
           ),
         )
     : [];
-  return list.map((a) => ({ assignment: a, submission: subs.find((s) => s.assignmentId === a.id) ?? null }));
+  return list
+    .filter((a) => isFor(a, user.student!))
+    .map((a) => ({ assignment: a, submission: subs.find((s) => s.assignmentId === a.id) ?? null }));
 }
 
 export async function getSubmission(db: Database, assignmentId: number, userId: string): Promise<Submission | null> {
