@@ -36,7 +36,7 @@ export const PRIVACY_COPY = {
       },
       {
         heading: "Contact the trust",
-        body: "[Placeholder: Trust contact email, phone number, and office address to be added by Kalpavriksha Seva Trust before launch.]",
+        body: "Kalpavriksha Seva Trust, 3 SV Nagarathinammal Colony, off Govindan Road, near Adi Kesava Perumal Temple, Chennai, Tamil Nadu 600 033.\nPhone: +91 97908 56066 or +91 63829 56455\nEmail: kalpavrikshasevatrust@gmail.com\nFor deletion requests, please give the student's name, class and username.",
       },
     ],
     signIn: "Sign in",
@@ -69,7 +69,7 @@ export const PRIVACY_COPY = {
       },
       {
         heading: "அறக்கட்டளையைத் தொடர்பு கொள்ள",
-        body: "[நிரப்ப வேண்டிய இடம்: கல்பவிருக்ஷா சேவா அறக்கட்டளையின் தொடர்பு மின்னஞ்சல், தொலைபேசி எண் மற்றும் அலுவலக முகவரி வெளியீட்டுக்கு முன் சேர்க்கப்படும்.]",
+        body: "கல்பவிருக்ஷா சேவா அறக்கட்டளை, 3 எஸ்.வி. நாகரத்தினம்மாள் காலனி, கோவிந்தன் சாலை அருகில், ஆதி கேசவ பெருமாள் கோவில் அருகில், சென்னை, தமிழ்நாடு 600 033.\nதொலைபேசி: +91 97908 56066 அல்லது +91 63829 56455\nமின்னஞ்சல்: kalpavrikshasevatrust@gmail.com\nநீக்கக் கோரிக்கைக்கு மாணவரின் பெயர், வகுப்பு மற்றும் பயனர் பெயரைக் குறிப்பிடுங்கள்.",
       },
     ],
     signIn: "உள்நுழை",
@@ -122,7 +122,7 @@ export function PrivacyView() {
           {c.sections.map((s) => (
             <section key={s.heading} className="rounded-2xl border border-line bg-surface p-5 sm:p-6">
               <h2 className="font-display text-lg font-semibold">{s.heading}</h2>
-              <p className="mt-2 leading-relaxed text-muted">{s.body}</p>
+              <p className="mt-2 whitespace-pre-line leading-relaxed text-muted">{s.body}</p>
             </section>
           ))}
         </div>
