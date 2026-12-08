@@ -246,6 +246,9 @@ export function LessonMedia({ chapterId, exercises }: { chapterId: string; exerc
   const active = tabs.some(([id]) => id === tab) ? tab : tabs[0][0];
   const pick = (id: Tab) => {
     setTab(id);
+    // Hidden panels stay mounted, so stop any YouTube video (ours or a search result) from playing on behind the new tab.
+    if (id !== "video")
+      panels.current?.querySelectorAll("iframe").forEach((f) => f.contentWindow?.postMessage(JSON.stringify({ event: "command", func: "pauseVideo", args: [] }), "*"));
     // Long panel scrolled away: bring the new panel's top back under the tabs.
     if (panels.current && panels.current.getBoundingClientRect().top < 0) panels.current.scrollIntoView({ block: "start" });
   };
@@ -1029,7 +1032,7 @@ function YouTubeSearch({ chapterId, medium }: { chapterId: string; medium: Mediu
           <div className="aspect-video overflow-hidden rounded-xl bg-black">
             <iframe
               key={playing.id}
-              src={`https://www.youtube-nocookie.com/embed/${playing.id}?autoplay=1&rel=0&modestbranding=1`}
+              src={`https://www.youtube-nocookie.com/embed/${playing.id}?autoplay=1&rel=0&modestbranding=1&enablejsapi=1`}
               title={playing.title}
               allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
               allowFullScreen

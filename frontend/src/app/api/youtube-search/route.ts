@@ -35,10 +35,13 @@ export async function GET(request: Request) {
   const ta = url.searchParams.get("medium") === "ta";
   // "Term 1 - Ch 2: Fractions" → "Fractions"
   const title = found.chapter.title[ta ? "ta" : "en"].replace(/^.*?:\s*/, "");
-  const q = `${title} ${found.subject.name.en} class ${found.standard} ${ta ? "tamil" : "english"} explanation`;
+  const base = `${title} ${found.subject.name.en} class ${found.standard}`;
+  // Samacheer Kalvi (TN State Board) videos first; the plain query only when there are none.
+  const q = `${base} samacheer kalvi ${ta ? "tamil medium" : "english medium"}`;
   try {
     let results = await search(q, true);
     if (!results.length) results = await search(q, false); // many teachers don't file their videos under Education
+    if (!results.length) results = await search(`${base} ${ta ? "tamil" : "english"} explanation`, false);
     return Response.json({ results, query: q, configured: true }, { headers: { "Cache-Control": "private, max-age=3600" } });
   } catch (err) {
     console.error(err);
