@@ -34,7 +34,8 @@ export class InputError extends Error {
       | "pages"
       | "file"
       | "assignment"
-      | "marks",
+      | "marks"
+      | "date",
     readonly field?: string,
   ) {
     super(code);
@@ -101,7 +102,7 @@ export async function getPromotionDate(db: Database): Promise<MonthDay> {
 }
 
 export async function setPromotionDate(db: Database, date: MonthDay) {
-  if (!isValidMonthDay(date)) throw new InputError("standard", "promotionDate");
+  if (!isValidMonthDay(date)) throw new InputError("date", "promotionDate");
   await db
     .insert(settings)
     .values({ key: "promotion_date", value: date })
@@ -279,6 +280,9 @@ export async function setArchived(db: Database, userId: string, archived: boolea
   }
 }
 
+/** Most students one list shows; the admin page says so when it is reached. */
+export const STUDENT_LIST_LIMIT = 2000;
+
 export type StudentRow = {
   readonly id: string;
   readonly username: string;
@@ -324,7 +328,7 @@ export async function listStudents(
     .innerJoin(students, eq(students.userId, users.id))
     .where(and(...where))
     .orderBy(asc(students.standard), asc(users.displayName))
-    .limit(2000);
+    .limit(STUDENT_LIST_LIMIT);
   return rows.map(({ lockedUntil, ...r }) => ({ ...r, locked: Boolean(lockedUntil && lockedUntil > now) }));
 }
 
@@ -377,11 +381,12 @@ export async function classCounts(db: Database): Promise<Record<number, number>>
   return Object.fromEntries(rows.map((r) => [r.standard, r.n]));
 }
 
+/** With a role: active accounts of that role. Without: every account (the seed script checks for an empty database). */
 export async function countUsers(db: Database, role?: Role): Promise<number> {
   const [row] = await db
     .select({ n: sql<number>`count(*)::int` })
     .from(users)
-    .where(role ? eq(users.role, role) : undefined);
+    .where(role ? and(eq(users.role, role), eq(users.status, "active")) : undefined);
   return row?.n ?? 0;
 }
 

@@ -1,13 +1,34 @@
 "use client";
 
-import { ArrowsClockwise, BookOpen, Key, UserPlus, Users } from "@phosphor-icons/react/ssr";
+import { ArrowsClockwise, BookOpen, ClipboardText, Key, Table, UserPlus, Users } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
 import { useActionState, useState } from "react";
-import { createStaffAction, resetPasswordAction, runPromotionAction, setArchivedAction, setPromotionDateAction, type FormState } from "@/app/admin/actions";
+import {
+  createStaffAction,
+  resetPasswordAction,
+  runPromotionAction,
+  setArchivedAction,
+  setPromotionDateAction,
+  type FormState,
+} from "@/app/admin/actions";
 import { useLocale } from "@/components/locale-provider";
 import { ClassLinks } from "./assignments";
 import { StudentsTable, type StudentListItem } from "./students-list";
-import { BTN_DANGER, BTN_PRIMARY, BTN_SECONDARY, Card, ErrorNote, Field, FOCUS, formatWhen, INPUT, LoginSlips, PageHeader, SavedNote, useStaffCopy } from "./ui";
+import {
+  BTN_DANGER,
+  BTN_PRIMARY,
+  BTN_SECONDARY,
+  Card,
+  ErrorNote,
+  Field,
+  FOCUS,
+  formatWhen,
+  INPUT,
+  LoginSlips,
+  PageHeader,
+  SavedNote,
+  useStaffCopy,
+} from "./ui";
 
 export type StaffItem = {
   id: string;
@@ -30,10 +51,18 @@ export function StaffPage({ staff, meId }: { staff: readonly StaffItem[]; meId: 
           <caption className="sr-only">{c.staff.title}</caption>
           <thead className="border-b border-line text-xs text-muted">
             <tr>
-              <th scope="col" className="px-4 py-3 font-medium">{c.staff.name}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{c.staff.username}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{c.staff.role}</th>
-              <th scope="col" className="px-4 py-3 font-medium">{c.staff.lastSignIn}</th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {c.staff.name}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {c.staff.username}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {c.staff.role}
+              </th>
+              <th scope="col" className="px-4 py-3 font-medium">
+                {c.staff.lastSignIn}
+              </th>
               <th scope="col" className="px-4 py-3 font-medium">
                 <span className="sr-only">{c.students.statusLabel}</span>
               </th>
@@ -65,7 +94,11 @@ function StaffRow({ s, isMe }: { s: StaffItem; isMe: boolean }) {
         <th scope="row" className="px-4 py-2.5 font-medium">
           {s.displayName}
           {isMe && <span className="ml-1.5 text-xs font-normal text-muted">({c.staff.you})</span>}
-          {archived && <span className="ml-2 rounded-full border border-line-strong px-2 py-0.5 text-[11px] text-muted">{c.status.archived}</span>}
+          {archived && (
+            <span className="ml-2 rounded-full border border-line-strong px-2 py-0.5 text-[11px] text-muted">
+              {c.status.archived}
+            </span>
+          )}
         </th>
         <td className="px-4 py-2.5 font-mono text-[13px]">{s.username}</td>
         <td className="px-4 py-2.5">{c.role[s.role]}</td>
@@ -85,7 +118,11 @@ function StaffRow({ s, isMe }: { s: StaffItem; isMe: boolean }) {
               <form action={archAction}>
                 <input type="hidden" name="id" value={s.id} />
                 <input type="hidden" name="archived" value={archived ? "false" : "true"} />
-                <button type="submit" disabled={archiving} className={`${archived ? BTN_SECONDARY : BTN_DANGER} min-h-9 px-3 text-xs`}>
+                <button
+                  type="submit"
+                  disabled={archiving}
+                  className={`${archived ? BTN_SECONDARY : BTN_DANGER} min-h-9 px-3 text-xs`}
+                >
                   {archived ? c.staff.restore : c.staff.archive}
                 </button>
               </form>
@@ -96,7 +133,9 @@ function StaffRow({ s, isMe }: { s: StaffItem; isMe: boolean }) {
       {(pw.password || pw.error || arch.error) && (
         <tr>
           <td colSpan={5} className="px-4 pb-4">
-            {pw.password && <LoginSlips logins={[{ username: s.username, password: pw.password, displayName: s.displayName }]} />}
+            {pw.password && (
+              <LoginSlips logins={[{ username: s.username, password: pw.password, displayName: s.displayName }]} />
+            )}
             <ErrorNote code={pw.error ?? arch.error} />
           </td>
         </tr>
@@ -121,7 +160,9 @@ function AddStaffForm({ onAnother }: { onAnother: () => void }) {
   }
   return (
     <form action={action} className="grid gap-4 sm:grid-cols-2">
-      <Field label={c.staff.name}>{(p) => <input {...p} name="displayName" required maxLength={60} className={INPUT} />}</Field>
+      <Field label={c.staff.name}>
+        {(p) => <input {...p} name="displayName" required maxLength={60} className={INPUT} />}
+      </Field>
       <Field label={c.staff.role}>
         {(p) => (
           <select {...p} name="role" defaultValue="teacher" className={INPUT}>
@@ -131,7 +172,18 @@ function AddStaffForm({ onAnother }: { onAnother: () => void }) {
         )}
       </Field>
       <Field label={c.staff.username} hint={c.form.usernameHint.split(".")[0] + "."}>
-        {(p) => <input {...p} name="username" required autoCapitalize="none" autoCorrect="off" spellCheck={false} maxLength={32} className={`${INPUT} font-mono`} />}
+        {(p) => (
+          <input
+            {...p}
+            name="username"
+            required
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+            maxLength={32}
+            className={`${INPUT} font-mono`}
+          />
+        )}
       </Field>
       <Field label={c.form.password} hint={c.form.staffPasswordHint} optional>
         {(p) => <input {...p} name="password" autoComplete="new-password" className={`${INPUT} font-mono`} />}
@@ -147,7 +199,13 @@ function AddStaffForm({ onAnother }: { onAnother: () => void }) {
   );
 }
 
-export function SettingsPage({ promotion, yearLabel }: { promotion: { month: number; day: number }; yearLabel: string }) {
+export function SettingsPage({
+  promotion,
+  yearLabel,
+}: {
+  promotion: { month: number; day: number };
+  yearLabel: string;
+}) {
   const c = useStaffCopy();
   const [date, dateAction, savingDate] = useActionState<FormState, FormData>(setPromotionDateAction, {});
   const [run, runAction, running] = useActionState<FormState>(runPromotionAction, {});
@@ -155,9 +213,24 @@ export function SettingsPage({ promotion, yearLabel }: { promotion: { month: num
     <>
       <PageHeader title={c.settings.title} lead={c.overview.year(yearLabel)} />
       <Card title={c.settings.promotionTitle} lead={c.settings.promotionLead} className="max-w-2xl">
-        <form key={`${promotion.month}-${promotion.day}`} action={dateAction} className="flex flex-wrap items-end gap-3">
+        <form
+          key={`${promotion.month}-${promotion.day}`}
+          action={dateAction}
+          className="flex flex-wrap items-end gap-3"
+        >
           <Field label={c.settings.day}>
-            {(p) => <input {...p} name="day" type="number" min={1} max={31} required defaultValue={promotion.day} className={`${INPUT} w-24`} />}
+            {(p) => (
+              <input
+                {...p}
+                name="day"
+                type="number"
+                min={1}
+                max={31}
+                required
+                defaultValue={promotion.day}
+                className={`${INPUT} w-24`}
+              />
+            )}
           </Field>
           <Field label={c.settings.month}>
             {(p) => (
@@ -199,40 +272,91 @@ export function SettingsPage({ promotion, yearLabel }: { promotion: { month: num
 
 const STANDARDS = [4, 5, 6, 7, 8, 9, 10, 11, 12];
 
-export function TeacherClassesPage({ counts }: { counts: Record<number, number> }) {
+export function TeacherClassesPage({
+  counts,
+  todos,
+}: {
+  counts: Record<number, number>;
+  todos: Record<number, { open: number; toMark: number }>;
+}) {
   const c = useStaffCopy();
+  const SMALL =
+    "inline-flex min-h-11 items-center gap-1.5 rounded-xl px-3 text-sm text-muted transition-colors hover:bg-violet/[0.08] hover:text-text";
   return (
     <>
       <PageHeader title={c.teacher.title} lead={c.teacher.lead} />
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {STANDARDS.map((n) => (
-          <li key={n} className="flex flex-col gap-4 rounded-2xl border border-line bg-surface/80 p-5">
-            <div className="flex items-baseline justify-between">
-              <h2 className="font-display text-xl font-semibold">{c.classN(n)}</h2>
-              <span className="text-sm text-muted">{c.count(counts[n] ?? 0)}</span>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Link href={`/m/learn?class=${n}`} className={BTN_PRIMARY}>
-                <BookOpen size={18} aria-hidden />
-                {c.teacher.openLessons}
-              </Link>
-              <Link href={`/teacher/class/${n}`} className={BTN_SECONDARY}>
-                <Users size={18} aria-hidden />
-                {c.teacher.seeStudents}
-              </Link>
-            </div>
-          </li>
-        ))}
+        {STANDARDS.map((n) => {
+          const t = todos[n] ?? { open: 0, toMark: 0 };
+          return (
+            <li key={n} className="flex flex-col gap-4 rounded-2xl border border-line bg-surface/80 p-5">
+              <div className="flex flex-col gap-2">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h2 className="font-display text-xl font-semibold">{c.classN(n)}</h2>
+                  <span className="text-sm text-muted">{c.count(counts[n] ?? 0)}</span>
+                </div>
+                {t.open + t.toMark > 0 && (
+                  <p className="flex flex-wrap gap-1.5 text-xs font-medium">
+                    {t.toMark > 0 && (
+                      <Link
+                        href={`/teacher/class/${n}/assignments`}
+                        className={`rounded-full border border-amber/50 px-2 py-0.5 text-amber hover:bg-amber/10 ${FOCUS}`}
+                      >
+                        {c.assign.toMark(t.toMark)}
+                      </Link>
+                    )}
+                    {t.open > 0 && (
+                      <span className="rounded-full border border-line-strong px-2 py-0.5 text-muted">
+                        {c.teacher.openAssignments(t.open)}
+                      </span>
+                    )}
+                  </p>
+                )}
+              </div>
+              <div className="mt-auto flex flex-col gap-2">
+                <div className="flex flex-wrap gap-2">
+                  <Link href={`/m/learn?class=${n}`} className={BTN_PRIMARY}>
+                    <BookOpen size={18} aria-hidden />
+                    {c.teacher.openLessons}
+                  </Link>
+                  <Link href={`/teacher/class/${n}`} className={BTN_SECONDARY}>
+                    <Users size={18} aria-hidden />
+                    {c.teacher.seeStudents}
+                  </Link>
+                </div>
+                <div className="-mx-1 flex flex-wrap gap-1 border-t border-line/60 pt-2">
+                  <Link href={`/teacher/class/${n}/assignments`} className={`${SMALL} ${FOCUS}`}>
+                    <ClipboardText size={16} aria-hidden />
+                    {c.assign.title}
+                  </Link>
+                  <Link href={`/teacher/class/${n}/gradebook`} className={`${SMALL} ${FOCUS}`}>
+                    <Table size={16} aria-hidden />
+                    {c.assign.gradebook}
+                  </Link>
+                </div>
+              </div>
+            </li>
+          );
+        })}
       </ul>
     </>
   );
 }
 
-export function TeacherClassStudentsPage({ standard, students }: { standard: number; students: readonly StudentListItem[] }) {
+export function TeacherClassStudentsPage({
+  standard,
+  students,
+}: {
+  standard: number;
+  students: readonly StudentListItem[];
+}) {
   const c = useStaffCopy();
   return (
     <>
-      <Link href="/teacher" className={`inline-flex min-h-11 w-fit items-center gap-2 rounded-lg text-sm text-muted hover:text-text ${FOCUS}`}>
+      <Link
+        href="/teacher"
+        className={`inline-flex min-h-11 w-fit items-center gap-2 rounded-lg text-sm text-muted hover:text-text ${FOCUS}`}
+      >
         ← {c.nav.classes}
       </Link>
       <PageHeader

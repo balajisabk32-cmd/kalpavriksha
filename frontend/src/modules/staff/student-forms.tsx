@@ -165,11 +165,18 @@ export function ImportStudentsPage() {
     startCreating(async () => {
       const logins: Login[] = [];
       const failed: { row: number; error: ErrorCode }[] = [];
-      for (let i = 0; i < ready.length; i += 50) {
-        const res = await commitImportAction(ready.slice(i, i + 50));
-        logins.push(...res.logins);
-        failed.push(...res.failed);
-        setProgress(Math.min(ready.length, i + 50));
+      let i = 0;
+      try {
+        for (; i < ready.length; i += 50) {
+          const res = await commitImportAction(ready.slice(i, i + 50));
+          logins.push(...res.logins);
+          failed.push(...res.failed);
+          setProgress(Math.min(ready.length, i + 50));
+        }
+      } catch (err) {
+        // Keep the logins already created on screen; the rest are reported as not done.
+        console.error(err);
+        failed.push(...ready.slice(i).map((r) => ({ row: r.row, error: "server" as const })));
       }
       setDone({ logins, failed });
     });

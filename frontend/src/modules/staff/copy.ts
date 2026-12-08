@@ -48,6 +48,7 @@ const en = {
   },
 
   students: {
+    capped: (n: number) => `Showing the first ${n.toLocaleString("en-IN")} students. Pick a class or search to see the rest.`,
     title: "Students",
     add: "Add a student",
     import: "Import from Excel",
@@ -165,6 +166,7 @@ const en = {
     lead: "Open any class to see its lessons or its students. Each class has its students, assignments and gradebook.",
     openLessons: "Open lessons",
     seeStudents: "Students",
+    openAssignments: (n: number) => `${n} open ${n === 1 ? "assignment" : "assignments"}`,
     studentsIn: (n: number) => `Students in Class ${n}`,
     quizzes: "Chapter quizzes",
     popQuizzes: "Pop quizzes",
@@ -318,6 +320,7 @@ const en = {
     file: "Choose a file.",
     assignment: "Give it a title, a chapter of this class, a due date and at least one question (short answers are worth 1–20 marks).",
     marks: "Each mark must be between 0 and that question's marks.",
+    date: "That date doesn't exist every year. Check the day and month (February has at most 28).",
     server: "Something went wrong. Try again.",
   },
 };
@@ -371,6 +374,7 @@ const ta: StaffCopy = {
   },
 
   students: {
+    capped: (n: number) => `முதல் ${n.toLocaleString("en-IN")} மாணவர்கள் மட்டும் காட்டப்படுகின்றனர். மீதியைப் பார்க்க ஒரு வகுப்பைத் தேர்ந்தெடுங்கள் அல்லது தேடுங்கள்.`,
     title: "மாணவர்கள்",
     add: "மாணவரைச் சேர்",
     import: "Excel-இலிருந்து சேர்",
@@ -488,6 +492,7 @@ const ta: StaffCopy = {
     lead: "எந்த வகுப்பையும் திறந்து அதன் பாடங்களையோ மாணவர்களையோ பாருங்கள். ஒவ்வொரு வகுப்புக்கும் மாணவர்கள், ஒப்படைப்புகள், மதிப்பெண் பதிவேடு உள்ளன.",
     openLessons: "பாடங்களைத் திற",
     seeStudents: "மாணவர்கள்",
+    openAssignments: (n: number) => `${n} திறந்த ஒப்படைப்புகள்`,
     studentsIn: (n: number) => `வகுப்பு ${n} மாணவர்கள்`,
     quizzes: "பாடத் தேர்வுகள்",
     popQuizzes: "காணொளி வினாக்கள்",
@@ -641,6 +646,7 @@ const ta: StaffCopy = {
     file: "ஒரு கோப்பைத் தேர்ந்தெடுங்கள்.",
     assignment: "தலைப்பு, இந்த வகுப்பின் ஒரு பாடம், கடைசி நாள், குறைந்தது ஒரு வினா தேவை (சிறு விடைக்கு 1–20 மதிப்பெண்).",
     marks: "ஒவ்வொரு மதிப்பெண்ணும் 0 முதல் அந்த வினாவின் மதிப்பெண் வரை இருக்க வேண்டும்.",
+    date: "இந்தத் தேதி ஒவ்வோர் ஆண்டும் இருக்காது. நாளையும் மாதத்தையும் சரிபாருங்கள் (பிப்ரவரியில் அதிகபட்சம் 28).",
     server: "ஏதோ தவறு நடந்தது. மீண்டும் முயலுங்கள்.",
   },
 };

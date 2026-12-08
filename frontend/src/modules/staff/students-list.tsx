@@ -133,9 +133,11 @@ function Chip({ tone, children }: { tone: "muted" | "danger" | "amber"; children
 export function StudentsPage({
   students,
   filter,
+  capped = false,
 }: {
   students: readonly StudentListItem[];
   filter: { standard: number | null; status: "active" | "archived"; q: string };
+  capped?: boolean;
 }) {
   const c = useStaffCopy();
   return (
@@ -186,6 +188,7 @@ export function StudentsPage({
         </button>
       </form>
 
+      {capped && <p role="status" className="text-sm text-amber">{c.students.capped(students.length)}</p>}
       <StudentsTable students={students} admin />
     </>
   );

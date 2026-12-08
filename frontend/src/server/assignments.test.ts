@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { createAssignment, gradebook, markSubmission, scoreOf, studentAssignments, submitAssignment } from "./assignments";
+import { classTodos, createAssignment, gradebook, markSubmission, scoreOf, studentAssignments, submitAssignment } from "./assignments";
 import { createDatabase, type Database } from "./db/connect";
 import { createStaff, createStudent } from "./people";
 import { placeItem, savePracticeSet, setSubjectPublished, type StoredSet } from "./practice";
@@ -78,5 +78,14 @@ describe("assignments", () => {
     expect(byName.Ravi!.cells).toEqual([{ percent: 79, pending: false, late: false }]);
     expect(byName.Ravi!.average).toBe(79);
     expect(byName.Meena!.cells).toEqual(["na"]);
+  });
+
+  it("counts open assignments and answers waiting for marking per class", async () => {
+    const { a, en } = await setup();
+    expect(await classTodos(db)).toEqual({ 10: { open: 1, toMark: 0 } });
+    const sub = await submitAssignment(db, en, a.id, ["b", "a", "b", "A relation is a set of pairs."]);
+    expect(await classTodos(db)).toEqual({ 10: { open: 1, toMark: 1 } });
+    await markSubmission(db, sub!.id, [null, null, null, 3], "");
+    expect(await classTodos(db, new Date(Date.now() + 2 * 86_400_000))).toEqual({}); // marked, and past due
   });
 });
