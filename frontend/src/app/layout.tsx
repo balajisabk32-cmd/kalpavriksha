@@ -25,7 +25,6 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   applicationName: "Kalpavriksha",
-  alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: "Kalpavriksha", title: TITLE, description: DESCRIPTION, url: "/", locale: "en_IN", alternateLocale: ["ta_IN"] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
