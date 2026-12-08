@@ -462,3 +462,20 @@ export const assignmentSubmissions = pgTable(
   },
   (t) => [unique("assignment_submissions_once").on(t.assignmentId, t.userId), index("assignment_submissions_user_idx").on(t.userId)],
 );
+
+// ---------------------------------------------------------------------------
+// AI tutor
+// ---------------------------------------------------------------------------
+
+/** Messages each user sent to the AI tutor per day (India time), for the free daily limit. */
+export const tutorUsage = pgTable(
+  "tutor_usage",
+  {
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    day: text("day").notNull(),
+    count: integer("count").notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.day] })],
+);

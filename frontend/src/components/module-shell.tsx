@@ -12,6 +12,7 @@ import { useSessionUser } from "@/components/session-user";
 import { useProgress } from "@/components/progress-store";
 import { SoundToggle } from "@/components/sound-toggle";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { TutorChat } from "@/components/tutor-chat";
 import { BAND_INFO } from "@/lib/bands";
 import { bandOf, localDay, streak, type Band, type Profile } from "@/lib/progress";
 import { MODULES, type KalpaModule } from "@/modules/registry";
@@ -184,6 +185,7 @@ export function ModuleShell({
           )}
         </main>
       </div>
+      {session.status === "ready" && <TutorChat />}
     </div>
   );
 }
