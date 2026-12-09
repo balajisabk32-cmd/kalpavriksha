@@ -4,6 +4,7 @@ import { getSessionUser } from "@/server/auth/current-user";
 import { findSubject } from "@/server/content";
 import { getDb } from "@/server/db";
 import { practiceForSubject, practiceSubjects } from "@/server/practice";
+import { cachedJson } from "@/server/etag";
 
 /**
  * A subject's exercises in textbook order, with the student's progress.
@@ -24,7 +25,7 @@ export async function GET(request: Request) {
     const all = await practiceSubjects(await getDb(), { standard, medium, userId: user.id, drafts: user.role !== "student" });
     // Class 11–12 students see only their stream's subjects (and the languages).
     const subjects = all.filter((s) => inStream(s.subjectId, user.student?.groupId));
-    return Response.json({ standard, medium, subjects }, { headers: { "Cache-Control": "private, no-store" } });
+    return cachedJson(request, { standard, medium, subjects });
   }
   const subject = findSubject(subjectId);
   if (!subject) return Response.json({ error: "not_found" }, { status: 404 });
@@ -39,10 +40,7 @@ export async function GET(request: Request) {
     drafts: user.role !== "student",
     appChapterId: url.searchParams.get("chapter") ?? undefined,
   });
-  return Response.json(
-    { subject: { id: subjectId, name: subject.name, standard }, medium, single: Boolean(subjectLanguage(subjectId)), chapters },
-    { headers: { "Cache-Control": "private, no-store" } },
-  );
+  return cachedJson(request, { subject: { id: subjectId, name: subject.name, standard }, medium, single: Boolean(subjectLanguage(subjectId)), chapters });
 }
 
 function inStream(subjectId: string, groupId: string | null | undefined): boolean {

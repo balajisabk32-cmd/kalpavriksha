@@ -72,6 +72,8 @@ export type Progress = {
   /** Best quiz result as a whole percentage. */
   readonly quizBest: number;
   readonly activities: readonly Activity[];
+  /** Ids of deleted activities, kept so a delete wins when devices merge. */
+  readonly removedActivities: readonly string[];
   /** Local dates (YYYY-MM-DD) on which the student earned anything. */
   readonly activeDays: readonly string[];
   /** Spaced-review state per practice question id (Daily 5 and the mistake notebook). */
@@ -105,6 +107,7 @@ export const EMPTY_PROGRESS: Progress = {
   songsHeard: [],
   quizBest: 0,
   activities: [],
+  removedActivities: [],
   activeDays: [],
   review: {},
   analogyVotes: {},
@@ -181,7 +184,11 @@ export function logActivity(p: Progress, activity: Activity, today: string): Pro
 }
 
 export function removeActivity(p: Progress, id: string): Progress {
-  return { ...p, activities: p.activities.filter((a) => a.id !== id) };
+  return {
+    ...p,
+    activities: p.activities.filter((a) => a.id !== id),
+    removedActivities: [...p.removedActivities, id].slice(-200),
+  };
 }
 
 export function setProfile(p: Progress, profile: Profile | null): Progress {
@@ -416,6 +423,7 @@ export function parseProgress(raw: unknown): Progress {
     activities: Array.isArray(raw.activities)
       ? raw.activities.map(parseActivity).filter((a): a is Activity => a !== null)
       : [],
+    removedActivities: strings(raw.removedActivities),
     activeDays: strings(raw.activeDays),
     review: parseReview(raw.review),
     analogyVotes: parseVotes(raw.analogyVotes),
@@ -435,14 +443,22 @@ const union = (a: readonly string[], b: readonly string[]) => [...new Set([...a,
 export function mergeProgress(local: Progress, remote: Progress): Progress {
   const activities = new Map(remote.activities.map((a) => [a.id, a]));
   for (const a of local.activities) activities.set(a.id, a);
+  const removedActivities = union(remote.removedActivities, local.removedActivities).slice(-200);
+  const removed = new Set(removedActivities);
+  // A new phone has no "last lesson" yet: take the one saved from the other device.
+  const profile =
+    local.profile && !local.profile.lastAccessed && remote.profile?.lastAccessed
+      ? { ...local.profile, lastAccessed: remote.profile.lastAccessed }
+      : (local.profile ?? remote.profile);
   return {
     version: 1,
-    profile: local.profile ?? remote.profile,
+    profile,
     xp: Math.max(local.xp, remote.xp),
     lessonsDone: union(remote.lessonsDone, local.lessonsDone),
     songsHeard: union(remote.songsHeard, local.songsHeard),
     quizBest: Math.max(local.quizBest, remote.quizBest),
-    activities: [...activities.values()],
+    activities: [...activities.values()].filter((a) => !removed.has(a.id)),
+    removedActivities,
     activeDays: union(remote.activeDays, local.activeDays).sort(),
     review: { ...remote.review, ...local.review },
     analogyVotes: { ...remote.analogyVotes, ...local.analogyVotes },

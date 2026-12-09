@@ -413,7 +413,7 @@ function Stickers({
             key={a}
             style={{ "--area": info.color } as React.CSSProperties}
             className={`flex flex-col items-center gap-1.5 rounded-2xl border p-3 text-center transition-all ${
-              count ? "border-[var(--area)] bg-[color-mix(in_srgb,var(--area)_14%,transparent)]" : "border-dashed border-line-strong opacity-60"
+              count ? "border-[var(--area)] bg-[color-mix(in_srgb,var(--area)_14%,transparent)]" : "border-dashed border-line-strong"
             }`}
           >
             <Glyph size={32} weight={count ? "fill" : "duotone"} className="text-[var(--area)]" aria-hidden />
@@ -641,12 +641,12 @@ export function GrowScreen({ band }: { band: Band }) {
               <li
                 key={id}
                 className={`flex flex-col items-center gap-2 rounded-2xl border p-4 text-center ${
-                  got ? "pop-in border-amber/40 bg-amber/[0.08]" : "border-line opacity-55"
+                  got ? "pop-in border-amber/40 bg-amber/[0.08]" : "border-dashed border-line-strong"
                 }`}
               >
                 <span
                   className={`relative grid size-14 place-items-center rounded-full ${
-                    got ? "bg-amber/20 text-amber shadow-[0_0_30px_-6px_rgb(251_191_36/0.7)]" : "bg-white/[0.04] text-muted"
+                    got ? "bg-amber/20 text-amber shadow-[0_0_30px_-6px_rgb(251_191_36/0.7)]" : "bg-line text-muted"
                   }`}
                 >
                   <Glyph size={28} weight={got ? "fill" : "duotone"} aria-hidden />

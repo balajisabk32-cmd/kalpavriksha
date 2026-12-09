@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { isCalm } from "@/lib/comfort";
 
 /**
  * Liquid glass surface.
@@ -321,11 +322,32 @@ export function LiquidGlassSurface({
   const wrapRef = useRef<HTMLDivElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [ready, setReady] = useState(false);
+  // WebGL starts only once the panel nears the screen: a long chapter list
+  // would otherwise open more contexts at once than the browser allows.
+  const [seen, setSeen] = useState(false);
+
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    const root = document.documentElement;
+    // Low-end device or calm mode: the CSS body alone is the glass.
+    if (!wrap || root.dataset.lite === "true" || isCalm()) return;
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setSeen(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "200px" },
+    );
+    io.observe(wrap);
+    return () => io.disconnect();
+  }, []);
 
   useEffect(() => {
     const wrap = wrapRef.current;
     const canvas = canvasRef.current;
-    if (!wrap || !canvas) return;
+    if (!seen || !wrap || !canvas) return;
 
     const gl = canvas.getContext("webgl", {
       alpha: true,
@@ -485,8 +507,13 @@ export function LiquidGlassSurface({
     // Scrolling moves the panel over the fixed backdrop, so re-sample the
     // mapping every frame; the texture itself stays put.
     let scrollFrame = 0;
+    let onScreen = true;
+    const visibility = new IntersectionObserver(([entry]) => {
+      onScreen = entry?.isIntersecting ?? true;
+    });
+    visibility.observe(wrap);
     const onScroll = () => {
-      if (scrollFrame) return;
+      if (scrollFrame || !onScreen) return;
       scrollFrame = window.requestAnimationFrame(() => {
         scrollFrame = 0;
         draw();
@@ -530,6 +557,7 @@ export function LiquidGlassSurface({
     return () => {
       alive = false;
       observer.disconnect();
+      visibility.disconnect();
       resizeObserver.disconnect();
       window.removeEventListener("scroll", onScroll);
       window.cancelAnimationFrame(frame);
@@ -540,7 +568,7 @@ export function LiquidGlassSurface({
       gl.deleteBuffer(texcoordBuffer);
       gl.deleteProgram(program);
     };
-  }, [radius]);
+  }, [radius, seen]);
 
   return (
     <div

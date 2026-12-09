@@ -114,7 +114,7 @@ function useJson<T>(url: string | null) {
   useEffect(() => {
     if (!url) return;
     let alive = true;
-    fetch(url, { cache: "no-store" })
+    fetch(url, { cache: "no-cache" })
       .then(async (r) => {
         if (!r.ok) throw new Error(String(r.status));
         const data = (await r.json()) as T;

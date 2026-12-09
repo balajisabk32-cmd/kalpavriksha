@@ -21,7 +21,7 @@ export function LessonExercises({ chapterId }: { chapterId: string }) {
 
   useEffect(() => {
     let alive = true;
-    fetch(`/api/practice?subject=${encodeURIComponent(subjectId)}&chapter=${encodeURIComponent(chapterId)}`, { cache: "no-store" })
+    fetch(`/api/practice?subject=${encodeURIComponent(subjectId)}&chapter=${encodeURIComponent(chapterId)}`, { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : { chapters: [] }))
       .then((d: { chapters: Chapter[] }) => alive && setChapters(d.chapters))
       .catch(() => alive && setChapters([]));
