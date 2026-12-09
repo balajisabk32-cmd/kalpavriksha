@@ -2,7 +2,7 @@
 
 import { Eye, EyeSlash, SignIn, WarningCircle } from "@phosphor-icons/react/ssr";
 import Link from "next/link";
-import { useActionState, useState } from "react";
+import { useActionState, useEffect, useState } from "react";
 import { BrandMark } from "@/components/brand-mark";
 import { LangSelect } from "@/components/landing/lang-select";
 import { useLocale } from "@/components/locale-provider";
@@ -61,6 +61,14 @@ export function SignInForm({ next }: { next: string }) {
   const [state, action, pending] = useActionState<SignInState, FormData>(signInAction, {});
   const [showPassword, setShowPassword] = useState(false);
   const errorId = "sign-in-error";
+
+  // Back from here goes to the landing page, never into the app pages left behind by signing out.
+  useEffect(() => {
+    if (!window.history.state?.kvSignIn) window.history.pushState({ ...window.history.state, kvSignIn: true }, "");
+    const onPop = () => window.location.replace("/");
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
   return (
     <div className="relative isolate flex min-h-[100dvh] flex-col bg-bg text-text">

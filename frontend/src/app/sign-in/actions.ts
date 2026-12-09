@@ -2,7 +2,7 @@
 
 import { cookies } from "next/headers";
 import { redirect, RedirectType } from "next/navigation";
-import { clearSessionCookie, getSessionUser, homeFor, safeNext, setSessionCookie } from "@/server/auth/current-user";
+import { clearSessionCookie, homeFor, safeNext, setSessionCookie } from "@/server/auth/current-user";
 import { authenticate, createSession, deleteSession, SESSION_COOKIE } from "@/server/auth/session";
 import { getDb } from "@/server/db";
 
@@ -32,10 +32,9 @@ export async function signInAction(_prev: SignInState, form: FormData): Promise<
 }
 
 export async function signOutAction() {
-  const user = await getSessionUser();
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   if (token) await deleteSession(await getDb(), token);
   await clearSessionCookie();
-  // Students go to the landing page; teachers and admins straight back to the sign-in form.
-  redirect(user && user.role !== "student" ? "/sign-in" : "/", RedirectType.replace);
+  // Everyone goes to the sign-in form; Back from there goes to the landing page (sign-in-form.tsx).
+  redirect("/sign-in", RedirectType.replace);
 }

@@ -16,7 +16,6 @@ import { useLocale } from "@/components/locale-provider";
 import type { Band } from "@/lib/progress";
 import type { LearningTrackStats } from "@/lib/learning-track";
 import { GROW_COPY } from "./content";
-import { LiquidGlassSurface } from "@/components/liquid-glass-surface";
 
 export function LearningTrackCard({
   stats,
@@ -32,9 +31,9 @@ export function LearningTrackCard({
   const c = GROW_COPY[locale];
 
   return (
-    <LiquidGlassSurface
-      radius={28}
-      className="relative overflow-hidden border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-7"
+    <section
+
+      className="relative overflow-hidden rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-7"
     >
       {/* Background ambient radial glow */}
       <div
@@ -49,7 +48,7 @@ export function LearningTrackCard({
             <span className="grid size-8 place-items-center rounded-xl bg-violet/20 text-violet">
               <GraduationCap size={20} weight="fill" />
             </span>
-            <h2 className="font-display text-base sm:text-lg lg:text-xl font-bold tracking-wide text-slate-900 dark:text-white">
+            <h2 className="font-headline text-lg font-semibold tracking-[-0.01em] sm:text-xl">
               {c.learningTrackTitle}
             </h2>
           </div>
@@ -170,7 +169,7 @@ export function LearningTrackCard({
 
       {/* Recommended / Last Accessed Chapter Banner */}
       {(stats.lastAccessed || stats.nextRecommendedChapter) && (
-        <div className="relative mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-line-strong bg-white/[0.03] p-4 transition-colors hover:bg-white/[0.05]">
+        <div className="relative mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-line-strong bg-surface-2 p-4 transition-colors hover:bg-surface-2">
           <div className="flex items-center gap-3">
             <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-violet-deep text-violet-ink">
               <BookOpen size={20} weight="duotone" />
@@ -218,7 +217,7 @@ export function LearningTrackCard({
               <div
                 key={sub.id}
                 style={{ "--subj": sub.accent } as React.CSSProperties}
-                className="group flex flex-col justify-between rounded-2xl border border-line bg-surface-2/70 p-3.5 transition-all hover:border-[var(--subj)] hover:bg-white/[0.04]"
+                className="group flex flex-col justify-between rounded-2xl border border-line bg-surface-2/70 p-3.5 transition-all hover:border-[var(--subj)] hover:bg-surface-2"
               >
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0 flex-1">
@@ -235,7 +234,7 @@ export function LearningTrackCard({
                         ? "border border-emerald/40 bg-emerald/10 text-emerald"
                         : sub.completedChapters > 0
                           ? "border border-violet/40 bg-violet/10 text-violet"
-                          : "border border-line bg-white/[0.02] text-muted"
+                          : "border border-line bg-surface-2 text-muted"
                     }`}
                   >
                     {sub.isComplete
@@ -264,10 +263,10 @@ export function LearningTrackCard({
       </div>
 
       {/* Holistic Synergy Note */}
-      <div className="relative mt-6 flex items-start gap-3 rounded-2xl border border-line bg-white/[0.02] p-4 text-[12.5px] text-muted">
+      <div className="relative mt-6 flex items-start gap-3 rounded-2xl border border-line bg-surface-2 p-4 text-[12.5px] text-muted">
         <Sparkle size={18} weight="fill" className="text-violet shrink-0 mt-0.5" />
         <p className="leading-relaxed">{c.academicsContributionHint}</p>
       </div>
-    </LiquidGlassSurface>
+    </section>
   );
 }

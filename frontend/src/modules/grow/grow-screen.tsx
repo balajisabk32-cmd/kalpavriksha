@@ -11,6 +11,7 @@ import { StandardSwitcherModal } from "@/components/standard-switcher-modal";
 import { authService } from "@/lib/auth-service";
 import { getLearningTrackStats, resolveTrackStandard } from "@/lib/learning-track";
 import { useStandardOutline } from "@/lib/curriculum-client";
+import { filterSubjectsByGroup } from "@/lib/curriculum";
 import {
   AREAS,
   XP,
@@ -26,7 +27,6 @@ import {
 } from "@/lib/progress";
 import { AREA_INFO, BADGE_INFO, GROW_COPY } from "./content";
 import { LearningTrackCard } from "./learning-track-card";
-import { LiquidGlassSurface } from "@/components/liquid-glass-surface";
 
 /** Fixed precision so server and browser render identical SVG attributes. */
 const round = (n: number) => Math.round(n * 100) / 100;
@@ -178,7 +178,7 @@ function GrowthTree({
           ry="102"
           fill="none"
           stroke="currentColor"
-          className="text-purple-600/30 dark:text-purple-300/25"
+          className="text-violet/30"
           strokeWidth="1.2"
           strokeDasharray="4 8"
         />
@@ -446,11 +446,11 @@ function ActivityForm({ band }: { band: Band }) {
   };
 
   return (
-    <LiquidGlassSurface
-      radius={24}
-      className="flex flex-col gap-4 border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-6"
+    <section
+
+      className="flex flex-col gap-4 rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-6"
     >
-      <h2 className="font-display text-base sm:text-lg lg:text-xl font-bold tracking-wide text-slate-900 dark:text-white">{c.logTitle}</h2>
+      <h2 className="font-headline text-lg font-semibold tracking-[-0.01em] sm:text-xl">{c.logTitle}</h2>
       <fieldset>
         <legend className="font-mono text-[11.5px] uppercase tracking-[0.12em] text-muted">{c.areaLabel}</legend>
         <div className="mt-2 grid grid-cols-3 gap-1.5">
@@ -461,7 +461,7 @@ function ActivityForm({ band }: { band: Band }) {
               <label
                 key={a}
                 style={{ "--area": info.color } as React.CSSProperties}
-                className="flex cursor-pointer flex-col items-center gap-1 rounded-xl border border-line px-1 py-2.5 text-center text-[12px] text-muted transition-colors hover:bg-white/[0.05] has-[:checked]:border-[var(--area)] has-[:checked]:bg-[color-mix(in_srgb,var(--area)_14%,transparent)] has-[:checked]:text-text has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-violet"
+                className="flex cursor-pointer flex-col items-center gap-1 rounded-xl border border-line px-1 py-2.5 text-center text-[12px] text-muted transition-colors hover:bg-surface-2 has-[:checked]:border-[var(--area)] has-[:checked]:bg-[color-mix(in_srgb,var(--area)_14%,transparent)] has-[:checked]:text-text has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-violet"
               >
                 <input type="radio" name="area" value={a} checked={area === a} onChange={() => setArea(a)} className="sr-only" />
                 <Glyph size={band === "junior" ? 24 : 20} weight="duotone" className="text-[var(--area)]" aria-hidden />
@@ -510,7 +510,7 @@ function ActivityForm({ band }: { band: Band }) {
           )}
         </button>
       </div>
-    </LiquidGlassSurface>
+    </section>
   );
 }
 
@@ -526,8 +526,14 @@ export function GrowScreen({ band }: { band: Band }) {
 
   const [switcherOpen, setSwitcherOpen] = useState(false);
   const isStaff = useIsStaff();
-  const trackOutline = useStandardOutline(resolveTrackStandard(progress));
-  const trackSubjects = trackOutline.status === "ready" ? trackOutline.data.subjects : null;
+  const trackStandard = resolveTrackStandard(progress);
+  const trackOutline = useStandardOutline(trackStandard);
+  // Class 11–12: a student's track is their stream's subjects; staff see every subject.
+  const trackSubjects = useMemo(() => {
+    if (trackOutline.status !== "ready") return null;
+    const all = trackOutline.data.subjects;
+    return trackStandard >= 11 && !isStaff ? filterSubjectsByGroup(all, progress.profile?.seniorGroup, true) : all;
+  }, [trackOutline, trackStandard, isStaff, progress.profile?.seniorGroup]);
   const learningStats = useMemo(
     () => getLearningTrackStats(progress, () => trackSubjects ?? []),
     [progress, trackSubjects],
@@ -551,13 +557,13 @@ export function GrowScreen({ band }: { band: Band }) {
       />
 
       <div className={`grid gap-4 ${band === "junior" ? "lg:grid-cols-[1.3fr_1fr]" : "lg:grid-cols-[1.1fr_1fr]"}`}>
-        <LiquidGlassSurface
-          radius={28}
-          className="border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 p-5 sm:p-6 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] flex flex-col justify-between"
+        <section
+
+          className="rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-6 flex flex-col justify-between"
         >
           <div>
-            <h2 className="font-display text-xl sm:text-2xl tracking-[-0.02em] text-slate-900 dark:text-white">{c.treeTitle}</h2>
-            <p className="mt-1 font-mono text-[12.5px] font-medium text-slate-600 dark:text-purple-200/80">
+            <h2 className="font-display text-xl sm:text-2xl tracking-[-0.02em] text-text">{c.treeTitle}</h2>
+            <p className="mt-1 font-mono text-[12.5px] font-medium text-muted">
               {c.leaves(totalLeaves, progress.lessonsDone.length)}
             </p>
           </div>
@@ -569,9 +575,9 @@ export function GrowScreen({ band }: { band: Band }) {
               big={band === "junior"}
             />
           </div>
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl border border-purple-200/60 dark:border-white/5 bg-purple-50/50 dark:bg-white/[0.02] px-3 py-2.5">
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 rounded-2xl border border-line bg-surface-2 px-3 py-2.5">
             {AREAS.map((a) => (
-              <span key={a} className="flex items-center gap-1.5 text-[12px] font-medium text-slate-700 dark:text-purple-200/80">
+              <span key={a} className="flex items-center gap-1.5 text-[12px] font-medium text-muted">
                 <span
                   className="size-2.5 rounded-full ring-1 ring-black/15 dark:ring-white/20 shrink-0"
                   style={{ background: AREA_INFO[a].color }}
@@ -581,15 +587,15 @@ export function GrowScreen({ band }: { band: Band }) {
               </span>
             ))}
           </div>
-        </LiquidGlassSurface>
+        </section>
 
         <div className="flex flex-col gap-4">
           <ActivityForm band={band} />
-          <LiquidGlassSurface
-            radius={24}
-            className="border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-6"
+          <section
+
+            className="rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-6"
           >
-            <h2 className="font-display text-base sm:text-lg lg:text-xl font-bold tracking-wide text-slate-900 dark:text-white">{band === "junior" ? c.stickersTitle : c.skillsTitle}</h2>
+            <h2 className="font-headline text-lg font-semibold tracking-[-0.01em] sm:text-xl">{band === "junior" ? c.stickersTitle : c.skillsTitle}</h2>
             <div className="mt-4">
               {band === "junior" ? (
                 <Stickers
@@ -617,7 +623,7 @@ export function GrowScreen({ band }: { band: Band }) {
                 </p>
               </div>
             )}
-          </LiquidGlassSurface>
+          </section>
         </div>
       </div>
 
@@ -628,11 +634,11 @@ export function GrowScreen({ band }: { band: Band }) {
         onOpenStandardSwitcher={isStaff ? () => setSwitcherOpen(true) : undefined}
       />
 
-      <LiquidGlassSurface
-        radius={28}
-        className="border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-6"
+      <section
+
+        className="rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-6"
       >
-        <h2 className="font-display text-base sm:text-lg lg:text-xl font-bold tracking-wide text-slate-900 dark:text-white">{c.badgesTitle}</h2>
+        <h2 className="font-headline text-lg font-semibold tracking-[-0.01em] sm:text-xl">{c.badgesTitle}</h2>
         <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-7">
           {earned.map(({ id, earned: got }) => {
             const info = BADGE_INFO[id];
@@ -658,13 +664,13 @@ export function GrowScreen({ band }: { band: Band }) {
             );
           })}
         </ul>
-        </LiquidGlassSurface>
+        </section>
 
-      <LiquidGlassSurface
-        radius={28}
-        className="border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-6"
+      <section
+
+        className="rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-6"
       >
-        <h2 className="font-display text-base sm:text-lg lg:text-xl font-bold tracking-wide text-slate-900 dark:text-white">{band === "senior" ? c.portfolio : c.recent}</h2>
+        <h2 className="font-headline text-lg font-semibold tracking-[-0.01em] sm:text-xl">{band === "senior" ? c.portfolio : c.recent}</h2>
         {progress.activities.length === 0 ? (
           <p className="mt-3 text-[14px] text-muted">{c.empty}</p>
         ) : (
@@ -699,7 +705,7 @@ export function GrowScreen({ band }: { band: Band }) {
             })}
           </ul>
         )}
-      </LiquidGlassSurface>
+      </section>
     </div>
   );
 }

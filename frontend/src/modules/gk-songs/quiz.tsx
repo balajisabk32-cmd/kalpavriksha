@@ -21,7 +21,6 @@ import { useLocale } from "@/components/locale-provider";
 import { updateProgress, useProgress } from "@/components/progress-store";
 import { cue } from "@/lib/feedback";
 import { XP, localDay, recordQuiz, type Band } from "@/lib/progress";
-import { LiquidGlassSurface } from "@/components/liquid-glass-surface";
 import {
   bandToGkLevel,
   GK_COPY,
@@ -207,7 +206,7 @@ export function Quiz({
                     <LevelIcon name={cfg.iconName} className="size-4" />
                     <span>{cfg.badge[locale]}</span>
                   </span>
-                  <span className="rounded-full bg-white/[0.08] px-2 py-0.5 font-mono text-[10.5px] text-muted">
+                  <span className="rounded-full bg-surface-2 px-2 py-0.5 font-mono text-[10.5px] text-muted">
                     {qCount} Qs · {timerText}
                   </span>
                 </div>
@@ -238,9 +237,9 @@ export function Quiz({
       {/* PHASE 1: INTRO SCREEN */}
       {phase === "intro" && (
         <div style={{ "--lvl-accent": levelInfo.accent } as React.CSSProperties}>
-          <LiquidGlassSurface
-            radius={28}
-            className="fade-up relative flex flex-col items-center overflow-hidden border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] px-6 py-12 text-center sm:py-16"
+          <section
+
+            className="fade-up relative flex flex-col items-center overflow-hidden rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] px-6 py-12 text-center sm:py-16"
           >
           <div
             aria-hidden
@@ -291,17 +290,16 @@ export function Quiz({
             <span>{c.startQuiz} ({levelInfo.name[locale]})</span>
             <ArrowRight size={16} />
           </button>
-        </LiquidGlassSurface>
+        </section>
         </div>
       )}
 
       {/* PHASE 2: PLAYING QUIZ */}
       {phase === "play" && question && (
         <div style={{ "--lvl-accent": levelInfo.accent } as React.CSSProperties}>
-          <LiquidGlassSurface
+          <section
             key={step}
-            radius={28}
-            className="fade-up border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] p-5 sm:p-8"
+            className="fade-up rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] p-5 sm:p-8"
           >
           {/* Header with Level & Progress */}
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -349,14 +347,14 @@ export function Quiz({
                       : "bg-danger"
                     : i === step
                       ? "bg-[var(--lvl-accent)] shadow-[0_0_8px_var(--lvl-accent)]"
-                      : "bg-white/[0.08]"
+                      : "bg-surface-2"
                 }`}
               />
             ))}
           </div>
 
           {seconds !== null && !answered && (
-            <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/[0.05]" aria-hidden>
+            <div className="mt-2 h-1 overflow-hidden rounded-full bg-surface-2" aria-hidden>
               <div
                 className="h-full rounded-full bg-[var(--lvl-accent)] transition-[width] duration-1000 ease-linear"
                 style={{ width: `${(left / seconds) * 100}%` }}
@@ -365,7 +363,7 @@ export function Quiz({
           )}
 
           {/* Question Title */}
-          <h2 className="mt-6 font-serif text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-slate-900 dark:text-white text-balance">
+          <h2 className="mt-6 font-serif text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-text text-balance">
             {question.q[locale]}
           </h2>
 
@@ -388,7 +386,7 @@ export function Quiz({
                         ? "shake border-danger bg-danger/12"
                         : answered
                           ? "border-line opacity-45"
-                          : "border-line bg-white/[0.03] hover:-translate-y-0.5 hover:border-[var(--tint)] hover:bg-white/[0.06]"
+                          : "border-line bg-surface-2 hover:-translate-y-0.5 hover:border-[var(--tint)] hover:bg-surface-2"
                   }`}
                 >
                   <span
@@ -444,7 +442,7 @@ export function Quiz({
               </button>
             </div>
           )}
-        </LiquidGlassSurface>
+        </section>
         </div>
       )}
 
@@ -457,9 +455,9 @@ export function Quiz({
 
           return (
             <div className="fade-up flex flex-col gap-4" style={{ "--lvl-accent": levelInfo.accent } as React.CSSProperties}>
-              <LiquidGlassSurface
-                radius={28}
-                className="relative flex flex-col items-center overflow-hidden border border-purple-200/70 dark:border-white/10 bg-white/75 dark:bg-[#0d0720]/80 shadow-[0_12px_36px_-10px_rgba(0,0,0,0.06)] dark:shadow-[0_20px_50px_-15px_rgba(0,0,0,0.7)] px-6 py-12 text-center"
+              <section
+
+                className="relative flex flex-col items-center overflow-hidden rounded-3xl border border-line bg-surface shadow-[0_1px_2px_rgb(24_18_43/0.06)] px-6 py-12 text-center"
               >
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--lvl-accent)]/40 bg-[color-mix(in_srgb,var(--lvl-accent)_15%,transparent)] px-3 py-1 font-mono text-xs font-semibold text-[var(--lvl-accent)] mb-4">
                   <LevelIcon name={levelInfo.iconName} className="size-3.5" />
@@ -493,7 +491,7 @@ export function Quiz({
                   <button
                     type="button"
                     onClick={start}
-                    className="inline-flex h-12 items-center gap-2 rounded-full border border-line px-6 text-sm transition-colors hover:bg-white/[0.06]"
+                    className="inline-flex h-12 items-center gap-2 rounded-full border border-line px-6 text-sm transition-colors hover:bg-surface-2"
                   >
                     <ArrowsClockwise size={16} />
                     <span>{c.again}</span>
@@ -519,7 +517,7 @@ export function Quiz({
                     <span>{c.switchLevel}</span>
                   </button>
                 </div>
-              </LiquidGlassSurface>
+              </section>
 
               {/* Answers Review Details */}
               <details className="group rounded-3xl border border-line bg-surface p-5">
