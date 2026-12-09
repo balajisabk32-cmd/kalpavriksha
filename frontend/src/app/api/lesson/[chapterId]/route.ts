@@ -5,6 +5,7 @@ import { subjectLanguage } from "@/lib/subject-language";
 import { explanationFor } from "@/server/explanations";
 import { watchedFor } from "@/server/learning";
 import { listPopQuestionsForVideos } from "@/server/pop-quiz";
+import { cachedJson } from "@/server/etag";
 
 /**
  * Videos and textbook pages for one chapter, for the signed-in user.
@@ -39,8 +40,7 @@ export async function GET(request: Request, ctx: RouteContext<"/api/lesson/[chap
     options,
   }));
 
-  return Response.json(
-    {
+  return cachedJson(request, {
       medium,
       // Videos are shared by both mediums, so there is nothing to switch.
       otherMedium: null,
@@ -53,7 +53,5 @@ export async function GET(request: Request, ctx: RouteContext<"/api/lesson/[chap
       watched,
       popQuestions,
       explanation,
-    },
-    { headers: { "Cache-Control": "private, no-store" } },
-  );
+    });
 }

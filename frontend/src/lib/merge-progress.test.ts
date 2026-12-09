@@ -27,4 +27,20 @@ describe("mergeProgress", () => {
     const remote = base({ bookmarks: { a: true, c: true } });
     expect(mergeProgress(local, remote).bookmarks).toEqual({ a: false, b: true, c: true });
   });
+
+  it("keeps a deleted activity deleted when another device still has it", () => {
+    const a = { id: "a1", area: "sports" as const, title: "Kabaddi", date: "2026-12-01" };
+    const remote: Progress = { ...EMPTY_PROGRESS, activities: [a] };
+    const local: Progress = { ...EMPTY_PROGRESS, removedActivities: ["a1"] };
+    expect(mergeProgress(local, remote).activities).toEqual([]);
+    expect(mergeProgress(remote, local).activities).toEqual([]);
+  });
+
+  it("brings the last opened lesson to a new device", () => {
+    const base = { name: "S", studentId: "u1", avatar: "bird" as const, board: "tn_state", grade: 10 };
+    const lastAccessed = { standard: 10, subjectId: "c10-math", chapterId: "c10-math-1", timestamp: "2026-12-01T00:00:00Z" };
+    const remote: Progress = { ...EMPTY_PROGRESS, profile: { ...base, lastAccessed } };
+    const local: Progress = { ...EMPTY_PROGRESS, profile: base };
+    expect(mergeProgress(local, remote).profile?.lastAccessed).toEqual(lastAccessed);
+  });
 });

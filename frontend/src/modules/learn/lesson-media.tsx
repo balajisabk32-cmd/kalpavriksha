@@ -167,7 +167,7 @@ export function LessonMedia({ chapterId, exercises }: { chapterId: string; exerc
 
   useEffect(() => {
     let alive = true;
-    fetch(`/api/lesson/${encodeURIComponent(chapterId)}${medium ? `?medium=${medium}` : ""}`, { cache: "no-store" })
+    fetch(`/api/lesson/${encodeURIComponent(chapterId)}${medium ? `?medium=${medium}` : ""}`, { cache: "no-cache" })
       .then(async (res) => {
         if (!res.ok) throw new Error(String(res.status));
         const data = (await res.json()) as LessonData;

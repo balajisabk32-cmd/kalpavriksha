@@ -816,8 +816,27 @@ html[data-calm="true"] .aurora-drift-3,
 html[data-calm="true"] .sway,
 html[data-calm="true"] .tree-sway,
 html[data-calm="true"] .leaf,
-html[data-calm="true"] .learner-card {
+html[data-calm="true"] .learner-card,
+html[data-lite="true"] .aurora-drift-1,
+html[data-lite="true"] .aurora-drift-2,
+html[data-lite="true"] .aurora-drift-3 {
   animation: none !important;
+}
+
+/* Low-end device (set in layout.tsx) or calm: live blur re-renders every
+   frame over the moving background, so use solid panels instead. */
+html[data-lite="true"] *,
+html[data-calm="true"] * {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html[data-lite="true"] .liquid-glass-body,
+html[data-calm="true"] .liquid-glass-body {
+  background-color: rgb(16 10 30 / 0.88);
+}
+html[data-lite="true"][data-theme="light"] .liquid-glass-body,
+html[data-calm="true"][data-theme="light"] .liquid-glass-body {
+  background-color: rgb(250 246 255 / 0.9);
 }
 
 /* A full-screen overlay (the chapter classroom) is open: it shows the module
@@ -1117,7 +1136,6 @@ html[data-calm="true"] [data-reveal="words"] .word > span {
 }
 .scrollbar-glass::-webkit-scrollbar-track {
   background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, transparent 100%);
-  backdrop-filter: blur(8px);
   border-radius: 8px;
   margin: 4px;
   border: 1px solid rgba(255,255,255,0.05);

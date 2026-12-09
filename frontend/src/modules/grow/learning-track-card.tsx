@@ -87,7 +87,7 @@ export function LearningTrackCard({
               {stats.completedChaptersInStandard}
               <span className="font-mono text-xs text-muted font-normal">/{stats.totalChaptersInStandard}</span>
             </p>
-            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/[0.08]">
+            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-line">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-violet to-emerald transition-all duration-700"
                 style={{ width: `${Math.min(100, stats.standardPercentage)}%` }}
@@ -110,17 +110,17 @@ export function LearningTrackCard({
               {stats.totalLessonsDoneOverall}
               <span className="font-mono text-xs text-muted font-normal">
                 {" "}
-                {stats.totalLessonsDoneOverall === 1 ? "lesson" : "lessons"}
+                {c.lessonUnit(stats.totalLessonsDoneOverall)}
               </span>
             </p>
-            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-white/[0.08]">
+            <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-line">
               <div
                 className="h-full rounded-full bg-amber transition-all duration-700"
                 style={{ width: `${(stats.level.into / stats.level.span) * 100}%` }}
               />
             </div>
             <p className="mt-1 text-[11px] font-mono text-amber">
-              Level {stats.level.level} · {stats.xp} XP
+              {c.levelXp(stats.level.level, stats.xp)}
             </p>
           </div>
         </div>
@@ -135,9 +135,9 @@ export function LearningTrackCard({
             <p className="font-display text-2xl font-bold">{stats.quizBest}%</p>
             <p className="mt-2 text-[11.5px] text-muted">
               {stats.quizBest >= 80 ? (
-                <span className="text-amber font-mono">★ Quiz Star Active</span>
+                <span className="text-amber font-mono">{c.quizStarActive}</span>
               ) : (
-                <span className="font-mono text-[11px] opacity-75">Target: 80%+</span>
+                <span className="font-mono text-[11px]">{c.quizTarget}</span>
               )}
             </p>
           </div>
@@ -154,14 +154,14 @@ export function LearningTrackCard({
               {stats.streakDays}
               <span className="font-mono text-xs text-muted font-normal">
                 {" "}
-                {stats.streakDays === 1 ? "day" : "days"}
+                {c.dayUnit(stats.streakDays)}
               </span>
             </p>
             <p className="mt-2 text-[11.5px] text-muted font-mono">
               {stats.streakDays >= 3 ? (
-                <span className="text-orange-400">🔥 On Fire Badge</span>
+                <span className="text-orange-400">{c.onFire}</span>
               ) : (
-                <span className="font-mono text-[11px] opacity-75">3 days for Fire</span>
+                <span className="font-mono text-[11px]">{c.fireHint}</span>
               )}
             </p>
           </div>
@@ -193,7 +193,7 @@ export function LearningTrackCard({
           </div>
 
           <Link
-            href="/m/learn"
+            href={`/m/learn?chapter=${encodeURIComponent((stats.lastAccessed ?? stats.nextRecommendedChapter)!.chapterId)}`}
             className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-violet-deep px-4 py-2.5 font-mono text-xs text-violet-ink transition-all hover:translate-x-0.5"
           >
             <span>{stats.lastAccessed ? c.resumeLesson : c.startLearning}</span>
@@ -247,7 +247,7 @@ export function LearningTrackCard({
                 </div>
 
                 <div className="mt-3">
-                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-white/[0.08]">
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-line">
                     <div
                       className="h-full rounded-full transition-all duration-700"
                       style={{

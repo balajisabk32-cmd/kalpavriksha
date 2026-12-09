@@ -26,63 +26,57 @@ export const AREA_INFO: Record<
   }
 > = {
   academics: {
-    name: { en: "Academics", ta: "படிப்பு", hi: "पढ़ाई" },
+    name: { en: "Academics", ta: "படிப்பு" },
     color: "#60a5fa",
     icon: BookOpen,
     example: {
       en: "e.g. Finished my maths project",
       ta: "எ.கா. கணிதத் திட்டத்தை முடித்தேன்",
-      hi: "जैसे गणित का प्रोजेक्ट पूरा किया",
     },
   },
   sports: {
-    name: { en: "Sports", ta: "விளையாட்டு", hi: "खेल" },
+    name: { en: "Sports", ta: "விளையாட்டு" },
     color: "#4ade80",
     icon: SoccerBall,
     example: {
       en: "e.g. Played in the kabaddi match",
       ta: "எ.கா. கபடிப் போட்டியில் விளையாடினேன்",
-      hi: "जैसे कबड्डी मैच खेला",
     },
   },
   arts: {
-    name: { en: "Arts", ta: "கலை", hi: "कला" },
+    name: { en: "Arts", ta: "கலை" },
     color: "#f472b6",
     icon: PaintBrush,
     example: {
       en: "e.g. Drew a kolam for Pongal",
       ta: "எ.கா. பொங்கலுக்குக் கோலம் போட்டேன்",
-      hi: "जैसे पोंगल पर कोलम बनाया",
     },
   },
   leadership: {
-    name: { en: "Leadership", ta: "தலைமைப் பண்பு", hi: "नेतृत्व" },
+    name: { en: "Leadership", ta: "தலைமைப் பண்பு" },
     color: "#fbbf24",
     icon: Crown,
     example: {
       en: "e.g. Led the class assembly",
       ta: "எ.கா. வகுப்புக் கூட்டத்தை வழிநடத்தினேன்",
-      hi: "जैसे कक्षा सभा का नेतृत्व किया",
     },
   },
   service: {
-    name: { en: "Service", ta: "சேவை", hi: "सेवा" },
+    name: { en: "Service", ta: "சேவை" },
     color: "#2dd4bf",
     icon: HandHeart,
     example: {
       en: "e.g. Planted a tree with friends",
       ta: "எ.கா. நண்பர்களுடன் மரம் நட்டேன்",
-      hi: "जैसे दोस्तों के साथ पेड़ लगाया",
     },
   },
   communication: {
-    name: { en: "Communication", ta: "தொடர்புத் திறன்", hi: "संवाद" },
+    name: { en: "Communication", ta: "தொடர்புத் திறன்" },
     color: "#c084fc",
     icon: ChatsCircle,
     example: {
       en: "e.g. Spoke at the morning assembly",
       ta: "எ.கா. காலை வழிபாட்டுக் கூட்டத்தில் பேசினேன்",
-      hi: "जैसे सुबह की प्रार्थना सभा में बोला",
     },
   },
 };
@@ -92,61 +86,55 @@ export const BADGE_INFO: Record<
   { readonly name: LocalizedText; readonly how: LocalizedText; readonly icon: Icon }
 > = {
   "first-leaf": {
-    name: { en: "First leaf", ta: "முதல் இலை", hi: "पहली पत्ती" },
+    name: { en: "First leaf", ta: "முதல் இலை" },
     how: {
       en: "Log your first activity",
       ta: "உன் முதல் செயல்பாட்டைப் பதி",
-      hi: "अपनी पहली गतिविधि दर्ज करो",
     },
     icon: Leaf,
   },
   bookworm: {
-    name: { en: "Bookworm", ta: "புத்தகப் புழு", hi: "किताबी कीड़ा" },
-    how: { en: "Learn 4 lessons", ta: "4 பாடங்களைக் கற்றுக்கொள்", hi: "4 पाठ सीखो" },
+    name: { en: "Bookworm", ta: "புத்தகப் புழு" },
+    how: { en: "Learn 4 lessons", ta: "4 பாடங்களைக் கற்றுக்கொள்" },
     icon: BookOpen,
   },
   scholar: {
-    name: { en: "Scholar", ta: "அறிஞர்", hi: "विद्वान" },
+    name: { en: "Scholar", ta: "அறிஞர்" },
     how: {
       en: "Learn 10 lessons",
       ta: "10 பாடங்களைக் கற்றுக்கொள்",
-      hi: "10 पाठ सीखो",
     },
     icon: GraduationCap,
   },
   "quiz-star": {
-    name: { en: "Quiz star", ta: "வினாடி வினா நட்சத்திரம்", hi: "प्रश्नोत्तरी सितारा" },
+    name: { en: "Quiz star", ta: "வினாடி வினா நட்சத்திரம்" },
     how: {
       en: "Score 80% or more in a quiz",
       ta: "வினாடி வினாவில் 80% அல்லது அதற்கு மேல் பெறு",
-      hi: "प्रश्नोत्तरी में 80% या ज़्यादा लाओ",
     },
     icon: Lightning,
   },
   singer: {
-    name: { en: "Singer", ta: "பாடகர்", hi: "गायक" },
+    name: { en: "Singer", ta: "பாடகர்" },
     how: {
       en: "Sing along to 2 songs",
       ta: "2 பாடல்களுடன் சேர்ந்து பாடு",
-      hi: "2 गीतों के साथ गाओ",
     },
     icon: MusicNotes,
   },
   "all-rounder": {
-    name: { en: "All-rounder", ta: "சகலகலா வல்லவர்", hi: "हरफ़नमौला" },
+    name: { en: "All-rounder", ta: "சகலகலா வல்லவர்" },
     how: {
       en: "Log an activity in all 6 areas",
       ta: "6 பகுதிகளிலும் செயல்பாட்டைப் பதி",
-      hi: "सभी 6 क्षेत्रों में गतिविधि दर्ज करो",
     },
     icon: Medal,
   },
   "streak-3": {
-    name: { en: "On fire", ta: "தொடர் நெருப்பு", hi: "लगातार जोश" },
+    name: { en: "On fire", ta: "தொடர் நெருப்பு" },
     how: {
       en: "Learn 3 days in a row",
       ta: "தொடர்ந்து 3 நாள் கற்றுக்கொள்",
-      hi: "लगातार 3 दिन सीखो",
     },
     icon: Fire,
   },
@@ -190,6 +178,13 @@ export type GrowCopy = {
   readonly statusNotStarted: string;
   readonly academicsContributionHint: string;
   readonly viewInModule1: string;
+  readonly lessonUnit: (n: number) => string;
+  readonly dayUnit: (n: number) => string;
+  readonly levelXp: (level: number, xp: number) => string;
+  readonly quizStarActive: string;
+  readonly quizTarget: string;
+  readonly onFire: string;
+  readonly fireHint: string;
 };
 
 export const GROW_COPY: Record<Locale, GrowCopy> = {
@@ -238,6 +233,13 @@ export const GROW_COPY: Record<Locale, GrowCopy> = {
     academicsContributionHint:
       "Completing lessons in Module 1 directly powers the Academics axis on your Skill Radar and sprouts academic leaves on your Growth Tree.",
     viewInModule1: "Open in Digital Learning →",
+    lessonUnit: (n) => (n === 1 ? "lesson" : "lessons"),
+    dayUnit: (n) => (n === 1 ? "day" : "days"),
+    levelXp: (level, xp) => `Level ${level} · ${xp} XP`,
+    quizStarActive: "★ Quiz star earned",
+    quizTarget: "Target: 80%+",
+    onFire: "🔥 On fire badge",
+    fireHint: "3 days in a row for the fire badge",
   },
   ta: {
     treeTitle: "உன் வளர்ச்சி மரம்",
@@ -284,5 +286,12 @@ export const GROW_COPY: Record<Locale, GrowCopy> = {
     academicsContributionHint:
       "பாடங்களை முடிப்பதும் வினாடி வினாக்களில் தேர்ச்சி பெறுவதும் உங்கள் திறன் வரைபடத்தின் படிப்புப் பகுதியையும் வளர்ச்சி மரத்தையும் உயர்த்தும்.",
     viewInModule1: "டிஜிட்டல் கற்றலில் திறக்க →",
+    lessonUnit: () => "பாடங்கள்",
+    dayUnit: (n) => (n === 1 ? "நாள்" : "நாட்கள்"),
+    levelXp: (level, xp) => `நிலை ${level} · ${xp} XP`,
+    quizStarActive: "★ வினாடி வினா நட்சத்திரம் பெற்றாய்",
+    quizTarget: "இலக்கு: 80%+",
+    onFire: "🔥 தொடர் நெருப்பு பதக்கம்",
+    fireHint: "நெருப்புப் பதக்கத்துக்கு தொடர்ந்து 3 நாட்கள்",
   },
 };

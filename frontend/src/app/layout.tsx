@@ -58,7 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "try{var c=JSON.parse(localStorage.getItem('kalpavriksha.comfort')||'{}');var th=localStorage.getItem('kalpavriksha.theme')||'light';var e=document.documentElement;if(c.calm===true)e.dataset.calm='true';if(c.projector===true)e.dataset.projector='true';e.dataset.theme=th;if(th==='light'){e.classList.remove('dark');e.classList.add('light');}else{e.classList.remove('light');e.classList.add('dark');}}catch(e){}",
+              "try{var c=JSON.parse(localStorage.getItem('kalpavriksha.comfort')||'{}');var th=localStorage.getItem('kalpavriksha.theme')||'light';var e=document.documentElement;if(c.calm===true)e.dataset.calm='true';if(c.projector===true)e.dataset.projector='true';var n=navigator;if((n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4)||(n.connection&&n.connection.saveData))e.dataset.lite='true';e.dataset.theme=th;if(th==='light'){e.classList.remove('dark');e.classList.add('light');}else{e.classList.remove('light');e.classList.add('dark');}}catch(e){}",
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION) }} />

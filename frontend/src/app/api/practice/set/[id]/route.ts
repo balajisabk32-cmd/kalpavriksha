@@ -2,9 +2,10 @@ import { getSessionUser } from "@/server/auth/current-user";
 import { findSubject } from "@/server/content";
 import { getDb } from "@/server/db";
 import { getPracticeSet, loadSetBody, neighbours, setProgress } from "@/server/practice";
+import { cachedJson } from "@/server/etag";
 
 /** One exercise: its questions and answers, the student's progress, and the sets before/after it. */
-export async function GET(_request: Request, ctx: RouteContext<"/api/practice/set/[id]">) {
+export async function GET(request: Request, ctx: RouteContext<"/api/practice/set/[id]">) {
   const user = await getSessionUser();
   if (!user) return Response.json({ error: "signed_out" }, { status: 401 });
   const id = Number((await ctx.params).id);
@@ -17,8 +18,7 @@ export async function GET(_request: Request, ctx: RouteContext<"/api/practice/se
   }
   const [body, progress, around] = await Promise.all([loadSetBody(set.storageKey), setProgress(db, user.id, set.id), neighbours(db, chapter.id, set.id)]);
   if (!body) return Response.json({ error: "missing" }, { status: 404 });
-  return Response.json(
-    {
+  return cachedJson(request, {
       set: { id: set.id, kind: set.kind, number: set.number, title: set.title, itemCount: set.itemCount },
       chapter: {
         id: chapter.id,
@@ -35,7 +35,5 @@ export async function GET(_request: Request, ctx: RouteContext<"/api/practice/se
       sections: body.sections,
       progress,
       ...around,
-    },
-    { headers: { "Cache-Control": "private, no-store" } },
-  );
+    });
 }
