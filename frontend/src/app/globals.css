@@ -1517,3 +1517,45 @@ html[data-calm="true"] .kp-row-icon {
   from { transform: translateX(-100%); }
   to { transform: translateX(300%); }
 }
+
+/* Grow tree: pseudo-3D tilt. Layers shift by --tx/--ty (set on pointer move); */
+/* the whole tree turns slightly in perspective. Off for calm, lite and reduced motion. */
+.tree-3d {
+  perspective: 900px;
+  touch-action: pan-y;
+}
+.tree-3d-svg {
+  transform: rotateY(calc(var(--tx, 0) * 7deg)) rotateX(calc(var(--ty, 0) * -4deg));
+  transition: transform 0.4s var(--ease-out);
+}
+.tree-3d-svg g[style] {
+  transition: transform 0.4s var(--ease-out);
+}
+@media (prefers-reduced-motion: reduce) {
+  .tree-3d-svg,
+  .tree-3d-svg g[style] {
+    transform: none !important;
+  }
+}
+html[data-calm="true"] .tree-3d-svg,
+html[data-calm="true"] .tree-3d-svg g[style],
+html[data-lite] .tree-3d-svg,
+html[data-lite] .tree-3d-svg g[style] {
+  transform: none !important;
+}
+
+/* Grow: "Print learner card" prints only the card. */
+@media print {
+  html:has([data-print-card]) body * {
+    visibility: hidden !important;
+  }
+  html:has([data-print-card]) [data-print-card],
+  html:has([data-print-card]) [data-print-card] * {
+    visibility: visible !important;
+  }
+  [data-print-card] {
+    position: absolute;
+    inset: 0 0 auto 0;
+    padding: 12mm;
+  }
+}

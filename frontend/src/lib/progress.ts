@@ -44,6 +44,21 @@ export function makeStudentId(board: string | undefined, grade: number, date = n
 
 export type Activity = { readonly id: string; readonly area: Area; readonly title: string; readonly date: string };
 
+/** One subject's self-reported mark in a school exam (Quarterly, Half-yearly, …). */
+export type ExamMark = {
+  readonly id: string;
+  /** Exam name as the student typed it, e.g. "Half-yearly". */
+  readonly exam: string;
+  /** Curriculum subject id, so the same subject lines up across exams. */
+  readonly subjectId: string;
+  /** Subject name shown when the id is not in the current track. */
+  readonly subject: string;
+  readonly score: number;
+  readonly max: number;
+  /** Local date (YYYY-MM-DD) of the exam. */
+  readonly date: string;
+};
+
 export type LastAccessed = {
   readonly standard: number;
   readonly subjectId: string;
@@ -74,6 +89,10 @@ export type Progress = {
   readonly activities: readonly Activity[];
   /** Ids of deleted activities, kept so a delete wins when devices merge. */
   readonly removedActivities: readonly string[];
+  /** Self-reported exam marks, newest first. */
+  readonly marks: readonly ExamMark[];
+  /** Ids of deleted marks, kept so a delete wins when devices merge. */
+  readonly removedMarks: readonly string[];
   /** Local dates (YYYY-MM-DD) on which the student earned anything. */
   readonly activeDays: readonly string[];
   /** Spaced-review state per practice question id (Daily 5 and the mistake notebook). */
@@ -108,6 +127,8 @@ export const EMPTY_PROGRESS: Progress = {
   quizBest: 0,
   activities: [],
   removedActivities: [],
+  marks: [],
+  removedMarks: [],
   activeDays: [],
   review: {},
   analogyVotes: {},
@@ -189,6 +210,51 @@ export function removeActivity(p: Progress, id: string): Progress {
     activities: p.activities.filter((a) => a.id !== id),
     removedActivities: [...p.removedActivities, id].slice(-200),
   };
+}
+
+const MAX_MARKS = 300;
+
+/** Adds one exam's subject marks. No XP: marks are self-reported. */
+export function addExamMarks(p: Progress, marks: readonly ExamMark[], today: string): Progress {
+  if (marks.length === 0) return p;
+  return { ...p, marks: [...marks, ...p.marks].slice(0, MAX_MARKS), activeDays: markActive(p, today) };
+}
+
+/** Deletes every subject mark of one exam (same name and date). */
+export function removeExam(p: Progress, exam: string, date: string): Progress {
+  const gone = p.marks.filter((m) => m.exam === exam && m.date === date).map((m) => m.id);
+  if (gone.length === 0) return p;
+  const ids = new Set(gone);
+  return {
+    ...p,
+    marks: p.marks.filter((m) => !ids.has(m.id)),
+    removedMarks: [...p.removedMarks, ...gone].slice(-MAX_MARKS),
+  };
+}
+
+export type ExamSummary = {
+  readonly key: string;
+  readonly exam: string;
+  readonly date: string;
+  /** Whole percentage over all subjects (total scored / total max). */
+  readonly percent: number;
+  readonly marks: readonly ExamMark[];
+};
+
+/** Marks grouped into exams, oldest first. */
+export function examSummaries(marks: readonly ExamMark[]): ExamSummary[] {
+  const groups = new Map<string, ExamMark[]>();
+  for (const m of marks) {
+    const key = `${m.date}|${m.exam}`;
+    groups.set(key, [...(groups.get(key) ?? []), m]);
+  }
+  return [...groups.entries()]
+    .map(([key, list]) => {
+      const scored = list.reduce((n, m) => n + m.score, 0);
+      const max = list.reduce((n, m) => n + m.max, 0);
+      return { key, exam: list[0]!.exam, date: list[0]!.date, percent: max ? Math.round((scored / max) * 100) : 0, marks: list };
+    })
+    .sort((a, b) => a.date.localeCompare(b.date) || a.exam.localeCompare(b.exam));
 }
 
 export function setProfile(p: Progress, profile: Profile | null): Progress {
@@ -345,6 +411,14 @@ function parseActivity(v: unknown): Activity | null {
   return { id: v.id, area: v.area as Area, title: v.title.slice(0, 80), date: v.date };
 }
 
+function parseMark(v: unknown): ExamMark | null {
+  if (!isObj(v) || !isStr(v.id) || !isStr(v.exam) || !isStr(v.subjectId) || !isStr(v.subject) || !isStr(v.date)) return null;
+  const max = num(v.max);
+  const score = num(v.score);
+  if (max <= 0 || max > 1000 || score < 0 || score > max) return null;
+  return { id: v.id, exam: v.exam.slice(0, 40), subjectId: v.subjectId.slice(0, 80), subject: v.subject.slice(0, 60), score, max, date: v.date };
+}
+
 export function parseProfile(v: unknown): Profile | null {
   if (!isObj(v) || !isStr(v.name) || !isStr(v.studentId)) return null;
   if (!(AVATARS as readonly unknown[]).includes(v.avatar)) return null;
@@ -424,6 +498,8 @@ export function parseProgress(raw: unknown): Progress {
       ? raw.activities.map(parseActivity).filter((a): a is Activity => a !== null)
       : [],
     removedActivities: strings(raw.removedActivities),
+    marks: Array.isArray(raw.marks) ? raw.marks.map(parseMark).filter((m): m is ExamMark => m !== null) : [],
+    removedMarks: strings(raw.removedMarks),
     activeDays: strings(raw.activeDays),
     review: parseReview(raw.review),
     analogyVotes: parseVotes(raw.analogyVotes),
@@ -445,6 +521,10 @@ export function mergeProgress(local: Progress, remote: Progress): Progress {
   for (const a of local.activities) activities.set(a.id, a);
   const removedActivities = union(remote.removedActivities, local.removedActivities).slice(-200);
   const removed = new Set(removedActivities);
+  const marks = new Map(remote.marks.map((m) => [m.id, m]));
+  for (const m of local.marks) marks.set(m.id, m);
+  const removedMarks = union(remote.removedMarks, local.removedMarks).slice(-MAX_MARKS);
+  const marksGone = new Set(removedMarks);
   // A new phone has no "last lesson" yet: take the one saved from the other device.
   const profile =
     local.profile && !local.profile.lastAccessed && remote.profile?.lastAccessed
@@ -459,6 +539,11 @@ export function mergeProgress(local: Progress, remote: Progress): Progress {
     quizBest: Math.max(local.quizBest, remote.quizBest),
     activities: [...activities.values()].filter((a) => !removed.has(a.id)),
     removedActivities,
+    marks: [...marks.values()]
+      .filter((m) => !marksGone.has(m.id))
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, MAX_MARKS),
+    removedMarks,
     activeDays: union(remote.activeDays, local.activeDays).sort(),
     review: { ...remote.review, ...local.review },
     analogyVotes: { ...remote.analogyVotes, ...local.analogyVotes },

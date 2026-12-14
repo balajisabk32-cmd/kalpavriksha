@@ -157,6 +157,7 @@ export type GrowCopy = {
   readonly portfolio: string;
   readonly strongest: string;
   readonly growNext: string;
+  readonly printCard: string;
   readonly bandHint: Record<Band, string>;
 
   // Learning Track Performance
@@ -208,6 +209,7 @@ export const GROW_COPY: Record<Locale, GrowCopy> = {
     portfolio: "Portfolio snapshot",
     strongest: "Strongest",
     growNext: "Grow next",
+    printCard: "Print learner card",
     bandHint: {
       junior: "Did something fun today? Add it and watch your tree grow!",
       middle: "Log what you do in and out of class to see your all-round growth.",
@@ -261,6 +263,7 @@ export const GROW_COPY: Record<Locale, GrowCopy> = {
     portfolio: "சுயவிவரச் சுருக்கம்",
     strongest: "வலிமையான பகுதி",
     growNext: "அடுத்து வளர்க்க",
+    printCard: "கற்றல் அட்டையை அச்சிடு",
     bandHint: {
       junior: "இன்று ஏதாவது செய்தாயா? அதைச் சேர்த்து உன் மரம் வளர்வதைப் பார்!",
       middle: "வகுப்பிலும் வெளியிலும் செய்வதைப் பதிந்து உன் முழுமையான வளர்ச்சியைப் பார்.",
