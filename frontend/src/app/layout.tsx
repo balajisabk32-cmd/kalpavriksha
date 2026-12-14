@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   applicationName: "Kalpavriksha",
+  alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: "Kalpavriksha", title: TITLE, description: DESCRIPTION, url: "/", locale: "en_IN", alternateLocale: ["ta_IN"] },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
@@ -38,6 +39,15 @@ const ORGANIZATION = {
   description: DESCRIPTION,
   areaServed: "Tamil Nadu, India",
   availableLanguage: ["Tamil", "English"],
+};
+
+/** Gives Google the site name to show above results instead of the bare domain. */
+const WEBSITE = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Kalpavriksha",
+  alternateName: ["Kalpavriksha Seva Trust", "கல்பவிருக்ஷா"],
+  url: `${SITE_URL}/`,
 };
 
 export const viewport: Viewport = {
@@ -62,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ORGANIZATION) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE) }} />
         <LocaleProvider>{children}</LocaleProvider>
         <FeedbackLayer />
         <ComfortBoot />

@@ -6,6 +6,7 @@ export const metadata = {
   title: "Sign in — Kalpavriksha",
   description: "Students, teachers and admins of Kalpavriksha Seva Trust sign in here with the username their school gave them.",
   robots: { index: false, follow: true },
+  alternates: { canonical: "/sign-in" },
 };
 
 export default async function SignInPage(props: PageProps<"/sign-in">) {
